@@ -1,6 +1,4 @@
 # GhosTrace
-Digital Forensics and Investigation Toolkit
-# GhosTrace
 
 ### Digital Forensics & Investigation Toolkit
 
