@@ -1,0 +1,3778 @@
+{
+  "scan_start": "2026-11-27 13:29:33",
+  "modules_run": [
+    "disk"
+  ],
+  "disk": {
+    "module": "Disk Forensics",
+    "timestamp": "2026-11-27 13:29:57",
+    "scan_path": "C:\\Users\\imran",
+    "disk_partitions": [
+      {
+        "device": "C:\\",
+        "mountpoint": "C:\\",
+        "fstype": "NTFS",
+        "total_gb": 930.46,
+        "used_gb": 822.34,
+        "free_gb": 108.12,
+        "percent_used": 88.4
+      }
+    ],
+    "total_files_scanned": 200,
+    "scanned_files": [
+      {
+        "path": "C:\\Users\\imran\\AMDRM_Install.log",
+        "name": "AMDRM_Install.log",
+        "extension": ".log",
+        "size_kb": 1.06,
+        "created": "2026-08-14 22:46:43",
+        "modified": "2026-08-14 22:46:44",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "ff8c9f3ed6bbcc2257da7a07caa6dbf6",
+        "sha256": "6d1679d168eadad04e461c8e186cf1237f63ec18cf4ccf4dc332bd52eaa59240"
+      },
+      {
+        "path": "C:\\Users\\imran\\NTUSER.DAT",
+        "name": "NTUSER.DAT",
+        "extension": ".dat",
+        "size_kb": 16384.0,
+        "created": "2026-08-14 21:56:15",
+        "modified": "2026-11-27 11:22:00",
+        "accessed": "2026-11-27 11:22:00",
+        "is_hidden": true,
+        "is_suspicious_ext": false,
+        "md5": "ERROR",
+        "sha256": "ERROR"
+      },
+      {
+        "path": "C:\\Users\\imran\\ntuser.dat.LOG1",
+        "name": "ntuser.dat.LOG1",
+        "extension": ".log1",
+        "size_kb": 4097.0,
+        "created": "2026-08-14 21:56:15",
+        "modified": "2026-08-14 21:56:15",
+        "accessed": "2026-08-14 21:56:15",
+        "is_hidden": true,
+        "is_suspicious_ext": false,
+        "md5": "ERROR",
+        "sha256": "ERROR"
+      },
+      {
+        "path": "C:\\Users\\imran\\ntuser.dat.LOG2",
+        "name": "ntuser.dat.LOG2",
+        "extension": ".log2",
+        "size_kb": 4085.0,
+        "created": "2026-08-14 21:56:15",
+        "modified": "2026-08-14 21:56:15",
+        "accessed": "2026-08-14 21:56:15",
+        "is_hidden": true,
+        "is_suspicious_ext": false,
+        "md5": "ERROR",
+        "sha256": "ERROR"
+      },
+      {
+        "path": "C:\\Users\\imran\\NTUSER.DAT{5926e411-985c-11f1-a6d4-2c3b70d69573}.TM.blf",
+        "name": "NTUSER.DAT{5926e411-985c-11f1-a6d4-2c3b70d69573}.TM.blf",
+        "extension": ".blf",
+        "size_kb": 72.0,
+        "created": "2026-08-14 21:56:15",
+        "modified": "2026-09-30 19:42:58",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": true,
+        "is_suspicious_ext": false,
+        "md5": "eaef300df731e8b983726628e2a97c38",
+        "sha256": "6d59ea0a96c83ee0cb49e3856abf058d5a7f83b6bf6f3b655e40c970db42a86f"
+      },
+      {
+        "path": "C:\\Users\\imran\\NTUSER.DAT{5926e411-985c-11f1-a6d4-2c3b70d69573}.TM.blf.cnpf",
+        "name": "NTUSER.DAT{5926e411-985c-11f1-a6d4-2c3b70d69573}.TM.blf.cnpf",
+        "extension": ".cnpf",
+        "size_kb": 4.0,
+        "created": "2026-08-14 21:56:15",
+        "modified": "2026-11-27 11:22:00",
+        "accessed": "2026-11-27 11:22:00",
+        "is_hidden": true,
+        "is_suspicious_ext": false,
+        "md5": "b8401faf6a788bc5120ce49426ce744b",
+        "sha256": "c45274a40b69d128175f91f9a4086fd3c39e8e952872e03c6eae7c80730be8cd"
+      },
+      {
+        "path": "C:\\Users\\imran\\NTUSER.DAT{5926e411-985c-11f1-a6d4-2c3b70d69573}.TMContainer00000000000000000001.regtrans-ms",
+        "name": "NTUSER.DAT{5926e411-985c-11f1-a6d4-2c3b70d69573}.TMContainer00000000000000000001.regtrans-ms",
+        "extension": ".regtrans-ms",
+        "size_kb": 548.0,
+        "created": "2026-08-14 21:56:15",
+        "modified": "2026-09-30 19:42:58",
+        "accessed": "2026-11-27 12:37:41",
+        "is_hidden": true,
+        "is_suspicious_ext": false,
+        "md5": "2ce7051578e53c6493daaf87c07af0b3",
+        "sha256": "65f7ebfe9a478fe167d49d2f1ac1449b7f23f20f493f608424fdd0eb87a83837"
+      },
+      {
+        "path": "C:\\Users\\imran\\NTUSER.DAT{5926e411-985c-11f1-a6d4-2c3b70d69573}.TMContainer00000000000000000001.regtrans-ms.cnpf",
+        "name": "NTUSER.DAT{5926e411-985c-11f1-a6d4-2c3b70d69573}.TMContainer00000000000000000001.regtrans-ms.cnpf",
+        "extension": ".cnpf",
+        "size_kb": 4.0,
+        "created": "2026-08-14 21:56:15",
+        "modified": "2026-11-27 11:22:00",
+        "accessed": "2026-11-27 11:22:00",
+        "is_hidden": true,
+        "is_suspicious_ext": false,
+        "md5": "b8401faf6a788bc5120ce49426ce744b",
+        "sha256": "c45274a40b69d128175f91f9a4086fd3c39e8e952872e03c6eae7c80730be8cd"
+      },
+      {
+        "path": "C:\\Users\\imran\\NTUSER.DAT{5926e411-985c-11f1-a6d4-2c3b70d69573}.TMContainer00000000000000000002.regtrans-ms",
+        "name": "NTUSER.DAT{5926e411-985c-11f1-a6d4-2c3b70d69573}.TMContainer00000000000000000002.regtrans-ms",
+        "extension": ".regtrans-ms",
+        "size_kb": 548.0,
+        "created": "2026-08-14 21:56:15",
+        "modified": "2026-09-30 19:42:58",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": true,
+        "is_suspicious_ext": false,
+        "md5": "7d2077c9123c762969956016f7f3289d",
+        "sha256": "58557606037bbce77716c78d052ba76175d7c4237692eaddd3480d152a0b4879"
+      },
+      {
+        "path": "C:\\Users\\imran\\NTUSER.DAT{5926e411-985c-11f1-a6d4-2c3b70d69573}.TMContainer00000000000000000002.regtrans-ms.cnpf",
+        "name": "NTUSER.DAT{5926e411-985c-11f1-a6d4-2c3b70d69573}.TMContainer00000000000000000002.regtrans-ms.cnpf",
+        "extension": ".cnpf",
+        "size_kb": 4.0,
+        "created": "2026-08-14 21:56:15",
+        "modified": "2026-11-27 11:22:00",
+        "accessed": "2026-11-27 11:22:00",
+        "is_hidden": true,
+        "is_suspicious_ext": false,
+        "md5": "b8401faf6a788bc5120ce49426ce744b",
+        "sha256": "c45274a40b69d128175f91f9a4086fd3c39e8e952872e03c6eae7c80730be8cd"
+      },
+      {
+        "path": "C:\\Users\\imran\\ntuser.ini",
+        "name": "ntuser.ini",
+        "extension": ".ini",
+        "size_kb": 0.02,
+        "created": "2026-08-14 21:56:15",
+        "modified": "2026-08-14 21:56:15",
+        "accessed": "2026-11-27 12:50:20",
+        "is_hidden": true,
+        "is_suspicious_ext": false,
+        "md5": "6fc234ad3752e1267b34fb12bcd6718b",
+        "sha256": "5ad8f52071d25165e7e68064ab194ec27a074a3846149ed0689af23e7f7f2d00"
+      },
+      {
+        "path": "C:\\Users\\imran\\.android\\analytics.settings",
+        "name": "analytics.settings",
+        "extension": ".settings",
+        "size_kb": 0.12,
+        "created": "2026-11-18 22:51:01",
+        "modified": "2026-11-18 22:51:01",
+        "accessed": "2026-11-19 16:01:20",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "8aa570b90e6a29f7d6100b076ff9b06b",
+        "sha256": "d8c983151551dc7c4878e4089d371f46711ff335b09f2196044454e01a534cbd"
+      },
+      {
+        "path": "C:\\Users\\imran\\.copilot\\config.json",
+        "name": "config.json",
+        "extension": ".json",
+        "size_kb": 0.13,
+        "created": "2026-08-14 23:20:05",
+        "modified": "2026-08-14 23:20:05",
+        "accessed": "2026-11-27 13:27:51",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "69292d1241aac1c01e117617a2893882",
+        "sha256": "91dd35505b628293e6e99d6e4858763c77bc3f64c8baf41df49eecedf44d6307"
+      },
+      {
+        "path": "C:\\Users\\imran\\.copilot\\ide\\2435abac-1d9e-48bf-891f-20409026cd7b.lock",
+        "name": "2435abac-1d9e-48bf-891f-20409026cd7b.lock",
+        "extension": ".lock",
+        "size_kb": 0.36,
+        "created": "2026-11-27 13:27:50",
+        "modified": "2026-11-27 13:27:50",
+        "accessed": "2026-11-27 13:27:50",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "d962522f54adf2730c51c20104d4a784",
+        "sha256": "98d0e322c589e7db1884a427f8a00015d03a08a760dfd89f5b37637ce63575d4"
+      },
+      {
+        "path": "C:\\Users\\imran\\.copilot\\ide\\73a3059c-1367-489b-aa53-6a0d37ceca32.lock",
+        "name": "73a3059c-1367-489b-aa53-6a0d37ceca32.lock",
+        "extension": ".lock",
+        "size_kb": 0.0,
+        "created": "2026-11-18 15:49:25",
+        "modified": "2026-11-18 15:49:25",
+        "accessed": "2026-11-18 15:49:25",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "d41d8cd98f00b204e9800998ecf8427e",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "C:\\Users\\imran\\.copilot\\logs\\.copilot-log.lock",
+        "name": ".copilot-log.lock",
+        "extension": ".lock",
+        "size_kb": 0.0,
+        "created": "2026-09-17 16:33:37",
+        "modified": "2026-09-17 16:33:37",
+        "accessed": "2026-09-17 16:33:37",
+        "is_hidden": true,
+        "is_suspicious_ext": false,
+        "md5": "d41d8cd98f00b204e9800998ecf8427e",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "C:\\Users\\imran\\.copilot\\logs\\process-1795202717274-25612.log",
+        "name": "process-1795202717274-25612.log",
+        "extension": ".log",
+        "size_kb": 0.41,
+        "created": "2026-11-21 00:55:17",
+        "modified": "2026-11-21 00:55:17",
+        "accessed": "2026-11-21 00:55:17",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "3638a254709daf969a11f0779d5665a2",
+        "sha256": "c44ea43a6bbf4d73bfdc177c2038a48ba00b061a50118c0805e3f8f3b4448e51"
+      },
+      {
+        "path": "C:\\Users\\imran\\.copilot\\logs\\process-1795202718561-29936.log",
+        "name": "process-1795202718561-29936.log",
+        "extension": ".log",
+        "size_kb": 0.41,
+        "created": "2026-11-21 00:55:18",
+        "modified": "2026-11-21 00:55:19",
+        "accessed": "2026-11-21 00:55:19",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "46e94683e0d1464454556dc9c71f1c91",
+        "sha256": "c223fe1ae236282c1486c50113a7f9551c7ab5c6d25d97df9370dd009c8e5ad9"
+      },
+      {
+        "path": "C:\\Users\\imran\\.copilot\\logs\\process-1795202725846-11624.log",
+        "name": "process-1795202725846-11624.log",
+        "extension": ".log",
+        "size_kb": 1.02,
+        "created": "2026-11-21 00:55:25",
+        "modified": "2026-11-21 00:55:32",
+        "accessed": "2026-11-21 00:55:32",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "60d56194cfa98fbf1100d02c711c7d58",
+        "sha256": "03a831fb570cc934710d25f20a479186d077b0ca82df09616fe0532813e159b1"
+      },
+      {
+        "path": "C:\\Users\\imran\\.copilot\\logs\\process-1795202732557-23240.log",
+        "name": "process-1795202732557-23240.log",
+        "extension": ".log",
+        "size_kb": 1.01,
+        "created": "2026-11-21 00:55:32",
+        "modified": "2026-11-21 01:13:37",
+        "accessed": "2026-11-21 01:13:37",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "df130c1be1740917e68782b4c3cc35a1",
+        "sha256": "3721471d6299ad7e8fcd65d64f69665557f181b40be6f55666ace92b69247c01"
+      },
+      {
+        "path": "C:\\Users\\imran\\.copilot\\logs\\process-1795627144425-4636.log",
+        "name": "process-1795627144425-4636.log",
+        "extension": ".log",
+        "size_kb": 0.41,
+        "created": "2026-11-25 22:49:04",
+        "modified": "2026-11-25 22:49:04",
+        "accessed": "2026-11-25 22:49:04",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "800607110afa75234fc1e6b4241deb14",
+        "sha256": "d643180dde2c055cfa9b5c15a175a142a590a2e77d99c9f902ecff714dcbaf0a"
+      },
+      {
+        "path": "C:\\Users\\imran\\.copilot\\logs\\process-1795627145175-15288.log",
+        "name": "process-1795627145175-15288.log",
+        "extension": ".log",
+        "size_kb": 1.02,
+        "created": "2026-11-25 22:49:05",
+        "modified": "2026-11-25 22:49:13",
+        "accessed": "2026-11-25 22:49:13",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "8208886b4ef43c5a61d1e1e6587808b2",
+        "sha256": "5e092842fad86a5af1ebd104550fe04a7c5a13871aec88532aebf35d7edf668b"
+      },
+      {
+        "path": "C:\\Users\\imran\\.copilot\\logs\\process-1795627153414-20888.log",
+        "name": "process-1795627153414-20888.log",
+        "extension": ".log",
+        "size_kb": 18.64,
+        "created": "2026-11-25 22:49:13",
+        "modified": "2026-11-26 01:07:57",
+        "accessed": "2026-11-26 01:07:57",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "30f04b94b2ac041f92c2eef1ac29b58e",
+        "sha256": "143bc794f5bba13891e30c12c1513836bd15ceee2803a72f5571bb837c28d458"
+      },
+      {
+        "path": "C:\\Users\\imran\\.copilot\\logs\\process-1795765219668-6112.log",
+        "name": "process-1795765219668-6112.log",
+        "extension": ".log",
+        "size_kb": 0.41,
+        "created": "2026-11-27 13:10:19",
+        "modified": "2026-11-27 13:10:22",
+        "accessed": "2026-11-27 13:10:22",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "e8e4fbc42a5494ea20b932e7b543cadc",
+        "sha256": "6da8486019611b03e6c02461a034eb8170ab12835e9871e70fec6f8791b1cd91"
+      },
+      {
+        "path": "C:\\Users\\imran\\.copilot\\logs\\process-1795765222929-24896.log",
+        "name": "process-1795765222929-24896.log",
+        "extension": ".log",
+        "size_kb": 0.41,
+        "created": "2026-11-27 13:10:22",
+        "modified": "2026-11-27 13:10:24",
+        "accessed": "2026-11-27 13:10:24",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "e5f34a9beba35bb10d48562d6fd46865",
+        "sha256": "9a05ceb5b77a5ee4bde16fe3332cc5230f386f05e2aed671c2bb79da3f6d5327"
+      },
+      {
+        "path": "C:\\Users\\imran\\.copilot\\logs\\process-1795766247478-19312.log",
+        "name": "process-1795766247478-19312.log",
+        "extension": ".log",
+        "size_kb": 0.41,
+        "created": "2026-11-27 13:27:27",
+        "modified": "2026-11-27 13:27:35",
+        "accessed": "2026-11-27 13:27:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "92fe246cc46e7473f6ccf29210c7e793",
+        "sha256": "cda4326c30cedc52ea1519a0e28af1c159de6bbcf202a53e35e72da32c299157"
+      },
+      {
+        "path": "C:\\Users\\imran\\.copilot\\logs\\process-1795766255561-22348.log",
+        "name": "process-1795766255561-22348.log",
+        "extension": ".log",
+        "size_kb": 1.02,
+        "created": "2026-11-27 13:27:35",
+        "modified": "2026-11-27 13:27:42",
+        "accessed": "2026-11-27 13:27:42",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "9de1e52b85f07b3ee6f3c58ca43b4208",
+        "sha256": "249c82bca0304206b231616b39972b8eac708b31cee15a19fd86bc5d9c09a627"
+      },
+      {
+        "path": "C:\\Users\\imran\\.copilot\\logs\\process-1795766262560-11560.log",
+        "name": "process-1795766262560-11560.log",
+        "extension": ".log",
+        "size_kb": 1.01,
+        "created": "2026-11-27 13:27:42",
+        "modified": "2026-11-27 13:27:51",
+        "accessed": "2026-11-27 13:27:51",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "0f354e326bb09d7189ccee7372c30326",
+        "sha256": "4a120e29067720930c831ecb34ffac5538662fd91ef133e8720b2d8f350cd82f"
+      },
+      {
+        "path": "C:\\Users\\imran\\.copilot\\logs\\process-1795766271830-25432.log",
+        "name": "process-1795766271830-25432.log",
+        "extension": ".log",
+        "size_kb": 0.81,
+        "created": "2026-11-27 13:27:51",
+        "modified": "2026-11-27 13:27:53",
+        "accessed": "2026-11-27 13:27:53",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "24ca6c0a7f473656116657c0648ce3f1",
+        "sha256": "42bbc0df8913a0c5ff55f69b50bf40be64d9f68c5debeb151809a6ae6095dfb9"
+      },
+      {
+        "path": "C:\\Users\\imran\\.copilot\\session-state\\.session-operation-locks\\641ff67b-5496-4f20-9003-e20c2acb4589.lock",
+        "name": "641ff67b-5496-4f20-9003-e20c2acb4589.lock",
+        "extension": ".lock",
+        "size_kb": 0.0,
+        "created": "2026-11-26 01:01:41",
+        "modified": "2026-11-26 01:01:41",
+        "accessed": "2026-11-26 01:01:41",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "d41d8cd98f00b204e9800998ecf8427e",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "C:\\Users\\imran\\.copilot\\session-state\\.session-operation-locks\\668c7a40-c24f-43d8-85d6-978d7d145f8d.lock",
+        "name": "668c7a40-c24f-43d8-85d6-978d7d145f8d.lock",
+        "extension": ".lock",
+        "size_kb": 0.0,
+        "created": "2026-11-18 15:46:08",
+        "modified": "2026-11-18 15:46:08",
+        "accessed": "2026-11-18 15:46:08",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "d41d8cd98f00b204e9800998ecf8427e",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "C:\\Users\\imran\\.copilot\\session-state\\.session-operation-locks\\ea46e275-78ff-41e7-b852-f538683ec29b.lock",
+        "name": "ea46e275-78ff-41e7-b852-f538683ec29b.lock",
+        "extension": ".lock",
+        "size_kb": 0.0,
+        "created": "2026-11-26 00:48:23",
+        "modified": "2026-11-26 00:48:23",
+        "accessed": "2026-11-26 00:48:23",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "d41d8cd98f00b204e9800998ecf8427e",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "C:\\Users\\imran\\.copilot\\session-state\\.session-operation-locks\\ed8fd04d-a0fc-44c6-9363-0700eddc28f1.lock",
+        "name": "ed8fd04d-a0fc-44c6-9363-0700eddc28f1.lock",
+        "extension": ".lock",
+        "size_kb": 0.0,
+        "created": "2026-11-26 00:12:47",
+        "modified": "2026-11-26 00:12:47",
+        "accessed": "2026-11-26 00:12:47",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "d41d8cd98f00b204e9800998ecf8427e",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "C:\\Users\\imran\\.copilot\\session-state\\.session-operation-locks\\fb8f5e6b-ea2e-48ee-9406-905e139addb8.lock",
+        "name": "fb8f5e6b-ea2e-48ee-9406-905e139addb8.lock",
+        "extension": ".lock",
+        "size_kb": 0.0,
+        "created": "2026-11-26 00:12:49",
+        "modified": "2026-11-26 00:12:49",
+        "accessed": "2026-11-26 00:12:49",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "d41d8cd98f00b204e9800998ecf8427e",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "C:\\Users\\imran\\.copilot\\session-state\\641ff67b-5496-4f20-9003-e20c2acb4589\\inuse.20888.hold",
+        "name": "inuse.20888.hold",
+        "extension": ".hold",
+        "size_kb": 0.0,
+        "created": "2026-11-26 01:01:41",
+        "modified": "2026-11-26 01:01:41",
+        "accessed": "2026-11-26 01:01:41",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "d41d8cd98f00b204e9800998ecf8427e",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "C:\\Users\\imran\\.copilot\\session-state\\641ff67b-5496-4f20-9003-e20c2acb4589\\inuse.20888.lock",
+        "name": "inuse.20888.lock",
+        "extension": ".lock",
+        "size_kb": 0.01,
+        "created": "2026-11-26 01:01:41",
+        "modified": "2026-11-26 01:01:41",
+        "accessed": "2026-11-26 01:01:41",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "4edc1d28560adbf6041c5cd5218af9e2",
+        "sha256": "ba6cffeb174e3b9d4a422d8be38589c042c759af7a5b84a0cfcee9bf309d6c62"
+      },
+      {
+        "path": "C:\\Users\\imran\\.copilot\\session-state\\668c7a40-c24f-43d8-85d6-978d7d145f8d\\inuse.32052.hold",
+        "name": "inuse.32052.hold",
+        "extension": ".hold",
+        "size_kb": 0.0,
+        "created": "2026-11-18 15:46:08",
+        "modified": "2026-11-18 15:46:08",
+        "accessed": "2026-11-18 15:46:08",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "d41d8cd98f00b204e9800998ecf8427e",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "C:\\Users\\imran\\.copilot\\session-state\\668c7a40-c24f-43d8-85d6-978d7d145f8d\\inuse.32052.lock",
+        "name": "inuse.32052.lock",
+        "extension": ".lock",
+        "size_kb": 0.01,
+        "created": "2026-11-18 15:46:08",
+        "modified": "2026-11-18 15:46:08",
+        "accessed": "2026-11-18 15:46:08",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "403bba99fb4762f05323a3070dbe56b5",
+        "sha256": "28c501a5274c6a10f483d8dd6e6f8588793f796ec8bd362e8700f7f327242b81"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\antigravity\\antigravity_state.pbtxt",
+        "name": "antigravity_state.pbtxt",
+        "extension": ".pbtxt",
+        "size_kb": 0.74,
+        "created": "2026-09-16 00:59:39",
+        "modified": "2026-09-16 00:59:39",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "9f9f3f44cf54a644e7234a39a99b05b0",
+        "sha256": "4aae0fab2944c863d83313d876eda7c6a76be27ecd4d40c1f38c13305cd20330"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\antigravity\\conversation_summaries.db",
+        "name": "conversation_summaries.db",
+        "extension": ".db",
+        "size_kb": 20.0,
+        "created": "2026-09-16 00:58:36",
+        "modified": "2026-09-16 00:59:07",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "a72056a621fe96eb0ca1ef2da6b8ed16",
+        "sha256": "5fb60c98dad76e5580a42dfb5b793d75b168f552756c00c5cdfb3408e17a0ee3"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\antigravity\\installation_id",
+        "name": "installation_id",
+        "extension": "",
+        "size_kb": 0.04,
+        "created": "2026-09-16 00:58:36",
+        "modified": "2026-09-16 00:58:36",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "dbcd4dae34084cb971d485171735b2f0",
+        "sha256": "867650df0c058250266ceaef38516793e2bc5d4b9d2155084a10deda4d611c9e"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\antigravity\\bin\\webm_encoder.exe",
+        "name": "webm_encoder.exe",
+        "extension": ".exe",
+        "size_kb": 13296.0,
+        "created": "2026-09-16 00:59:33",
+        "modified": "2026-09-16 00:59:33",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": true,
+        "md5": "9877dc8db1f089c72a8511104b5f0cb3",
+        "sha256": "1c01cfecd141925077577c82442ed89821ab3b2fb8613c507d795a7cc0d25fba"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\antigravity\\builtin\\.checksum",
+        "name": ".checksum",
+        "extension": "",
+        "size_kb": 0.07,
+        "created": "2026-09-16 00:58:36",
+        "modified": "2026-09-16 00:58:36",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": true,
+        "is_suspicious_ext": false,
+        "md5": "259f6d59e3e83d8c17020faef9522542",
+        "sha256": "12b39f63cbbb6d47841d85b9315c40c6c4db042cae9e672d654a78eb9f9a3ec0"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\antigravity\\builtin\\keep.txt",
+        "name": "keep.txt",
+        "extension": ".txt",
+        "size_kb": 0.0,
+        "created": "2026-09-16 00:58:36",
+        "modified": "2026-09-16 00:58:36",
+        "accessed": "2026-09-16 00:58:36",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "d41d8cd98f00b204e9800998ecf8427e",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\antigravity\\builtin\\skills\\agy-customizations\\SKILL.md",
+        "name": "SKILL.md",
+        "extension": ".md",
+        "size_kb": 5.34,
+        "created": "2026-09-16 00:58:36",
+        "modified": "2026-09-16 00:58:36",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "0fba56800984a308994ed8ba42fb583c",
+        "sha256": "79c8885e76ce449e82016b37b53dfcc3ff5afefd90a23ea83b24148f41f33fa1"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\antigravity\\builtin\\skills\\agy-customizations\\docs\\hooks.md",
+        "name": "hooks.md",
+        "extension": ".md",
+        "size_kb": 10.42,
+        "created": "2026-09-16 00:58:36",
+        "modified": "2026-09-16 00:58:36",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "c8b7946d945d9a8df89c66a258c29f4a",
+        "sha256": "79c917a0ea47c1abc3bfe2e97371950d42d981fb648af2e2099c121652bc771b"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\antigravity\\builtin\\skills\\agy-customizations\\docs\\json_configs.md",
+        "name": "json_configs.md",
+        "extension": ".md",
+        "size_kb": 3.89,
+        "created": "2026-09-16 00:58:36",
+        "modified": "2026-09-16 00:58:36",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "3a6d399785d04a4778945c4beeab3b21",
+        "sha256": "10a4cc3ecbe41708646ad9bc54a7bf18e5497ed447b55ec9e8d2eda6ef5a45e2"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\antigravity\\builtin\\skills\\agy-customizations\\docs\\mcp_servers.md",
+        "name": "mcp_servers.md",
+        "extension": ".md",
+        "size_kb": 2.9,
+        "created": "2026-09-16 00:58:36",
+        "modified": "2026-09-16 00:58:36",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "2c02d92bfb9d2f1489c57cdfa383a764",
+        "sha256": "418fada49bb8ed1f43438fd6a355e7f51092daa4d021eb2a43b19a1d1e2146bd"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\antigravity\\builtin\\skills\\agy-customizations\\docs\\plugins.md",
+        "name": "plugins.md",
+        "extension": ".md",
+        "size_kb": 3.61,
+        "created": "2026-09-16 00:58:36",
+        "modified": "2026-09-16 00:58:36",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "de6569860e353f30960fd9794a0991ac",
+        "sha256": "481c2612f4729fb4fab600aebc5eb0d4eda6e00d5b45084bc7523718514bf19e"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\antigravity\\builtin\\skills\\agy-customizations\\docs\\rules.md",
+        "name": "rules.md",
+        "extension": ".md",
+        "size_kb": 1.04,
+        "created": "2026-09-16 00:58:36",
+        "modified": "2026-09-16 00:58:36",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "f28bddf718834d4528f1060167c8929a",
+        "sha256": "969a834145a09398b53cd63b7d473d8a915bf80928726650a6d2efc602e33bbe"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\antigravity\\builtin\\skills\\agy-customizations\\docs\\skills.md",
+        "name": "skills.md",
+        "extension": ".md",
+        "size_kb": 2.59,
+        "created": "2026-09-16 00:58:36",
+        "modified": "2026-09-16 00:58:36",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "55e71e074cf74f64b344a2767cdadbec",
+        "sha256": "c4eba3bc9a8775928704d1b7feede20871b25f8d427c6cd6757b7edd54b3ae60"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\antigravity\\builtin\\skills\\antigravity_guide\\SKILL.md",
+        "name": "SKILL.md",
+        "extension": ".md",
+        "size_kb": 2.95,
+        "created": "2026-09-16 00:58:36",
+        "modified": "2026-09-16 00:58:36",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "92bf1e5d830ca873966f5caae29daf99",
+        "sha256": "9fc5f6570e91dd792dab582d4e1cc7e7bd25b303c1583c6f118a07ec6bb3dd1d"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\antigravity\\builtin\\skills\\antigravity_guide\\references\\app.md",
+        "name": "app.md",
+        "extension": ".md",
+        "size_kb": 3.76,
+        "created": "2026-09-16 00:58:36",
+        "modified": "2026-09-16 00:58:36",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "4622079e3d6dbd496a968d3d1e8b3f94",
+        "sha256": "5adba0e3ca6dbf08d7ad1c2b136f88c067e175b454f0179fc7aa3c4783d9f5ab"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\antigravity\\builtin\\skills\\antigravity_guide\\references\\cli.md",
+        "name": "cli.md",
+        "extension": ".md",
+        "size_kb": 1.65,
+        "created": "2026-09-16 00:58:36",
+        "modified": "2026-09-16 00:58:36",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "dde27935b6101dcbdb05e2b977263c00",
+        "sha256": "1499e0ac083227b88e74373d46672afccd1ffe31d0a5136bcc352fe72c582d2a"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\antigravity\\builtin\\skills\\antigravity_guide\\references\\ide.md",
+        "name": "ide.md",
+        "extension": ".md",
+        "size_kb": 3.32,
+        "created": "2026-09-16 00:58:36",
+        "modified": "2026-09-16 00:58:36",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "b48bd2632f4dc7b705c51e0a6f16ea66",
+        "sha256": "e3da87b168f25f229a14a4547d7833e8e49191f1a85346f463c01f886a64693d"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\antigravity\\builtin\\skills\\antigravity_guide\\references\\sdk.md",
+        "name": "sdk.md",
+        "extension": ".md",
+        "size_kb": 3.06,
+        "created": "2026-09-16 00:58:36",
+        "modified": "2026-09-16 00:58:36",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "379ebda336a0b70ad14954c959f6b3cc",
+        "sha256": "a20587f3cedf7b8c6f7501f71fc7985d76c64007f7581690f68c0ffdc4357560"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\antigravity\\builtin\\skills\\generative_ui\\SKILL.md",
+        "name": "SKILL.md",
+        "extension": ".md",
+        "size_kb": 5.52,
+        "created": "2026-09-16 00:58:36",
+        "modified": "2026-09-16 00:58:36",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "b96351d538409937c0d8cfb31bc4dd32",
+        "sha256": "d5d8078bb426a8e50d852265417322ac48bb25dd35570a6521ce279a291a0a3f"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\antigravity\\builtin\\skills\\migrate-workflows\\SKILL.md",
+        "name": "SKILL.md",
+        "extension": ".md",
+        "size_kb": 5.9,
+        "created": "2026-09-16 00:58:36",
+        "modified": "2026-09-16 00:58:36",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "c3e50711a69ff8a5a98d260fc60c3860",
+        "sha256": "ee8b18d875bba52c024c609f8cbdaf5bbf60396e0f826944c38ce191590cb787"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\antigravity\\builtin\\skills\\permissioned-github\\SKILL.md",
+        "name": "SKILL.md",
+        "extension": ".md",
+        "size_kb": 8.1,
+        "created": "2026-09-16 00:58:36",
+        "modified": "2026-09-16 00:58:36",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "4491983f5f190871b77baab528b96dc6",
+        "sha256": "5779716732c7a75681aa980c76355ae8b675f881e742b74f93e4be14b4abfc9d"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\antigravity\\crashes\\crash_25648_089e628a-56d7-4c1c-b220-0aa18b3937fb.log",
+        "name": "crash_25648_089e628a-56d7-4c1c-b220-0aa18b3937fb.log",
+        "extension": ".log",
+        "size_kb": 0.0,
+        "created": "2026-09-16 00:58:36",
+        "modified": "2026-09-16 00:58:36",
+        "accessed": "2026-09-16 00:58:36",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "d41d8cd98f00b204e9800998ecf8427e",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\antigravity\\knowledge\\knowledge.lock",
+        "name": "knowledge.lock",
+        "extension": ".lock",
+        "size_kb": 0.0,
+        "created": "2026-09-16 00:58:36",
+        "modified": "2026-09-16 00:58:36",
+        "accessed": "2026-09-16 00:58:36",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "d41d8cd98f00b204e9800998ecf8427e",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\.migrated",
+        "name": ".migrated",
+        "extension": "",
+        "size_kb": 0.0,
+        "created": "2026-09-16 00:58:36",
+        "modified": "2026-09-16 00:58:36",
+        "accessed": "2026-09-16 00:58:36",
+        "is_hidden": true,
+        "is_suspicious_ext": false,
+        "md5": "d41d8cd98f00b204e9800998ecf8427e",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\config.json",
+        "name": "config.json",
+        "extension": ".json",
+        "size_kb": 0.11,
+        "created": "2026-09-16 00:59:28",
+        "modified": "2026-09-16 00:59:28",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "d51eb2cd325e2c8b38f1699c44a3011e",
+        "sha256": "b6c1f6b4c2dfbfc85eaad1b1ae728229bd97c874f434d4562602d3e158f0b738"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\mcp_config.json",
+        "name": "mcp_config.json",
+        "extension": ".json",
+        "size_kb": 0.0,
+        "created": "2026-09-16 00:58:36",
+        "modified": "2026-09-16 00:58:36",
+        "accessed": "2026-09-16 00:58:36",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "d41d8cd98f00b204e9800998ecf8427e",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\android-cli-plugin\\installed_version.json",
+        "name": "installed_version.json",
+        "extension": ".json",
+        "size_kb": 0.03,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "17cd70f6d88c4ae0d5f6d42c7bf74b5e",
+        "sha256": "f91531298adf82f791710c93890550e5ca19927ffc5925a9242736d71abf06cf"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\android-cli-plugin\\plugin.json",
+        "name": "plugin.json",
+        "extension": ".json",
+        "size_kb": 0.33,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "d7f42080d4fcca83bb679f014e291e20",
+        "sha256": "f3bdbbd0652fd991a5a19cab76a853ee1ac5cc306797774aab533f8e98677a42"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\android-cli-plugin\\skills\\SKILL.md",
+        "name": "SKILL.md",
+        "extension": ".md",
+        "size_kb": 14.19,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "6ac62214b6edd60221cb54cc9a145a7c",
+        "sha256": "f5e7a46d82231c972c3f11ea5f9faf35168b284bb3ab766db3b189f086c78474"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\android-cli-plugin\\skills\\references\\interact.md",
+        "name": "interact.md",
+        "extension": ".md",
+        "size_kb": 4.19,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "5d21803793122d14ca137fc985a695e1",
+        "sha256": "2e3214f0c27babea9846ad13827b279e67fe088f4d0a3b4f6fbb7d14d343c555"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\android-cli-plugin\\skills\\references\\journeys.md",
+        "name": "journeys.md",
+        "extension": ".md",
+        "size_kb": 4.45,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "6ca30f52f1bf04d837cd7dbf552d9f28",
+        "sha256": "551456fe61109a4a9bc8a55a56f2095b32bd7cd4c0e3bf2969d40a89f507f686"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\chrome-devtools-plugin\\installed_version.json",
+        "name": "installed_version.json",
+        "extension": ".json",
+        "size_kb": 0.02,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "298c8d59fc6fca8f888cd7909595d0cb",
+        "sha256": "662b20289aeb1a425be4082c8c0065f68818c127fd3b35e30b11f8bf03b2bdcb"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\chrome-devtools-plugin\\plugin.json",
+        "name": "plugin.json",
+        "extension": ".json",
+        "size_kb": 0.53,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "344457bfbae1e152220d3136ca97837d",
+        "sha256": "04ec18031eee73c3cb90dfe99e27153baf443f5e0850f4e9f6415e49b71c63cb"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\chrome-devtools-plugin\\skills\\a11y-debugging\\SKILL.md",
+        "name": "SKILL.md",
+        "extension": ".md",
+        "size_kb": 5.5,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "f05cf16f770c75f1dc1f737cfa60d23f",
+        "sha256": "f2ee15c98641fd101275fcfe25083de0fe38f0d2145c17d6fcbe11d454b1d286"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\chrome-devtools-plugin\\skills\\a11y-debugging\\references\\a11y-snippets.md",
+        "name": "a11y-snippets.md",
+        "extension": ".md",
+        "size_kb": 2.72,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "bdf1652554b02ec2a55e568081c755f2",
+        "sha256": "93a02d8889738300461b63da77c1647d4d0156fd9b75107574fbed0a931c20ab"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\chrome-devtools-plugin\\skills\\chrome-devtools\\SKILL.md",
+        "name": "SKILL.md",
+        "extension": ".md",
+        "size_kb": 2.25,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "8fadecaceff89d8eb9e2d4c4e2630b93",
+        "sha256": "3fb1cdc33e3f484cf1445b452cad0b70ca4e5a34bb50b0c5e174440727a343a6"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\chrome-devtools-plugin\\skills\\debug-optimize-lcp\\SKILL.md",
+        "name": "SKILL.md",
+        "extension": ".md",
+        "size_kb": 6.34,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "fb189e4ba63bfbf96ae9eaf1c08c4f78",
+        "sha256": "3617cbbc6437865295b48b30a250bcb3d5a989eef97fc8a6552b2783ea9d6bad"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\chrome-devtools-plugin\\skills\\debug-optimize-lcp\\references\\elements-and-size.md",
+        "name": "elements-and-size.md",
+        "extension": ".md",
+        "size_kb": 1.29,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "241eba2b61355a6a64d5250e2c4e2aad",
+        "sha256": "a99e9e5f93ad2e5b5b65e84abd2bb220e0560be66cc87059361f1d5f7ef2aed7"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\chrome-devtools-plugin\\skills\\debug-optimize-lcp\\references\\lcp-breakdown.md",
+        "name": "lcp-breakdown.md",
+        "extension": ".md",
+        "size_kb": 2.47,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "c1c39e82d60dddcf77d69aa603ceb96a",
+        "sha256": "c63bb071fa465c41464446100f4afc069118eab9092cbec0b284dd452404a947"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\chrome-devtools-plugin\\skills\\debug-optimize-lcp\\references\\lcp-snippets.md",
+        "name": "lcp-snippets.md",
+        "extension": ".md",
+        "size_kb": 2.38,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "779f4693f2d9ab86f41f9f4bb3ad7a98",
+        "sha256": "b54d0c26e9df7eea1e58cc118bbbe1ef2037d097a146603ef31c17fe47a6b8b8"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\chrome-devtools-plugin\\skills\\debug-optimize-lcp\\references\\optimization-strategies.md",
+        "name": "optimization-strategies.md",
+        "extension": ".md",
+        "size_kb": 2.1,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "b209703afde57f9b45648f9dda3b9b3f",
+        "sha256": "786691daf6216f1aacb0e2bafdc08ef8450067a392ab26814337ac9837c048c1"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\chrome-devtools-plugin\\skills\\memory-leak-debugging\\SKILL.md",
+        "name": "SKILL.md",
+        "extension": ".md",
+        "size_kb": 2.78,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "2ec9f70905ded39092b48d315156d93b",
+        "sha256": "483d4fe3ba2f383feef048dff5aa40ea254083a4ff55bddbb7e8b14084e92279"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\chrome-devtools-plugin\\skills\\memory-leak-debugging\\references\\common-leaks.md",
+        "name": "common-leaks.md",
+        "extension": ".md",
+        "size_kb": 1.71,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "5d7d2df7e47b7250dda96dc65b3d64e8",
+        "sha256": "3e0fb7c7c7987eac919740fdf36a0d2af02a6d2dfc0aeeece4268ed64e75024c"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\chrome-devtools-plugin\\skills\\memory-leak-debugging\\references\\compare_snapshots.js",
+        "name": "compare_snapshots.js",
+        "extension": ".js",
+        "size_kb": 3.03,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": true,
+        "md5": "39df495f66fbf594068553b7ca04cf95",
+        "sha256": "9de364f064b9b8c970b172e09c4be60a6cdc46e80060f9177b223ee3e8f2a781"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\chrome-devtools-plugin\\skills\\memory-leak-debugging\\references\\memlab.md",
+        "name": "memlab.md",
+        "extension": ".md",
+        "size_kb": 1.16,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "d314e1dbf36ae70a25fc7c1f137eeb00",
+        "sha256": "cd516e9fad19dc720ffbd92ae860531534c396c9033eb7f9f026b55ebd42c4ae"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\chrome-devtools-plugin\\skills\\troubleshooting\\SKILL.md",
+        "name": "SKILL.md",
+        "extension": ".md",
+        "size_kb": 6.2,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "936bba91f0c152d4be7ed0b0df50293a",
+        "sha256": "b12e5163b89f714cbaa2c886b750f7a079a00f9625e70b44fe2db812bf5b9e53"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\firebase\\installed_version.json",
+        "name": "installed_version.json",
+        "extension": ".json",
+        "size_kb": 0.02,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "12fb08f9ad86332abe2055a34c8d7667",
+        "sha256": "c1cac915ce817e54a91c0ee2f642e2e2ddceb23a6d820f68e6a42cc307d523e5"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\firebase\\plugin.json",
+        "name": "plugin.json",
+        "extension": ".json",
+        "size_kb": 0.02,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "82add548e714e18fdda6edfa843730b7",
+        "sha256": "736827925b63fae678aa71fb7cd40bbea4c31a356453f273377784fe4d535015"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\firebase\\skills\\firebase_ai_logic_basics\\SKILL.md",
+        "name": "SKILL.md",
+        "extension": ".md",
+        "size_kb": 5.97,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "fcb17a095d2149418bf55a2a3b0be106",
+        "sha256": "da8cd253b9b128d0402cee62604ec9c804721752706b95d8aaff9785dc487d0b"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\firebase\\skills\\firebase_ai_logic_basics\\references\\flutter_setup.md",
+        "name": "flutter_setup.md",
+        "extension": ".md",
+        "size_kb": 2.76,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "7be2658ae8b3a84df48cd242f1d3a6d2",
+        "sha256": "2ef8d646bad5842e52fb38f771522577c67817aa08e123c2699a9128c18d440f"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\firebase\\skills\\firebase_ai_logic_basics\\references\\ios_setup.md",
+        "name": "ios_setup.md",
+        "extension": ".md",
+        "size_kb": 4.38,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "9457518c74edcb7afc90b20f79ac2bfb",
+        "sha256": "7c4c44d4efdbc53feb0ad2ff5c5484528f3d5c67faf7a5d813f3e052b420cc1b"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\firebase\\skills\\firebase_ai_logic_basics\\references\\usage_patterns_android.md",
+        "name": "usage_patterns_android.md",
+        "extension": ".md",
+        "size_kb": 3.92,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "4a3a3ece24064625a049113b56fa3c76",
+        "sha256": "89af067812780fbdda305bcaf8f6a590266a534a51f08fdee2bb4cf7ff791a4e"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\firebase\\skills\\firebase_ai_logic_basics\\references\\usage_patterns_web.md",
+        "name": "usage_patterns_web.md",
+        "extension": ".md",
+        "size_kb": 4.97,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "f2c0b2fafdb245d1b4080d1e35f1bc6a",
+        "sha256": "03c56998b3185a3db890f42e3652981c3142787d272eb7ff1bb717acca25f63a"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\firebase\\skills\\firebase_app_hosting_basics\\SKILL.md",
+        "name": "SKILL.md",
+        "extension": ".md",
+        "size_kb": 2.3,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "50f1149b54724ca251f74f61eb380abf",
+        "sha256": "290812d34b60de39c0e8da993c9f8bb5210ecfa9e03512139823c4a9cec9a0a7"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\firebase\\skills\\firebase_app_hosting_basics\\references\\cli_commands.md",
+        "name": "cli_commands.md",
+        "extension": ".md",
+        "size_kb": 3.12,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "0403657158d488bf24cbd63f32621109",
+        "sha256": "9b1a391420d71f5811dc2d514fccb3a55ebb9c5c6a5fa05b8ab1f53d5f73b525"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\firebase\\skills\\firebase_app_hosting_basics\\references\\configuration.md",
+        "name": "configuration.md",
+        "extension": ".md",
+        "size_kb": 1.69,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "3d07374b336c68b918856aabd47c4259",
+        "sha256": "4f270641a4145ee6c189ca543dc9dff7491f2b35a60a395a466bcf592cab8cc6"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\firebase\\skills\\firebase_app_hosting_basics\\references\\emulation.md",
+        "name": "emulation.md",
+        "extension": ".md",
+        "size_kb": 1.45,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "b260bc0b9d5ae868ca316edfb61f2cf0",
+        "sha256": "f7ad81533d05db2b943b2efc5e0a45c0e6a99f36b49bc23dd204667b0ed06a74"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\firebase\\skills\\firebase_auth_basics\\SKILL.md",
+        "name": "SKILL.md",
+        "extension": ".md",
+        "size_kb": 4.06,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "3e572eef3f0432dacdc65e2af5d5623e",
+        "sha256": "b3c7d35908ccb69d9b8bd411b076d3796ab43aafa09b165ba3dc25ced35703b1"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\firebase\\skills\\firebase_auth_basics\\references\\client_sdk_android.md",
+        "name": "client_sdk_android.md",
+        "extension": ".md",
+        "size_kb": 4.21,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "e3b774f14277d762ff51c9d9f0d17955",
+        "sha256": "bdf8318df5a9746a3629948a46084353fffea25bc4f0f48c1321cfee8fbd5e62"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\firebase\\skills\\firebase_auth_basics\\references\\client_sdk_web.md",
+        "name": "client_sdk_web.md",
+        "extension": ".md",
+        "size_kb": 7.48,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "1f2c9dbc9cd74a471cd81d513ffd782a",
+        "sha256": "7af5fc77b12d86a5e9385167b279ae9265d42355263e3a80f0d2d24005a54f8d"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\firebase\\skills\\firebase_auth_basics\\references\\flutter_setup.md",
+        "name": "flutter_setup.md",
+        "extension": ".md",
+        "size_kb": 5.41,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "f895b3bb2c9c593532e660731c9aa48c",
+        "sha256": "20a818c99092333d54aa7259155f7b4b013e3108f21c18bd150e5ded1e15edc1"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\firebase\\skills\\firebase_auth_basics\\references\\ios_setup.md",
+        "name": "ios_setup.md",
+        "extension": ".md",
+        "size_kb": 2.41,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "15c6a31eb676c4e059979d416f82d8ca",
+        "sha256": "5b28930a1f62ea3b37f82ec463ee693401ec71da513926f4ea1d80aadfef548e"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\firebase\\skills\\firebase_auth_basics\\references\\security_rules.md",
+        "name": "security_rules.md",
+        "extension": ".md",
+        "size_kb": 1.27,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "825de231c117fdc362581e8738283310",
+        "sha256": "4805fc0261a679faa674d90a7df81273d1191fd789a10a308264a44467f7f870"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\firebase\\skills\\firebase_basics\\SKILL.md",
+        "name": "SKILL.md",
+        "extension": ".md",
+        "size_kb": 6.9,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "18038eac6cb59b6d26d28b32d2ae6b56",
+        "sha256": "9f654bad2f229a5d9433d03d3832755cf105166e54d751aac7dd95c77a50a5fd"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\firebase\\skills\\firebase_basics\\references\\android_setup.md",
+        "name": "android_setup.md",
+        "extension": ".md",
+        "size_kb": 1.64,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "c123972562b4d40fdfe9e583759bc1e9",
+        "sha256": "d47330e134c81471b3c89f4d6b5e8725699afeb3c5b34f2a2af9e0e659efd53b"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\firebase\\skills\\firebase_basics\\references\\firebase-cli-guide.md",
+        "name": "firebase-cli-guide.md",
+        "extension": ".md",
+        "size_kb": 0.45,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "cdb71fc2ab3e166bcd5374b0b284eb4d",
+        "sha256": "c35068ec0856e5deeb550275adebcca9080e648b3f37ae98367ce7cf2cbe9f65"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\firebase\\skills\\firebase_basics\\references\\firebase-service-init.md",
+        "name": "firebase-service-init.md",
+        "extension": ".md",
+        "size_kb": 0.68,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "963e169bd9e79b5b3ec7e520d696a67c",
+        "sha256": "a582e4f4721e1615a382e6de204ed6f9b5ee49f08b4ebdf70746c064d8c3ceb0"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\firebase\\skills\\firebase_basics\\references\\flutter_setup.md",
+        "name": "flutter_setup.md",
+        "extension": ".md",
+        "size_kb": 4.67,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "6957f1db750acd3bbd669daf16cd2795",
+        "sha256": "a411874b364316421c924cb91a246c032839bb5ac2b1287adab006c163b44ba5"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\firebase\\skills\\firebase_basics\\references\\ios_setup.md",
+        "name": "ios_setup.md",
+        "extension": ".md",
+        "size_kb": 3.93,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "2b393e318136b69ff6e6124030e8a9ba",
+        "sha256": "5716a606f5742422c61536a2392969b2c208a89bc3de1aaa262f62648e779785"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\firebase\\skills\\firebase_basics\\references\\local-env-setup.md",
+        "name": "local-env-setup.md",
+        "extension": ".md",
+        "size_kb": 2.56,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "65cd6a5bc411a2efd12d184d8e22228e",
+        "sha256": "003de66915dc10f69e3be58b504a5d75a66aa532c43f0d1b3e009bdab171c3a0"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\firebase\\skills\\firebase_basics\\references\\web_setup.md",
+        "name": "web_setup.md",
+        "extension": ".md",
+        "size_kb": 1.63,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "0e6f6485bb44054212983103e60eb977",
+        "sha256": "f372d55b13287192e23eb4663da0ad33aed1944b4bad2c391250909ebc74570f"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\firebase\\skills\\firebase_basics\\references\\refresh\\android_studio.md",
+        "name": "android_studio.md",
+        "extension": ".md",
+        "size_kb": 1.25,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "9d144b7f9d558b170e3436e8cb71d2e0",
+        "sha256": "51345f8faa13a981954ad6522f25454efebbed18c0984012869ea52cd998b2d1"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\firebase\\skills\\firebase_basics\\references\\refresh\\antigravity.md",
+        "name": "antigravity.md",
+        "extension": ".md",
+        "size_kb": 2.03,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "6cd3121a97824ef97331f200a1f46c1c",
+        "sha256": "8f423959abd1ccd70a74e09310b0d071a78577e2ae59bbe5e8a23933766acc40"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\firebase\\skills\\firebase_basics\\references\\refresh\\claude.md",
+        "name": "claude.md",
+        "extension": ".md",
+        "size_kb": 0.37,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "823dcb8fc4e9c3be0821ab3a3008fb68",
+        "sha256": "d5e4344ce656c1ace295e105360176bc5d82deb8104198fdf99c00223ac2ddcf"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\firebase\\skills\\firebase_basics\\references\\refresh\\gemini-cli.md",
+        "name": "gemini-cli.md",
+        "extension": ".md",
+        "size_kb": 0.47,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "cd2e2a90b206fd2aedda7700d6568b7e",
+        "sha256": "33df41d85549cf95a233af22a79efad4cd3761517a040e890b0e834e86852ee0"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\firebase\\skills\\firebase_basics\\references\\refresh\\other-agents.md",
+        "name": "other-agents.md",
+        "extension": ".md",
+        "size_kb": 2.21,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "24706a04fd79d32044cc8fe8b2fb524b",
+        "sha256": "76a89f8cee7a9fd2953c30676c1aac3e791d3a36aba6a912563bcee8e4f65168"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\firebase\\skills\\firebase_basics\\references\\setup\\android_studio.md",
+        "name": "android_studio.md",
+        "extension": ".md",
+        "size_kb": 0.64,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "2436037fa373c5dd26890f1f395a5819",
+        "sha256": "3e8b37fab0db77267b67c337f634164a4d578d343e55bb2b9bfe3de9983fe4a0"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\firebase\\skills\\firebase_basics\\references\\setup\\antigravity.md",
+        "name": "antigravity.md",
+        "extension": ".md",
+        "size_kb": 3.25,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "ea827b3380b1d70088c480bd2920b169",
+        "sha256": "27af4bb2f149e2d1684a8b4ac88d979822fbdf2ae5f8625dab1e4830370676ab"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\firebase\\skills\\firebase_basics\\references\\setup\\claude_code.md",
+        "name": "claude_code.md",
+        "extension": ".md",
+        "size_kb": 1.84,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "ecf90f4beb94b2ed277fd553fb488d7d",
+        "sha256": "f2437af6540967b47b476e84d41f101c933ba3c0550776f87ca5fa18927c9327"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\firebase\\skills\\firebase_basics\\references\\setup\\cursor.md",
+        "name": "cursor.md",
+        "extension": ".md",
+        "size_kb": 2.98,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "887433a0a4b2eedf3f5f6113a695bcfe",
+        "sha256": "34450b6df7a33439dd1abb9630a55eba47dcd3cd216c1f6974443e2183ab2c4f"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\firebase\\skills\\firebase_basics\\references\\setup\\gemini_cli.md",
+        "name": "gemini_cli.md",
+        "extension": ".md",
+        "size_kb": 1.9,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "67e034ce5c454ec4773e7af43c579f2b",
+        "sha256": "459f2b070d28b2971d9aacbb3b6d545cd1b80bdaff9342ed16cb68510c651f1b"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\firebase\\skills\\firebase_basics\\references\\setup\\github_copilot.md",
+        "name": "github_copilot.md",
+        "extension": ".md",
+        "size_kb": 3.28,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "0ab1a0d4d0b3ea929fe4830afaf83bd8",
+        "sha256": "23049d0ea781b0bd304ec1ee4da32746944fdfa4b0778b24b035d52db93313ef"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\firebase\\skills\\firebase_basics\\references\\setup\\other_agents.md",
+        "name": "other_agents.md",
+        "extension": ".md",
+        "size_kb": 3.34,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "e40942687ca209227a04735b7e67dd88",
+        "sha256": "acf8db6fb24952acd3563ba99086b0c81ea3f2e03d8b30ce1b923c71eb878438"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\firebase\\skills\\firebase_crashlytics\\SKILL.md",
+        "name": "SKILL.md",
+        "extension": ".md",
+        "size_kb": 1.64,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "38beb63c6d3ed712f185b5ffc947b03b",
+        "sha256": "dbe4be1ca09edebbd863a76202a440f97be415fa9b1e8ce4a50b290dc9cb8c36"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\firebase\\skills\\firebase_crashlytics\\references\\android_setup.md",
+        "name": "android_setup.md",
+        "extension": ".md",
+        "size_kb": 5.05,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "20084373e1b9d4ff9e90dad18b41ed8c",
+        "sha256": "1ade4fed42f3b3033c95150e9a87c8674ac02840df57e77af29f662264c05ce3"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\firebase\\skills\\firebase_crashlytics\\references\\ios_setup.md",
+        "name": "ios_setup.md",
+        "extension": ".md",
+        "size_kb": 4.48,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "f97380107b6dd6af6175eea4e29ebafe",
+        "sha256": "b0e5127aad3a8c39e5fb25b37a665fc41294a8d2d6a09f7cef273a7406d4b9c1"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\firebase\\skills\\firebase_data_connect_basics\\BUILD.orig",
+        "name": "BUILD.orig",
+        "extension": ".orig",
+        "size_kb": 0.59,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "42f13d8d5cc0efc73131543bf823d811",
+        "sha256": "19a208964f52621e67e3ceee1bf4e366de8fa39f9219dca421c6e8922e71f234"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\firebase\\skills\\firebase_data_connect_basics\\examples.md",
+        "name": "examples.md",
+        "extension": ".md",
+        "size_kb": 14.35,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "c4e8f95776477ca8f3f7a34db18a74a1",
+        "sha256": "6bb6fedeaf544920aaa0b0b9d17495ad388b4b6248952ae7c7783574ccbe056f"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\firebase\\skills\\firebase_data_connect_basics\\SKILL.md",
+        "name": "SKILL.md",
+        "extension": ".md",
+        "size_kb": 7.48,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "49719fd2775d84560a0f6b60041f8828",
+        "sha256": "ef9cee1fc7b69d65ca29c9e3c5d7ed8d46cea92e988c57e4a5fe84cb6289dffd"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\firebase\\skills\\firebase_data_connect_basics\\templates.md",
+        "name": "templates.md",
+        "extension": ".md",
+        "size_kb": 6.5,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "11768b51c23ed2bba54eb95c068f3731",
+        "sha256": "40ff25c5f58ead1dd89f0d8c3a1e9bf374188121e9778cab42e23b0c2d3a1953"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\firebase\\skills\\firebase_data_connect_basics\\reference\\advanced.md",
+        "name": "advanced.md",
+        "extension": ".md",
+        "size_kb": 7.17,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "abf7d0289db9824c615edcaade4c01d1",
+        "sha256": "33ec605202b2dafe05e643d422437f237050115ee574bf27afd223fe0d854299"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\firebase\\skills\\firebase_data_connect_basics\\reference\\config.md",
+        "name": "config.md",
+        "extension": ".md",
+        "size_kb": 5.64,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "9e46754c3b6384dc02756f435bc9c82a",
+        "sha256": "e4a30102d282c5658525289372099e4fd902902bf8e0e1fcf0857019c2228980"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\firebase\\skills\\firebase_data_connect_basics\\reference\\native_sql.md",
+        "name": "native_sql.md",
+        "extension": ".md",
+        "size_kb": 6.95,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "893f0645a896f4afe1b61a8810f2c4cc",
+        "sha256": "f05f7e4d252bb6d4798a7ccaf780518567c6e27bf487dee1ad85c5316d0173c2"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\firebase\\skills\\firebase_data_connect_basics\\reference\\operations.md",
+        "name": "operations.md",
+        "extension": ".md",
+        "size_kb": 9.0,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "734af9e4e28810b02a4170c6002ff650",
+        "sha256": "ede9f461d87cb42d43002d2dfcd3f04fa20e6852ca129290cbaffaecded1dda3"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\firebase\\skills\\firebase_data_connect_basics\\reference\\realtime.md",
+        "name": "realtime.md",
+        "extension": ".md",
+        "size_kb": 6.71,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "baac382521707230cff21d522e29bb40",
+        "sha256": "f495ac1e9f22a798b2e86dd8ae0bd5b17dd301c602d83491e2216c1f1ef0e9d7"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\firebase\\skills\\firebase_data_connect_basics\\reference\\schema.md",
+        "name": "schema.md",
+        "extension": ".md",
+        "size_kb": 5.89,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "5443f77e5fa668a118051cd022f74aa6",
+        "sha256": "c8ca36828dffb260dfa773f065bdd4e8117d085eedd8fb546db02da5a85a91d3"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\firebase\\skills\\firebase_data_connect_basics\\reference\\sdk_admin_node.md",
+        "name": "sdk_admin_node.md",
+        "extension": ".md",
+        "size_kb": 4.08,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "d3c9edfb1b4ca9ee35c273bf383fd352",
+        "sha256": "5c50faf521ccfec5259540a1b8994d176b22f364d6df861776eff51efaa497e6"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\firebase\\skills\\firebase_data_connect_basics\\reference\\sdk_android.md",
+        "name": "sdk_android.md",
+        "extension": ".md",
+        "size_kb": 3.68,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "79936f8428dcca3484deb6750f6b5a19",
+        "sha256": "4a68b81f35544f447adb7514c3855990e6cb271e27f13b89b462bf71fc58100f"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\firebase\\skills\\firebase_data_connect_basics\\reference\\sdk_flutter.md",
+        "name": "sdk_flutter.md",
+        "extension": ".md",
+        "size_kb": 3.41,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "9e904be94ba2e5263f0431a8d4d6e3f6",
+        "sha256": "6bb6f9a8a3a6ac25aea53d9cde5b44a482b65037b396b5f1134645285d0b8c68"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\firebase\\skills\\firebase_data_connect_basics\\reference\\sdk_ios.md",
+        "name": "sdk_ios.md",
+        "extension": ".md",
+        "size_kb": 4.21,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "198174777bb2b3d2dfcd4c901447443c",
+        "sha256": "79a2445fe972b24b4d109304c33a7f0536595c77f8aadf2012b24e3f7194890c"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\firebase\\skills\\firebase_data_connect_basics\\reference\\sdk_web.md",
+        "name": "sdk_web.md",
+        "extension": ".md",
+        "size_kb": 3.88,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "b0fbab37c67d1bb7ceb1d361d88a49f6",
+        "sha256": "a4376495b507518fa46828711aba7bc37fbd19097d6eb3d24d342c43d6c63ee6"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\firebase\\skills\\firebase_data_connect_basics\\reference\\security.md",
+        "name": "security.md",
+        "extension": ".md",
+        "size_kb": 7.02,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "603f276cd9e8336aac22e31a833e671b",
+        "sha256": "e1fccc1f0614f62565966514dd377bcae1ce697d33a1e3b35af4194c1f5c36f3"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\firebase\\skills\\firebase_firestore\\SKILL.md",
+        "name": "SKILL.md",
+        "extension": ".md",
+        "size_kb": 3.41,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "0d3519cc5d4da72cd096073a32815688",
+        "sha256": "9fe84902bb67d12ea38b8d1a044cb887ddf643949e85768e00ebeafb0efa9dce"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\firebase\\skills\\firebase_firestore\\references\\enterprise\\android_sdk_usage.md",
+        "name": "android_sdk_usage.md",
+        "extension": ".md",
+        "size_kb": 3.58,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "6a1c22deb418ecf102662aa86b93e373",
+        "sha256": "90faea4254864bc40b4f09a762690fdc3aa586f632adca97ca44b7fb53dc6a65"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\firebase\\skills\\firebase_firestore\\references\\enterprise\\data_model.md",
+        "name": "data_model.md",
+        "extension": ".md",
+        "size_kb": 2.81,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "0129d32b04b3a80ea3dedf6d6264ea13",
+        "sha256": "07287e641717c8102b7891a2dde6f775606ebf135c9c6a0298bc7d96f4f9e306"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\firebase\\skills\\firebase_firestore\\references\\enterprise\\flutter_setup.md",
+        "name": "flutter_setup.md",
+        "extension": ".md",
+        "size_kb": 4.45,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "66f91d9668d01cabe7482529ffd54ee1",
+        "sha256": "36fcffa0f185a42684fd1c65a60fa9c6fa6e0f8d40fe8c4a28f0ddc42f5d067a"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\firebase\\skills\\firebase_firestore\\references\\enterprise\\indexes.md",
+        "name": "indexes.md",
+        "extension": ".md",
+        "size_kb": 4.46,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "0424e1198fe0aad1abbbd2ce34fd74da",
+        "sha256": "88e732d5665b63547fa7bdc80641b338adf97486de0e53f72501a7cbd550d863"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\firebase\\skills\\firebase_firestore\\references\\enterprise\\ios_setup.md",
+        "name": "ios_setup.md",
+        "extension": ".md",
+        "size_kb": 5.82,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "47678f94196f1a5c61e98a2b50ce909e",
+        "sha256": "643dc2235ceb9fee1c83f6818b4ded8817c0aa335bf89347bdbe3f0ae590dde8"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\firebase\\skills\\firebase_firestore\\references\\enterprise\\provisioning.md",
+        "name": "provisioning.md",
+        "extension": ".md",
+        "size_kb": 3.19,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "5b3f7ff1bfac687433c69aadde87b8d5",
+        "sha256": "88fc263dd23280e52691634f0edd2b11d86df940cb677a152d6608e66bf6f558"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\firebase\\skills\\firebase_firestore\\references\\enterprise\\python_sdk_usage.md",
+        "name": "python_sdk_usage.md",
+        "extension": ".md",
+        "size_kb": 2.88,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "39ae0323f9b2ef66ba1f07080bc3bdbf",
+        "sha256": "05a2830c6c843066375a53fd404e69969e252849371dedc65d2b46f1b53c53d1"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\firebase\\skills\\firebase_firestore\\references\\enterprise\\security_rules.md",
+        "name": "security_rules.md",
+        "extension": ".md",
+        "size_kb": 26.47,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "5e73a8e931603cd854f6934fc55f985a",
+        "sha256": "fb93ff2a2736d528debecc4900775b2ab555d35fa0cbe847c2fbe2fb396fe0d6"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\firebase\\skills\\firebase_firestore\\references\\enterprise\\web_sdk_usage.md",
+        "name": "web_sdk_usage.md",
+        "extension": ".md",
+        "size_kb": 4.21,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "e5f65b2d01a47a15ad08710c02662b01",
+        "sha256": "47c572809ee67f872b0424c71ef94a14490cbd83f533c2ca33b191adaab10b07"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\firebase\\skills\\firebase_firestore\\references\\standard\\android_sdk_usage.md",
+        "name": "android_sdk_usage.md",
+        "extension": ".md",
+        "size_kb": 4.67,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "b562e7f92691cda0608b6bcb3eae8429",
+        "sha256": "a7a6c9b2e7a41718a66233c5d8de89702a2e9a8eb47b3192346644428d59ccb4"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\firebase\\skills\\firebase_firestore\\references\\standard\\flutter_setup.md",
+        "name": "flutter_setup.md",
+        "extension": ".md",
+        "size_kb": 4.31,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "749fd8c8bd76e8369fe7261bbeac5c1e",
+        "sha256": "5b376b76167f8fe4dcd210016cabbba08f03819a09153513e7cae198242d02cd"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\firebase\\skills\\firebase_firestore\\references\\standard\\indexes.md",
+        "name": "indexes.md",
+        "extension": ".md",
+        "size_kb": 4.03,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "a228b5e1cb36de2dcad0dc55e37b025d",
+        "sha256": "70930fba2db25197516b970206d148e2d409d0e9f2c1477400bba27fe8c32c02"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\firebase\\skills\\firebase_firestore\\references\\standard\\ios_setup.md",
+        "name": "ios_setup.md",
+        "extension": ".md",
+        "size_kb": 5.24,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "eb50231fad476d8d3ab80c47240a2443",
+        "sha256": "8a7f158e77a5f3d448c5cb75eeee0c1ab3ec53fb5a8a9c87f2f0f4746be2cb2d"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\firebase\\skills\\firebase_firestore\\references\\standard\\provisioning.md",
+        "name": "provisioning.md",
+        "extension": ".md",
+        "size_kb": 2.83,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "13a79739f24df769abf48b3d11eecea1",
+        "sha256": "b91dc0a4c273b3b53dc7ad5e736e89cf0e6457189669eb901d803384a2caf47d"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\firebase\\skills\\firebase_firestore\\references\\standard\\security_rules.md",
+        "name": "security_rules.md",
+        "extension": ".md",
+        "size_kb": 26.47,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "5e73a8e931603cd854f6934fc55f985a",
+        "sha256": "fb93ff2a2736d528debecc4900775b2ab555d35fa0cbe847c2fbe2fb396fe0d6"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\firebase\\skills\\firebase_firestore\\references\\standard\\web_sdk_usage.md",
+        "name": "web_sdk_usage.md",
+        "extension": ".md",
+        "size_kb": 4.44,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "c7e06eedcdfebd8d1aca59611756bc7c",
+        "sha256": "1cf1a78158a8be6e02bbf43d8f33bb4b15d88803924ba88e624e762f5e57e15a"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\firebase\\skills\\firebase_hosting_basics\\SKILL.md",
+        "name": "SKILL.md",
+        "extension": ".md",
+        "size_kb": 2.08,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "d68eccf43abd95ffc97ef8dfac7bbe33",
+        "sha256": "e8dc68d7c9bed54b4e45384b1889ef0b66dffce12951ffaa06487213e7ba5f30"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\firebase\\skills\\firebase_hosting_basics\\references\\configuration.md",
+        "name": "configuration.md",
+        "extension": ".md",
+        "size_kb": 1.78,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "f02657bc397346896bab1cb0ec61edec",
+        "sha256": "328c26a838efeced69784723688b178e2c6a0409e2c994ca0aca6980993e5d5c"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\firebase\\skills\\firebase_hosting_basics\\references\\deploying.md",
+        "name": "deploying.md",
+        "extension": ".md",
+        "size_kb": 1.17,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "c729a6ecfed24994501fecb9e2d65f73",
+        "sha256": "401eb4f2f544014eeb65f5390a6b8746b4e8c38fb54f270bf33f43f8024364f1"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\firebase\\skills\\firebase_remote_config_basics\\SKILL.md",
+        "name": "SKILL.md",
+        "extension": ".md",
+        "size_kb": 4.65,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "76c454f2eed5bb95f01ac131b1e3b5cf",
+        "sha256": "ffda6ad7c5f293ef5456336f6feddc0d4fafbb6c7638c86ddde1cf4b247df97b"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\firebase\\skills\\firebase_remote_config_basics\\references\\android_setup.md",
+        "name": "android_setup.md",
+        "extension": ".md",
+        "size_kb": 3.43,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "ea3932c72ec77d401259579e9dc9900e",
+        "sha256": "1bf1b0f0871bdc58d88762357daae95ac78b0636a26f80db0ef6108550208984"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\firebase\\skills\\firebase_remote_config_basics\\references\\ios_setup.md",
+        "name": "ios_setup.md",
+        "extension": ".md",
+        "size_kb": 2.69,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "8b0913f4cb6951549a2e067a73ffefb5",
+        "sha256": "b42ef1b3bcc5697d66d4056da9fa804cfb1913147cfcf2a6688807964b7f143c"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\firebase\\skills\\firebase_security_rules_auditor\\SKILL.md",
+        "name": "SKILL.md",
+        "extension": ".md",
+        "size_kb": 3.45,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "01a3c6692ad53a61aea7f76e929f3366",
+        "sha256": "271dfd3d770f6e40d7a39c0d24118241bf0024df16016ccc46894192b891f780"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\firebase\\skills\\xcode_project_setup\\SKILL.md",
+        "name": "SKILL.md",
+        "extension": ".md",
+        "size_kb": 5.76,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "2c01de6bfe0097fe1cdc85c087f117a5",
+        "sha256": "78c7a2e297891e99f40716fc5b1659561c6ad942083164ed822f9f8b8a146fbc"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\firebase\\skills\\xcode_project_setup\\scripts\\xcode_spm_setup\\.gitignore",
+        "name": ".gitignore",
+        "extension": "",
+        "size_kb": 0.15,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": true,
+        "is_suspicious_ext": false,
+        "md5": "9cc830e9869304612f9688d0a7552131",
+        "sha256": "48188856de00140ca5a6e778ad6d55b0eb4afa77215cc79621377d2c31e7f7e3"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\firebase\\skills\\xcode_project_setup\\scripts\\xcode_spm_setup\\Package.resolved",
+        "name": "Package.resolved",
+        "extension": ".resolved",
+        "size_kb": 1.05,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "f23e7511bc61154cad72f856dc85440a",
+        "sha256": "28b46ad0c168371f56a8f60ac4731436ea7d7ca27cae287ce5911add88cff147"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\firebase\\skills\\xcode_project_setup\\scripts\\xcode_spm_setup\\Package.swift",
+        "name": "Package.swift",
+        "extension": ".swift",
+        "size_kb": 0.42,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "d15b636f209428a352e37117be8ba6c6",
+        "sha256": "4d78392940f8bb87af78d024935576018079b723319c9c5036674a0383d427b9"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\firebase\\skills\\xcode_project_setup\\scripts\\xcode_spm_setup\\Sources\\main.swift",
+        "name": "main.swift",
+        "extension": ".swift",
+        "size_kb": 8.92,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "07a97f81b5c78073cf070db106e2fca4",
+        "sha256": "ee7c6f5495c2ed32a600c237acb8ebd9d5ece1a48153a704c0b3bcf4fb4a2e45"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\flutter\\installed_version.json",
+        "name": "installed_version.json",
+        "extension": ".json",
+        "size_kb": 0.02,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "2bcd399746a41d8721135c5222b56eed",
+        "sha256": "bbb9bf503c88b0a0d3fcfe0da3b9b81e970dff848f2ead0b4fe26a4f7a8fa810"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\flutter\\mcp_config.json",
+        "name": "mcp_config.json",
+        "extension": ".json",
+        "size_kb": 0.18,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "f967f8f9a6d412cf22cb65613b3df107",
+        "sha256": "dca913729530afbcea504fa530df1fc50d721ecba7c00f05b5f6c2a24e6cdbdb"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\flutter\\plugin.json",
+        "name": "plugin.json",
+        "extension": ".json",
+        "size_kb": 0.02,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "33ff8ee50a7ed236d1ca242ee6a4c7ac",
+        "sha256": "de7b95368e6f65196f3cd16276757f114642402654a26815c0fc0a3ce1660337"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\flutter\\agents\\a11y_agent.md",
+        "name": "a11y_agent.md",
+        "extension": ".md",
+        "size_kb": 5.17,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "38f44fa6acfa50fdbdfd30db93b796f6",
+        "sha256": "a086c7e3f225ffdef4c21342087aea5321a03102e5e49ac45681a30ccb97fc8e"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\flutter\\rules\\flutter-hot-reload.md",
+        "name": "flutter-hot-reload.md",
+        "extension": ".md",
+        "size_kb": 1.19,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "309fe376075cabb3f900dd02adf4b87d",
+        "sha256": "f143e1a5012afc2807257d92b3788ae57759ab457d4d33abf83aabc85f358e8b"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\flutter\\skills\\dart-add-unit-test\\SKILL.md",
+        "name": "SKILL.md",
+        "extension": ".md",
+        "size_kb": 4.6,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "900e02a671e669ffefbd345e9c1cdac4",
+        "sha256": "02428fa20c2cb90afcaf17a52c559641b85eb04f2765a54da2bc72ca858c1fce"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\flutter\\skills\\dart-build-cli-app\\SKILL.md",
+        "name": "SKILL.md",
+        "extension": ".md",
+        "size_kb": 8.73,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "b6e20a6534a28b000a3d0460aa6bea25",
+        "sha256": "39c82e4ca39fadc8d065bad8c39a08cd719a3fc481b6a74ed6175f33ee3fb412"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\flutter\\skills\\dart-collect-coverage\\SKILL.md",
+        "name": "SKILL.md",
+        "extension": ".md",
+        "size_kb": 4.78,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "0857cd12435d77d804df67ac670dc7d1",
+        "sha256": "229035193bfd785368c48e3dd8ee059df43fcbdfe227dfd8a9a0178b995ee6c6"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\flutter\\skills\\dart-fix-runtime-errors\\SKILL.md",
+        "name": "SKILL.md",
+        "extension": ".md",
+        "size_kb": 6.11,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "2c31e5a57c37773f7beb93cb2538cdcb",
+        "sha256": "0c18be0cbda925cb1322c2c47a52c288cce1dc34218705a20c4c071eed1b066d"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\flutter\\skills\\dart-generate-test-mocks\\SKILL.md",
+        "name": "SKILL.md",
+        "extension": ".md",
+        "size_kb": 6.19,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "80186eb83b2e10d825abeb46dff569d8",
+        "sha256": "ca58b0e0d045595aa99990715bbf48fc75b1c5dca4053bc1940ef289cbcf2f00"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\flutter\\skills\\dart-migrate-to-checks-package\\SKILL.md",
+        "name": "SKILL.md",
+        "extension": ".md",
+        "size_kb": 18.87,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "16bbe8193d65fd35a56e09d776d9b238",
+        "sha256": "005dbd697fcfb314e069a9954e46005f18b9333282057bad238b5e5a65976e77"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\flutter\\skills\\dart-resolve-package-conflicts\\SKILL.md",
+        "name": "SKILL.md",
+        "extension": ".md",
+        "size_kb": 5.14,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "54d1cc3800f64c5ef38153a821934e9a",
+        "sha256": "967093ae2bca2784ba6a104dba3821ad809b399ca22071e9afc512915f60fa0a"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\flutter\\skills\\dart-run-static-analysis\\SKILL.md",
+        "name": "SKILL.md",
+        "extension": ".md",
+        "size_kb": 4.92,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "5ac5a43bef001cf9155d8d8004c6da3c",
+        "sha256": "5e41a03011647bcaee182ddc5d4471122f45f93fec6570480c237077e7f9438c"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\flutter\\skills\\dart-setup-ffi-assets\\SKILL.md",
+        "name": "SKILL.md",
+        "extension": ".md",
+        "size_kb": 18.46,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "183cb7189dd5203b7c26a375b6d66ae6",
+        "sha256": "361b38a74d11abe5ba95aa9a6f0ad51e4850e5daf03acd7e1ab419bf0dfae0a8"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\flutter\\skills\\dart-use-ffigen\\SKILL.md",
+        "name": "SKILL.md",
+        "extension": ".md",
+        "size_kb": 11.36,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "2da30943cb22ca3865021e8fab21e8e0",
+        "sha256": "129ae526e854ea73e829dfa0f4f90fa5cb6e9b80a86aefd1bdd5d761afa4b676"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\flutter\\skills\\dart-use-pattern-matching\\SKILL.md",
+        "name": "SKILL.md",
+        "extension": ".md",
+        "size_kb": 5.95,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "b50cbbb8fca35a781f2d2288f1039733",
+        "sha256": "39d71b585417a2cca7958d41e19916303053c654a4de5aade8564addfaba1968"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\flutter\\skills\\dart-use-primary-constructors\\SKILL.md",
+        "name": "SKILL.md",
+        "extension": ".md",
+        "size_kb": 11.1,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "fcca45cf5906753fa76a5071cceb7cf1",
+        "sha256": "598d2fcb7641f6715861827840698450c3e8d077b4e92326e8bffe87e5b23c0c"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\flutter\\skills\\dart-write-documentation\\SKILL.md",
+        "name": "SKILL.md",
+        "extension": ".md",
+        "size_kb": 6.57,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "5e94c596574b98472ba4f50e73a6fd3f",
+        "sha256": "0629abbb9e0c0bb9aee2237b6617600a01499015bb4484a20b81ee96857d67ef"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\flutter\\skills\\flutter-add-integration-test\\SKILL.md",
+        "name": "SKILL.md",
+        "extension": ".md",
+        "size_kb": 7.17,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "fedf086d6bd5450c9d917e863d9dc2fd",
+        "sha256": "8d81b053c5fdf5b61aa7d0165cbc35e7a9a1c5bdcd7a301b8293a108771e6bab"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\flutter\\skills\\flutter-add-widget-preview\\SKILL.md",
+        "name": "SKILL.md",
+        "extension": ".md",
+        "size_kb": 6.1,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "b2b52ee6d90911bc4ad287026ec90996",
+        "sha256": "88cfeb7084e798714f5ac59cff62e5441759bcbe096c0fdc37abd21111b20212"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\flutter\\skills\\flutter-add-widget-test\\SKILL.md",
+        "name": "SKILL.md",
+        "extension": ".md",
+        "size_kb": 6.23,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "0268529aca7b57ec90d325e3e4e60618",
+        "sha256": "6c449ebd844e331e661b12630b6ad2a218e84d1bd8ea8377ba9dbd62ffe2798a"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\flutter\\skills\\flutter-apply-architecture-best-practices\\SKILL.md",
+        "name": "SKILL.md",
+        "extension": ".md",
+        "size_kb": 6.2,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 11:25:58",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "028255574719f035ca5a18208b401f1b",
+        "sha256": "00497869976a903c83f509a59d4b6a501d409fa711eb8e1f89945921e1983b65"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\flutter\\skills\\flutter-build-responsive-layout\\SKILL.md",
+        "name": "SKILL.md",
+        "extension": ".md",
+        "size_kb": 6.65,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-09-16 01:24:36",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "8a37634a5def06d47c1dcf60db9f5eab",
+        "sha256": "c7a5d18071c625137cad2def9b13f3579d9bdf0aae29621a1825f12b560394c0"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\flutter\\skills\\flutter-fix-layout-issues\\SKILL.md",
+        "name": "SKILL.md",
+        "extension": ".md",
+        "size_kb": 5.2,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-09-16 01:24:36",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "0227d262dd3e6f0f9f68db65754fd877",
+        "sha256": "e82c82b4245ef502bd93bc543d4f5968f4ee8043fa7556ffebcb34f30651fc9b"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\flutter\\skills\\flutter-implement-json-serialization\\SKILL.md",
+        "name": "SKILL.md",
+        "extension": ".md",
+        "size_kb": 5.52,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-09-16 01:24:36",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "af90e41997cc917368381fce352cfd4e",
+        "sha256": "05a4478e0a3d119f26ae6e6983da3d5c2ea134763aeff59a06cef346bef391b1"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\flutter\\skills\\flutter-setup-declarative-routing\\SKILL.md",
+        "name": "SKILL.md",
+        "extension": ".md",
+        "size_kb": 8.01,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-09-16 01:24:36",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "504977d8957249afaaa9a5c95219880e",
+        "sha256": "3a52fc5663cf37d68b6e096ef3e59f5056a01e9151b64cdf0728672a13398953"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\flutter\\skills\\flutter-setup-localization\\SKILL.md",
+        "name": "SKILL.md",
+        "extension": ".md",
+        "size_kb": 5.78,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-09-16 01:24:36",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "3e240c27963f9a6f839306fb80d91e4d",
+        "sha256": "dda4ef8b74976a3e51faa43d7ad00f03eab64d6d5ed0ef89cf4184a04196da17"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\flutter\\skills\\flutter-use-http-package\\SKILL.md",
+        "name": "SKILL.md",
+        "extension": ".md",
+        "size_kb": 6.3,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-09-16 01:24:36",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "8171aee8fb2232ea758d0ae4115409f2",
+        "sha256": "439fec047f07e9ec7cd387bf506801bb11b2b9037e5d2c5c03602360532980c4"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\google-antigravity-sdk\\installed_version.json",
+        "name": "installed_version.json",
+        "extension": ".json",
+        "size_kb": 0.02,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-09-16 00:59:33",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "f5fd5f50cad5417483915ed512d42ee4",
+        "sha256": "6b395933733c3fedbc499ee41cee03ae797c863fbb531e91f402d8e0df749071"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\google-antigravity-sdk\\plugin.json",
+        "name": "plugin.json",
+        "extension": ".json",
+        "size_kb": 0.28,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-09-16 01:24:36",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "d7244d2edc30b37628598acfed7dd16e",
+        "sha256": "d39ebc652873f340dd3f9edeb910fd4bd2145b959d13a336be1bdace045f1c33"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\google-antigravity-sdk\\skills\\google-antigravity-sdk\\SKILL.md",
+        "name": "SKILL.md",
+        "extension": ".md",
+        "size_kb": 7.18,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-09-16 01:24:36",
+        "is_hidden": false,
+        "is_suspicious_ext": false,
+        "md5": "aca4c2d7a7d35c65dfa5d07b95c7addc",
+        "sha256": "0f01d763ab1cf83aaaa90255865a7e12cf109eb2977fb60f30361e09c1dca1cf"
+      }
+    ],
+    "suspicious_extension_files": [
+      {
+        "path": "C:\\Users\\imran\\.gemini\\antigravity\\bin\\webm_encoder.exe",
+        "name": "webm_encoder.exe",
+        "extension": ".exe",
+        "size_kb": 13296.0,
+        "created": "2026-09-16 00:59:33",
+        "modified": "2026-09-16 00:59:33",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": true,
+        "md5": "9877dc8db1f089c72a8511104b5f0cb3",
+        "sha256": "1c01cfecd141925077577c82442ed89821ab3b2fb8613c507d795a7cc0d25fba"
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\chrome-devtools-plugin\\skills\\memory-leak-debugging\\references\\compare_snapshots.js",
+        "name": "compare_snapshots.js",
+        "extension": ".js",
+        "size_kb": 3.03,
+        "created": "2026-09-16 00:59:32",
+        "modified": "2026-09-16 00:59:32",
+        "accessed": "2026-10-28 13:06:35",
+        "is_hidden": false,
+        "is_suspicious_ext": true,
+        "md5": "39df495f66fbf594068553b7ca04cf95",
+        "sha256": "9de364f064b9b8c970b172e09c4be60a6cdc46e80060f9177b223ee3e8f2a781"
+      }
+    ],
+    "hidden_files": [
+      {
+        "path": "C:\\Users\\imran\\NTUSER.DAT",
+        "size_kb": 16384.0
+      },
+      {
+        "path": "C:\\Users\\imran\\ntuser.dat.LOG1",
+        "size_kb": 4097.0
+      },
+      {
+        "path": "C:\\Users\\imran\\ntuser.dat.LOG2",
+        "size_kb": 4085.0
+      },
+      {
+        "path": "C:\\Users\\imran\\NTUSER.DAT{5926e411-985c-11f1-a6d4-2c3b70d69573}.TM.blf",
+        "size_kb": 72.0
+      },
+      {
+        "path": "C:\\Users\\imran\\NTUSER.DAT{5926e411-985c-11f1-a6d4-2c3b70d69573}.TM.blf.cnpf",
+        "size_kb": 4.0
+      },
+      {
+        "path": "C:\\Users\\imran\\NTUSER.DAT{5926e411-985c-11f1-a6d4-2c3b70d69573}.TMContainer00000000000000000001.regtrans-ms",
+        "size_kb": 548.0
+      },
+      {
+        "path": "C:\\Users\\imran\\NTUSER.DAT{5926e411-985c-11f1-a6d4-2c3b70d69573}.TMContainer00000000000000000001.regtrans-ms.cnpf",
+        "size_kb": 4.0
+      },
+      {
+        "path": "C:\\Users\\imran\\NTUSER.DAT{5926e411-985c-11f1-a6d4-2c3b70d69573}.TMContainer00000000000000000002.regtrans-ms",
+        "size_kb": 548.0
+      },
+      {
+        "path": "C:\\Users\\imran\\NTUSER.DAT{5926e411-985c-11f1-a6d4-2c3b70d69573}.TMContainer00000000000000000002.regtrans-ms.cnpf",
+        "size_kb": 4.0
+      },
+      {
+        "path": "C:\\Users\\imran\\ntuser.ini",
+        "size_kb": 0.02
+      },
+      {
+        "path": "C:\\Users\\imran\\.copilot\\logs\\.copilot-log.lock",
+        "size_kb": 0.0
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\antigravity\\builtin\\.checksum",
+        "size_kb": 0.07
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\.migrated",
+        "size_kb": 0.0
+      },
+      {
+        "path": "C:\\Users\\imran\\.gemini\\config\\plugins\\firebase\\skills\\xcode_project_setup\\scripts\\xcode_spm_setup\\.gitignore",
+        "size_kb": 0.15
+      },
+      {
+        "path": "C:\\Users\\imran\\.gradle\\caches\\9.7.1\\transforms\\00517e19caa6a21906863aab86129d66\\transformed\\.gradle-instrumented-classpath.marker",
+        "size_kb": 0.0
+      },
+      {
+        "path": "C:\\Users\\imran\\.gradle\\caches\\9.7.1\\transforms\\0096420386cd9175a0875df8a70b1892\\transformed\\.gradle-instrumented-classpath.marker",
+        "size_kb": 0.0
+      },
+      {
+        "path": "C:\\Users\\imran\\.gradle\\caches\\9.7.1\\transforms\\00d2dcde060038a3fb6f9774e315ffbe\\transformed\\.gradle-agent-instrumented-external.marker",
+        "size_kb": 0.0
+      },
+      {
+        "path": "C:\\Users\\imran\\.gradle\\caches\\9.7.1\\transforms\\00d2dcde060038a3fb6f9774e315ffbe\\transformed\\.gradle-instrumented-classpath.marker",
+        "size_kb": 0.0
+      },
+      {
+        "path": "C:\\Users\\imran\\.gradle\\caches\\9.7.1\\transforms\\02101700b2b96c2a474a89a2a8272f27\\transformed\\.gradle-instrumented-classpath.marker",
+        "size_kb": 0.0
+      },
+      {
+        "path": "C:\\Users\\imran\\.gradle\\caches\\9.7.1\\transforms\\0323dbb8061958b88501b05cdd262560\\transformed\\.gradle-instrumented-classpath.marker",
+        "size_kb": 0.0
+      },
+      {
+        "path": "C:\\Users\\imran\\.gradle\\caches\\9.7.1\\transforms\\035c568dbf02c1a29bcd652d85cad1c8\\transformed\\.gradle-agent-instrumented-external.marker",
+        "size_kb": 0.0
+      },
+      {
+        "path": "C:\\Users\\imran\\.gradle\\caches\\9.7.1\\transforms\\035c568dbf02c1a29bcd652d85cad1c8\\transformed\\.gradle-instrumented-classpath.marker",
+        "size_kb": 0.0
+      },
+      {
+        "path": "C:\\Users\\imran\\.gradle\\caches\\9.7.1\\transforms\\0385f10617fe83ca42af847b1d6f07b6\\transformed\\.gradle-instrumented-classpath.marker",
+        "size_kb": 0.0
+      },
+      {
+        "path": "C:\\Users\\imran\\.gradle\\caches\\9.7.1\\transforms\\04173ee831e41023874898c50d9382df\\transformed\\.gradle-instrumented-classpath.marker",
+        "size_kb": 0.0
+      },
+      {
+        "path": "C:\\Users\\imran\\.gradle\\caches\\9.7.1\\transforms\\04ca2d0ab629aee12c3d91ae76f1a3d8\\transformed\\.gradle-instrumented-classpath.marker",
+        "size_kb": 0.0
+      },
+      {
+        "path": "C:\\Users\\imran\\.gradle\\caches\\9.7.1\\transforms\\06109391607c4f9928db9d639afb676f\\transformed\\.gradle-instrumented-classpath.marker",
+        "size_kb": 0.0
+      },
+      {
+        "path": "C:\\Users\\imran\\.gradle\\caches\\9.7.1\\transforms\\084c4bf51f441001e5dcba6059620185\\transformed\\.gradle-instrumented-classpath.marker",
+        "size_kb": 0.0
+      },
+      {
+        "path": "C:\\Users\\imran\\.gradle\\caches\\9.7.1\\transforms\\088eeb9a0b9a9b3242671ac6823f03cf\\transformed\\.gradle-instrumented-classpath.marker",
+        "size_kb": 0.0
+      },
+      {
+        "path": "C:\\Users\\imran\\.gradle\\caches\\9.7.1\\transforms\\08a0d76286f71477849af7a9b4be6496\\transformed\\.gradle-instrumented-classpath.marker",
+        "size_kb": 0.0
+      },
+      {
+        "path": "C:\\Users\\imran\\.gradle\\caches\\9.7.1\\transforms\\08aecfc2923d9c178969d7e1ecdeb88d\\transformed\\.gradle-instrumented-classpath.marker",
+        "size_kb": 0.0
+      },
+      {
+        "path": "C:\\Users\\imran\\.gradle\\caches\\9.7.1\\transforms\\08eeb29e24bf69709be5a3a0e34c974a\\transformed\\.gradle-agent-instrumented-external.marker",
+        "size_kb": 0.0
+      },
+      {
+        "path": "C:\\Users\\imran\\.gradle\\caches\\9.7.1\\transforms\\08eeb29e24bf69709be5a3a0e34c974a\\transformed\\.gradle-instrumented-classpath.marker",
+        "size_kb": 0.0
+      },
+      {
+        "path": "C:\\Users\\imran\\.gradle\\caches\\9.7.1\\transforms\\093d56e80d72a9e28798eb5ccdac22a5\\transformed\\.gradle-instrumented-classpath.marker",
+        "size_kb": 0.0
+      },
+      {
+        "path": "C:\\Users\\imran\\.gradle\\caches\\9.7.1\\transforms\\0abe164d2028fa5fa328c5ea327a40bf\\transformed\\.gradle-agent-instrumented-external.marker",
+        "size_kb": 0.0
+      },
+      {
+        "path": "C:\\Users\\imran\\.gradle\\caches\\9.7.1\\transforms\\0abe164d2028fa5fa328c5ea327a40bf\\transformed\\.gradle-instrumented-classpath.marker",
+        "size_kb": 0.0
+      },
+      {
+        "path": "C:\\Users\\imran\\.gradle\\caches\\9.7.1\\transforms\\0b86d220d36f78945bcbc216ae96b777\\transformed\\.gradle-instrumented-classpath.marker",
+        "size_kb": 0.0
+      },
+      {
+        "path": "C:\\Users\\imran\\.gradle\\caches\\9.7.1\\transforms\\0cc918c0919696bcc2f796114f1d84cc\\transformed\\.gradle-instrumented-classpath.marker",
+        "size_kb": 0.0
+      },
+      {
+        "path": "C:\\Users\\imran\\.gradle\\caches\\9.7.1\\transforms\\0cf182d6abfec854f55288467bde250a\\transformed\\.gradle-agent-instrumented-external.marker",
+        "size_kb": 0.0
+      },
+      {
+        "path": "C:\\Users\\imran\\.gradle\\caches\\9.7.1\\transforms\\0cf182d6abfec854f55288467bde250a\\transformed\\.gradle-instrumented-classpath.marker",
+        "size_kb": 0.0
+      },
+      {
+        "path": "C:\\Users\\imran\\.gradle\\caches\\9.7.1\\transforms\\0d5d3d6c39a498b185774de629fbce0c\\transformed\\.gradle-instrumented-classpath.marker",
+        "size_kb": 0.0
+      },
+      {
+        "path": "C:\\Users\\imran\\.gradle\\caches\\9.7.1\\transforms\\0e5245cedaf833c4b7197430d3a4e62f\\transformed\\.gradle-instrumented-classpath.marker",
+        "size_kb": 0.0
+      },
+      {
+        "path": "C:\\Users\\imran\\.gradle\\caches\\9.7.1\\transforms\\0e5bae5dddf2dbaf51a58a53e47cdcf3\\transformed\\.gradle-instrumented-classpath.marker",
+        "size_kb": 0.0
+      },
+      {
+        "path": "C:\\Users\\imran\\.gradle\\caches\\9.7.1\\transforms\\0f1826b550978e8ba005e7d0cdca0a96\\transformed\\.gradle-agent-instrumented-external.marker",
+        "size_kb": 0.0
+      },
+      {
+        "path": "C:\\Users\\imran\\.gradle\\caches\\9.7.1\\transforms\\0f1826b550978e8ba005e7d0cdca0a96\\transformed\\.gradle-instrumented-classpath.marker",
+        "size_kb": 0.0
+      },
+      {
+        "path": "C:\\Users\\imran\\.gradle\\caches\\9.7.1\\transforms\\0f477049fa4074db997010db518d3c89\\transformed\\.gradle-instrumented-classpath.marker",
+        "size_kb": 0.0
+      },
+      {
+        "path": "C:\\Users\\imran\\.gradle\\caches\\9.7.1\\transforms\\0fbd32d384635df50eda5722ec6273ce\\transformed\\.gradle-agent-instrumented-external.marker",
+        "size_kb": 0.0
+      },
+      {
+        "path": "C:\\Users\\imran\\.gradle\\caches\\9.7.1\\transforms\\0fbd32d384635df50eda5722ec6273ce\\transformed\\.gradle-instrumented-classpath.marker",
+        "size_kb": 0.0
+      },
+      {
+        "path": "C:\\Users\\imran\\.gradle\\caches\\9.7.1\\transforms\\0fc3c5e2a5866f15aad1e571fe9d705e\\transformed\\.gradle-instrumented-classpath.marker",
+        "size_kb": 0.0
+      },
+      {
+        "path": "C:\\Users\\imran\\.gradle\\caches\\9.7.1\\transforms\\10011b2d4374e8014f026e8c7c6475b4\\transformed\\.gradle-agent-instrumented-external.marker",
+        "size_kb": 0.0
+      },
+      {
+        "path": "C:\\Users\\imran\\.gradle\\caches\\9.7.1\\transforms\\10011b2d4374e8014f026e8c7c6475b4\\transformed\\.gradle-instrumented-classpath.marker",
+        "size_kb": 0.0
+      }
+    ],
+    "large_files": [
+      {
+        "path": "C:\\Users\\imran\\.gradle\\caches\\9.7.1\\transforms\\a431bff6f90092fdf8c7f31b9853f0c7\\transformed\\instrumented\\instrumented-kotlin-compiler-embeddable-1.8.0.jar",
+        "size_mb": 137.49
+      },
+      {
+        "path": "C:\\Users\\imran\\.gradle\\caches\\modules-2\\files-2.1\\org.jetbrains.kotlin\\kotlin-compiler-embeddable\\1.8.0\\eb9118d4bcceaa2a94b2ae2a33a4ddba7c9a947f\\kotlin-compiler-embeddable-1.8.0.jar",
+        "size_mb": 51.28
+      },
+      {
+        "path": "C:\\Users\\imran\\.gradle\\wrapper\\dists\\gradle-9.7.1-bin\\1w1c7tv4s851m17nbqdsro2tv\\gradle-9.7.1\\lib\\kotlin-compiler-embeddable-2.4.0.jar",
+        "size_mb": 57.56
+      },
+      {
+        "path": "C:\\Users\\imran\\.gradle\\wrapper\\dists\\gradle-9.8.1-bin\\a2l6ltp3k1vth6lwipzm5p2jp\\gradle-9.8.1-bin.zip.part",
+        "size_mb": 115.88
+      },
+      {
+        "path": "C:\\Users\\imran\\.vscode\\extensions\\ms-vscode.cpptools-1.35.6-win32-x64\\LLVM\\bin\\clang-tidy.exe",
+        "size_mb": 84.56
+      },
+      {
+        "path": "C:\\Users\\imran\\.vscode\\extensions\\redhat.java-1.58.0-win32-x64\\jre\\25.0.4.1-win32-x86_64\\lib\\modules",
+        "size_mb": 52.86
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\antigravity-updater\\installer.exe",
+        "size_mb": 142.92
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\b1\\Saved\\D3DDriverByteCodeBlob_V4318_D8093_S-1975644100_R161.ushaderprecache",
+        "size_mb": 616.0
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\BraveSoftware\\Brave-Browser\\Application\\158.1.100.59\\chrome.dll",
+        "size_mb": 322.93
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\BraveSoftware\\Brave-Browser\\Application\\158.1.100.59\\Installer\\chrome.7z",
+        "size_mb": 543.04
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\BraveSoftware\\Brave-Browser\\User Data\\component_crx_cache\\e1809ac4523fcbe1261f1e1c4c92fc2d735a50fbbdd37f39d3272da5ba5268ac",
+        "size_mb": 118.67
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\BraveSoftware\\Brave-Browser\\User Data\\Default\\Cache\\Cache_Data\\data_3",
+        "size_mb": 80.01
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\CrashDumps\\WWE2K26_x64.exe.25904.dmp",
+        "size_mb": 490.22
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Discord\\app-1.0.9188\\Discord.exe",
+        "size_mb": 171.47
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Discord\\app-1.0.9265\\Discord.exe",
+        "size_mb": 209.52
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Discord\\packages\\Discord-1.0.9188-full.nupkg",
+        "size_mb": 109.58
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Filee\\engines\\jre\\lib\\modules",
+        "size_mb": 95.27
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Filee\\engines\\libreoffice\\program\\mergedlo.dll",
+        "size_mb": 141.05
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Google\\Chrome\\User Data\\extensions_crx_cache\\26db5380850247a7254edb40b4b4154806b152f966557f3a69269f87eaeaf54a",
+        "size_mb": 74.13
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Google\\Chrome\\User Data\\OptGuideOnDeviceModel\\2025.8.8.1141\\weights.bin",
+        "size_mb": 4072.12
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Microsoft\\Edge\\User Data\\component_crx_cache\\f081de18a604e95a175eaf4dd91b35b7f17ad4de24ee2f20eeb034c979bbcccb",
+        "size_mb": 155.47
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Microsoft\\Edge\\User Data\\ProvenanceData\\2025.10.7.5\\vti-b-p32-visual.quant.ort",
+        "size_mb": 168.59
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Microsoft\\vscode-cpptools\\18927540e636c1117b18a59d54e7dc4c\\.BROWSE.VC.DB",
+        "size_mb": 56.4
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Microsoft\\vscode-cpptools\\e01eab0115e339c3dc619d2fa6d64853\\.BROWSE.VC.DB",
+        "size_mb": 87.88
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Microsoft\\vscode-cpptools\\ipch\\3a86f7faaae9354e\\COPYCONSTRUCTOR.ipch",
+        "size_mb": 71.94
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Microsoft\\vscode-cpptools\\ipch\\3c8b15c2febd6b73\\DIAMOND_POWER.ipch",
+        "size_mb": 63.38
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Microsoft\\vscode-cpptools\\ipch\\494153bac21fb213\\FIRST.ipch",
+        "size_mb": 63.38
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Microsoft\\vscode-cpptools\\ipch\\54b4937994996866\\MAIN.ipch",
+        "size_mb": 223.19
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Microsoft\\vscode-cpptools\\ipch\\69b01e53878b6c07\\FIRST.ipch",
+        "size_mb": 63.19
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Microsoft\\vscode-cpptools\\ipch\\80792c5354a0a2d0\\Q4.ipch",
+        "size_mb": 74.56
+      }
+    ],
+    "temp_directory_files": [
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Temp\\.ses",
+        "size_kb": 0.05,
+        "modified": "2026-11-27 13:09:18"
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Temp\\12587f31-73e6-4aa9-b0b2-5dc9924c684c.tmp",
+        "size_kb": 0.0,
+        "modified": "2026-11-27 13:29:07"
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Temp\\32fa00cb-bf8e-4a57-be82-c98c9af251b1.tmp",
+        "size_kb": 0.0,
+        "modified": "2026-11-27 13:29:51"
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Temp\\428ca458-3b62-41a1-af1c-3357fb0dab2c.tmp",
+        "size_kb": 5715.19,
+        "modified": "2026-11-27 13:29:13"
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Temp\\559dacad-6f8e-474b-bf05-b41f4e7f059e.tmp",
+        "size_kb": 0.0,
+        "modified": "2026-11-27 12:37:17"
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Temp\\6726.tmp",
+        "size_kb": 0.0,
+        "modified": "2026-11-27 12:36:51"
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Temp\\6C86.tmp",
+        "size_kb": 0.0,
+        "modified": "2026-11-27 12:36:52"
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Temp\\77347b96-9525-4088-a6c3-1ceca3f13425.tmp",
+        "size_kb": 0.0,
+        "modified": "2026-11-27 13:27:25"
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Temp\\790B.tmp",
+        "size_kb": 0.0,
+        "modified": "2026-11-27 12:36:56"
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Temp\\8b7a03e4-2499-4b23-a749-b82676584c30.tmp",
+        "size_kb": 1902.94,
+        "modified": "2026-11-27 12:38:05"
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Temp\\b53bf0c8-5cf3-4752-9867-874902e08b61.tmp",
+        "size_kb": 0.0,
+        "modified": "2026-11-27 12:37:21"
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Temp\\cv_debug.log",
+        "size_kb": 18.22,
+        "modified": "2026-11-26 20:48:51"
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Temp\\e5bcc76c-1add-4193-9bd5-5df1f8764d87.tmp",
+        "size_kb": 0.0,
+        "modified": "2026-11-27 12:37:32"
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Temp\\IMRAN-20261125-1856.log",
+        "size_kb": 673.09,
+        "modified": "2026-11-25 18:56:15"
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Temp\\IMRAN-20261125-1856a.log",
+        "size_kb": 673.5,
+        "modified": "2026-11-25 18:56:23"
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Temp\\IMRAN-20261125-2250.log",
+        "size_kb": 673.84,
+        "modified": "2026-11-25 22:50:31"
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Temp\\IMRAN-20261125-2257.log",
+        "size_kb": 673.73,
+        "modified": "2026-11-25 22:57:16"
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Temp\\IMRAN-20261126-1737.log",
+        "size_kb": 803.69,
+        "modified": "2026-11-26 17:37:44"
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Temp\\IMRAN-20261126-1813.log",
+        "size_kb": 674.04,
+        "modified": "2026-11-26 18:13:34"
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Temp\\IMRAN-20261126-2054.log",
+        "size_kb": 672.04,
+        "modified": "2026-11-26 20:54:03"
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Temp\\IMRAN-20261126-2204.log",
+        "size_kb": 674.03,
+        "modified": "2026-11-26 22:04:55"
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Temp\\IMRAN-20261126-2214.log",
+        "size_kb": 673.96,
+        "modified": "2026-11-26 22:14:41"
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Temp\\IMRAN-20261126-2329.log",
+        "size_kb": 674.29,
+        "modified": "2026-11-26 23:29:10"
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Temp\\IMRAN-20261127-1251.log",
+        "size_kb": 806.52,
+        "modified": "2026-11-27 12:51:58"
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Temp\\IMRAN-20261127-1323.log",
+        "size_kb": 672.08,
+        "modified": "2026-11-27 13:23:20"
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Temp\\mat-debug-10100.log",
+        "size_kb": 0.0,
+        "modified": "2026-11-25 18:41:49"
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Temp\\mat-debug-10132.log",
+        "size_kb": 0.0,
+        "modified": "2026-11-26 17:23:03"
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Temp\\mat-debug-11276.log",
+        "size_kb": 0.0,
+        "modified": "2026-11-26 22:52:31"
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Temp\\mat-debug-13776.log",
+        "size_kb": 0.0,
+        "modified": "2026-11-26 17:17:30"
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Temp\\mat-debug-15320.log",
+        "size_kb": 0.0,
+        "modified": "2026-11-26 17:45:56"
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Temp\\mat-debug-15972.log",
+        "size_kb": 0.0,
+        "modified": "2026-11-26 23:52:31"
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Temp\\mat-debug-17260.log",
+        "size_kb": 0.0,
+        "modified": "2026-11-26 20:12:48"
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Temp\\mat-debug-18076.log",
+        "size_kb": 0.0,
+        "modified": "2026-11-26 16:33:08"
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Temp\\mat-debug-18640.log",
+        "size_kb": 0.0,
+        "modified": "2026-11-25 21:46:31"
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Temp\\mat-debug-18916.log",
+        "size_kb": 0.0,
+        "modified": "2026-11-26 14:55:36"
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Temp\\mat-debug-19140.log",
+        "size_kb": 0.0,
+        "modified": "2026-11-26 15:49:25"
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Temp\\mat-debug-19384.log",
+        "size_kb": 0.0,
+        "modified": "2026-11-26 17:24:48"
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Temp\\mat-debug-20172.log",
+        "size_kb": 0.0,
+        "modified": "2026-11-26 15:49:27"
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Temp\\mat-debug-20192.log",
+        "size_kb": 0.0,
+        "modified": "2026-11-26 14:55:37"
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Temp\\mat-debug-20332.log",
+        "size_kb": 0.0,
+        "modified": "2026-11-26 17:17:25"
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Temp\\mat-debug-20384.log",
+        "size_kb": 0.0,
+        "modified": "2026-11-26 14:55:37"
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Temp\\mat-debug-20532.log",
+        "size_kb": 0.0,
+        "modified": "2026-11-26 17:17:24"
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Temp\\mat-debug-20540.log",
+        "size_kb": 0.0,
+        "modified": "2026-11-26 15:49:30"
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Temp\\mat-debug-20724.log",
+        "size_kb": 0.0,
+        "modified": "2026-11-27 12:46:52"
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Temp\\mat-debug-21392.log",
+        "size_kb": 0.0,
+        "modified": "2026-11-26 14:55:40"
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Temp\\mat-debug-21532.log",
+        "size_kb": 0.0,
+        "modified": "2026-11-27 12:37:17"
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Temp\\mat-debug-21672.log",
+        "size_kb": 0.0,
+        "modified": "2026-11-27 12:37:22"
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Temp\\mat-debug-21724.log",
+        "size_kb": 0.0,
+        "modified": "2026-11-25 18:29:55"
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Temp\\mat-debug-21888.log",
+        "size_kb": 0.0,
+        "modified": "2026-11-26 17:23:05"
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Temp\\mat-debug-22052.log",
+        "size_kb": 0.0,
+        "modified": "2026-11-27 12:37:16"
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Temp\\mat-debug-22156.log",
+        "size_kb": 0.0,
+        "modified": "2026-11-25 18:41:50"
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Temp\\mat-debug-22352.log",
+        "size_kb": 0.0,
+        "modified": "2026-11-25 18:41:52"
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Temp\\mat-debug-22388.log",
+        "size_kb": 0.0,
+        "modified": "2026-11-26 14:57:43"
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Temp\\mat-debug-22440.log",
+        "size_kb": 0.0,
+        "modified": "2026-11-26 17:23:08"
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Temp\\mat-debug-22772.log",
+        "size_kb": 0.0,
+        "modified": "2026-11-26 15:49:56"
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Temp\\mat-debug-2300.log",
+        "size_kb": 0.0,
+        "modified": "2026-11-26 21:50:23"
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Temp\\mat-debug-24740.log",
+        "size_kb": 0.0,
+        "modified": "2026-11-26 17:17:26"
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Temp\\mat-debug-24808.log",
+        "size_kb": 0.0,
+        "modified": "2026-11-25 20:46:11"
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Temp\\mat-debug-27596.log",
+        "size_kb": 0.0,
+        "modified": "2026-11-26 20:52:28"
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Temp\\mat-debug-27900.log",
+        "size_kb": 0.0,
+        "modified": "2026-11-25 22:45:34"
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Temp\\mat-debug-28576.log",
+        "size_kb": 0.0,
+        "modified": "2026-11-25 18:31:36"
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Temp\\mat-debug-29432.log",
+        "size_kb": 0.0,
+        "modified": "2026-11-25 18:57:18"
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Temp\\mat-debug-3344.log",
+        "size_kb": 0.0,
+        "modified": "2026-11-25 18:29:50"
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Temp\\mat-debug-35400.log",
+        "size_kb": 0.0,
+        "modified": "2026-11-26 00:46:31"
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Temp\\mat-debug-35756.log",
+        "size_kb": 0.0,
+        "modified": "2026-11-26 00:46:31"
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Temp\\mat-debug-37212.log",
+        "size_kb": 0.0,
+        "modified": "2026-11-25 23:46:30"
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Temp\\mat-debug-5244.log",
+        "size_kb": 0.0,
+        "modified": "2026-11-25 18:43:30"
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Temp\\mat-debug-5912.log",
+        "size_kb": 0.0,
+        "modified": "2026-11-27 12:39:19"
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Temp\\mat-debug-6536.log",
+        "size_kb": 0.0,
+        "modified": "2026-11-25 18:42:19"
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Temp\\mat-debug-6800.log",
+        "size_kb": 0.0,
+        "modified": "2026-11-26 15:52:22"
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Temp\\mat-debug-8832.log",
+        "size_kb": 0.0,
+        "modified": "2026-11-25 20:36:42"
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Temp\\prep_bundle_js_V8_perf.cache",
+        "size_kb": 445.29,
+        "modified": "2026-11-25 22:40:06"
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Temp\\prep_jsi-internal___host-function-manager_js_V8_perf.cache",
+        "size_kb": 0.78,
+        "modified": "2026-11-25 22:40:06"
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Temp\\StructuredQuery.log",
+        "size_kb": 269.98,
+        "modified": "2026-11-26 23:53:18"
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Temp\\vscode-inno-updater-1795627142.log",
+        "size_kb": 2.09,
+        "modified": "2026-11-25 22:49:02"
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Temp\\vscode-inno-updater-1795765217.log",
+        "size_kb": 2.09,
+        "modified": "2026-11-27 13:10:17"
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Temp\\vscode-inno-updater-1795766246.log",
+        "size_kb": 2.09,
+        "modified": "2026-11-27 13:27:26"
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Temp\\wct2E2E.tmp",
+        "size_kb": 103.61,
+        "modified": "2026-11-24 04:25:38"
+      },
+      {
+        "path": "C:\\Users\\imran\\AppData\\Local\\Temp\\wct3B0A.tmp",
+        "size_kb": 103.61,
+        "modified": "2026-11-24 04:25:38"
+      }
+    ]
+  },
+  "virustotal": [
+    {
+      "status": "found",
+      "hash": "1c01cfecd141925077577c82442ed89821ab3b2fb8613c507d795a7cc0d25fba",
+      "malicious": 0,
+      "suspicious": 0,
+      "undetected": 71,
+      "total_engines": 71,
+      "detection_rate": "0/71",
+      "verdict": "CLEAN",
+      "detections": [],
+      "vt_link": "https://www.virustotal.com/gui/file/1c01cfecd141925077577c82442ed89821ab3b2fb8613c507d795a7cc0d25fba",
+      "file_path": "C:\\Users\\imran\\.gemini\\antigravity\\bin\\webm_encoder.exe",
+      "file_name": "webm_encoder.exe"
+    },
+    {
+      "status": "found",
+      "hash": "9de364f064b9b8c970b172e09c4be60a6cdc46e80060f9177b223ee3e8f2a781",
+      "malicious": 0,
+      "suspicious": 0,
+      "undetected": 60,
+      "total_engines": 60,
+      "detection_rate": "0/60",
+      "verdict": "CLEAN",
+      "detections": [],
+      "vt_link": "https://www.virustotal.com/gui/file/9de364f064b9b8c970b172e09c4be60a6cdc46e80060f9177b223ee3e8f2a781",
+      "file_path": "C:\\Users\\imran\\.gemini\\config\\plugins\\chrome-devtools-plugin\\skills\\memory-leak-debugging\\references\\compare_snapshots.js",
+      "file_name": "compare_snapshots.js"
+    }
+  ],
+  "timeline": [
+    {
+      "timestamp": "2026-09-16 00:59:32",
+      "category": "SUSPICIOUS FILE",
+      "severity": "HIGH",
+      "description": "Suspicious file [.js]: skills\\memory-leak-debugging\\references\\compare_snapshots.js | MD5: 39df495f66fbf594...",
+      "source": "DISK"
+    },
+    {
+      "timestamp": "2026-09-16 00:59:33",
+      "category": "SUSPICIOUS FILE",
+      "severity": "HIGH",
+      "description": "Suspicious file [.exe]: C:\\Users\\imran\\.gemini\\antigravity\\bin\\webm_encoder.exe | MD5: 9877dc8db1f089c7...",
+      "source": "DISK"
+    },
+    {
+      "timestamp": "",
+      "category": "HIDDEN FILE",
+      "severity": "MEDIUM",
+      "description": "Hidden file detected: C:\\Users\\imran\\NTUSER.DAT (16384.0 KB)",
+      "source": "DISK"
+    },
+    {
+      "timestamp": "",
+      "category": "HIDDEN FILE",
+      "severity": "MEDIUM",
+      "description": "Hidden file detected: C:\\Users\\imran\\ntuser.dat.LOG1 (4097.0 KB)",
+      "source": "DISK"
+    },
+    {
+      "timestamp": "",
+      "category": "HIDDEN FILE",
+      "severity": "MEDIUM",
+      "description": "Hidden file detected: C:\\Users\\imran\\ntuser.dat.LOG2 (4085.0 KB)",
+      "source": "DISK"
+    },
+    {
+      "timestamp": "",
+      "category": "HIDDEN FILE",
+      "severity": "MEDIUM",
+      "description": "Hidden file detected: C:\\Users\\imran\\NTUSER.DAT{5926e411-985c-11f1-a6d4-2c3b70d69573}.TM.blf (72.0 KB)",
+      "source": "DISK"
+    },
+    {
+      "timestamp": "",
+      "category": "HIDDEN FILE",
+      "severity": "MEDIUM",
+      "description": "Hidden file detected: ers\\imran\\NTUSER.DAT{5926e411-985c-11f1-a6d4-2c3b70d69573}.TM.blf.cnpf (4.0 KB)",
+      "source": "DISK"
+    },
+    {
+      "timestamp": "",
+      "category": "HIDDEN FILE",
+      "severity": "MEDIUM",
+      "description": "Hidden file detected: 5c-11f1-a6d4-2c3b70d69573}.TMContainer00000000000000000001.regtrans-ms (548.0 KB)",
+      "source": "DISK"
+    },
+    {
+      "timestamp": "",
+      "category": "HIDDEN FILE",
+      "severity": "MEDIUM",
+      "description": "Hidden file detected: f1-a6d4-2c3b70d69573}.TMContainer00000000000000000001.regtrans-ms.cnpf (4.0 KB)",
+      "source": "DISK"
+    },
+    {
+      "timestamp": "",
+      "category": "HIDDEN FILE",
+      "severity": "MEDIUM",
+      "description": "Hidden file detected: 5c-11f1-a6d4-2c3b70d69573}.TMContainer00000000000000000002.regtrans-ms (548.0 KB)",
+      "source": "DISK"
+    },
+    {
+      "timestamp": "",
+      "category": "HIDDEN FILE",
+      "severity": "MEDIUM",
+      "description": "Hidden file detected: f1-a6d4-2c3b70d69573}.TMContainer00000000000000000002.regtrans-ms.cnpf (4.0 KB)",
+      "source": "DISK"
+    },
+    {
+      "timestamp": "",
+      "category": "HIDDEN FILE",
+      "severity": "MEDIUM",
+      "description": "Hidden file detected: C:\\Users\\imran\\ntuser.ini (0.02 KB)",
+      "source": "DISK"
+    },
+    {
+      "timestamp": "",
+      "category": "HIDDEN FILE",
+      "severity": "MEDIUM",
+      "description": "Hidden file detected: C:\\Users\\imran\\.copilot\\logs\\.copilot-log.lock (0.0 KB)",
+      "source": "DISK"
+    },
+    {
+      "timestamp": "",
+      "category": "HIDDEN FILE",
+      "severity": "MEDIUM",
+      "description": "Hidden file detected: C:\\Users\\imran\\.gemini\\antigravity\\builtin\\.checksum (0.07 KB)",
+      "source": "DISK"
+    },
+    {
+      "timestamp": "",
+      "category": "HIDDEN FILE",
+      "severity": "MEDIUM",
+      "description": "Hidden file detected: C:\\Users\\imran\\.gemini\\config\\.migrated (0.0 KB)",
+      "source": "DISK"
+    },
+    {
+      "timestamp": "",
+      "category": "HIDDEN FILE",
+      "severity": "MEDIUM",
+      "description": "Hidden file detected: firebase\\skills\\xcode_project_setup\\scripts\\xcode_spm_setup\\.gitignore (0.15 KB)",
+      "source": "DISK"
+    },
+    {
+      "timestamp": "",
+      "category": "HIDDEN FILE",
+      "severity": "MEDIUM",
+      "description": "Hidden file detected: a21906863aab86129d66\\transformed\\.gradle-instrumented-classpath.marker (0.0 KB)",
+      "source": "DISK"
+    },
+    {
+      "timestamp": "",
+      "category": "HIDDEN FILE",
+      "severity": "MEDIUM",
+      "description": "Hidden file detected: 9175a0875df8a70b1892\\transformed\\.gradle-instrumented-classpath.marker (0.0 KB)",
+      "source": "DISK"
+    },
+    {
+      "timestamp": "",
+      "category": "HIDDEN FILE",
+      "severity": "MEDIUM",
+      "description": "Hidden file detected: b6f9774e315ffbe\\transformed\\.gradle-agent-instrumented-external.marker (0.0 KB)",
+      "source": "DISK"
+    },
+    {
+      "timestamp": "",
+      "category": "HIDDEN FILE",
+      "severity": "MEDIUM",
+      "description": "Hidden file detected: 38a3fb6f9774e315ffbe\\transformed\\.gradle-instrumented-classpath.marker (0.0 KB)",
+      "source": "DISK"
+    },
+    {
+      "timestamp": "",
+      "category": "HIDDEN FILE",
+      "severity": "MEDIUM",
+      "description": "Hidden file detected: 6c2a474a89a2a8272f27\\transformed\\.gradle-instrumented-classpath.marker (0.0 KB)",
+      "source": "DISK"
+    },
+    {
+      "timestamp": "",
+      "category": "HIDDEN FILE",
+      "severity": "MEDIUM",
+      "description": "Hidden file detected: 58b88501b05cdd262560\\transformed\\.gradle-instrumented-classpath.marker (0.0 KB)",
+      "source": "DISK"
+    },
+    {
+      "timestamp": "",
+      "category": "HIDDEN FILE",
+      "severity": "MEDIUM",
+      "description": "Hidden file detected: bcd652d85cad1c8\\transformed\\.gradle-agent-instrumented-external.marker (0.0 KB)",
+      "source": "DISK"
+    },
+    {
+      "timestamp": "",
+      "category": "HIDDEN FILE",
+      "severity": "MEDIUM",
+      "description": "Hidden file detected: c1a29bcd652d85cad1c8\\transformed\\.gradle-instrumented-classpath.marker (0.0 KB)",
+      "source": "DISK"
+    },
+    {
+      "timestamp": "",
+      "category": "HIDDEN FILE",
+      "severity": "MEDIUM",
+      "description": "Hidden file detected: 83ca42af847b1d6f07b6\\transformed\\.gradle-instrumented-classpath.marker (0.0 KB)",
+      "source": "DISK"
+    },
+    {
+      "timestamp": "",
+      "category": "HIDDEN FILE",
+      "severity": "MEDIUM",
+      "description": "Hidden file detected: 1023874898c50d9382df\\transformed\\.gradle-instrumented-classpath.marker (0.0 KB)",
+      "source": "DISK"
+    },
+    {
+      "timestamp": "",
+      "category": "HIDDEN FILE",
+      "severity": "MEDIUM",
+      "description": "Hidden file detected: aee12c3d91ae76f1a3d8\\transformed\\.gradle-instrumented-classpath.marker (0.0 KB)",
+      "source": "DISK"
+    },
+    {
+      "timestamp": "",
+      "category": "HIDDEN FILE",
+      "severity": "MEDIUM",
+      "description": "Hidden file detected: 4f9928db9d639afb676f\\transformed\\.gradle-instrumented-classpath.marker (0.0 KB)",
+      "source": "DISK"
+    },
+    {
+      "timestamp": "",
+      "category": "HIDDEN FILE",
+      "severity": "MEDIUM",
+      "description": "Hidden file detected: 1001e5dcba6059620185\\transformed\\.gradle-instrumented-classpath.marker (0.0 KB)",
+      "source": "DISK"
+    },
+    {
+      "timestamp": "",
+      "category": "HIDDEN FILE",
+      "severity": "MEDIUM",
+      "description": "Hidden file detected: 9b3242671ac6823f03cf\\transformed\\.gradle-instrumented-classpath.marker (0.0 KB)",
+      "source": "DISK"
+    },
+    {
+      "timestamp": "",
+      "category": "HIDDEN FILE",
+      "severity": "MEDIUM",
+      "description": "Hidden file detected: 1477849af7a9b4be6496\\transformed\\.gradle-instrumented-classpath.marker (0.0 KB)",
+      "source": "DISK"
+    },
+    {
+      "timestamp": "",
+      "category": "HIDDEN FILE",
+      "severity": "MEDIUM",
+      "description": "Hidden file detected: 9c178969d7e1ecdeb88d\\transformed\\.gradle-instrumented-classpath.marker (0.0 KB)",
+      "source": "DISK"
+    },
+    {
+      "timestamp": "",
+      "category": "HIDDEN FILE",
+      "severity": "MEDIUM",
+      "description": "Hidden file detected: be5a3a0e34c974a\\transformed\\.gradle-agent-instrumented-external.marker (0.0 KB)",
+      "source": "DISK"
+    },
+    {
+      "timestamp": "",
+      "category": "HIDDEN FILE",
+      "severity": "MEDIUM",
+      "description": "Hidden file detected: 69709be5a3a0e34c974a\\transformed\\.gradle-instrumented-classpath.marker (0.0 KB)",
+      "source": "DISK"
+    },
+    {
+      "timestamp": "",
+      "category": "HIDDEN FILE",
+      "severity": "MEDIUM",
+      "description": "Hidden file detected: a9e28798eb5ccdac22a5\\transformed\\.gradle-instrumented-classpath.marker (0.0 KB)",
+      "source": "DISK"
+    },
+    {
+      "timestamp": "",
+      "category": "HIDDEN FILE",
+      "severity": "MEDIUM",
+      "description": "Hidden file detected: 328c5ea327a40bf\\transformed\\.gradle-agent-instrumented-external.marker (0.0 KB)",
+      "source": "DISK"
+    },
+    {
+      "timestamp": "",
+      "category": "HIDDEN FILE",
+      "severity": "MEDIUM",
+      "description": "Hidden file detected: fa5fa328c5ea327a40bf\\transformed\\.gradle-instrumented-classpath.marker (0.0 KB)",
+      "source": "DISK"
+    },
+    {
+      "timestamp": "",
+      "category": "HIDDEN FILE",
+      "severity": "MEDIUM",
+      "description": "Hidden file detected: 78945bcbc216ae96b777\\transformed\\.gradle-instrumented-classpath.marker (0.0 KB)",
+      "source": "DISK"
+    },
+    {
+      "timestamp": "",
+      "category": "HIDDEN FILE",
+      "severity": "MEDIUM",
+      "description": "Hidden file detected: 96bcc2f796114f1d84cc\\transformed\\.gradle-instrumented-classpath.marker (0.0 KB)",
+      "source": "DISK"
+    },
+    {
+      "timestamp": "",
+      "category": "HIDDEN FILE",
+      "severity": "MEDIUM",
+      "description": "Hidden file detected: 55288467bde250a\\transformed\\.gradle-agent-instrumented-external.marker (0.0 KB)",
+      "source": "DISK"
+    },
+    {
+      "timestamp": "",
+      "category": "HIDDEN FILE",
+      "severity": "MEDIUM",
+      "description": "Hidden file detected: c854f55288467bde250a\\transformed\\.gradle-instrumented-classpath.marker (0.0 KB)",
+      "source": "DISK"
+    },
+    {
+      "timestamp": "",
+      "category": "HIDDEN FILE",
+      "severity": "MEDIUM",
+      "description": "Hidden file detected: 98b185774de629fbce0c\\transformed\\.gradle-instrumented-classpath.marker (0.0 KB)",
+      "source": "DISK"
+    },
+    {
+      "timestamp": "",
+      "category": "HIDDEN FILE",
+      "severity": "MEDIUM",
+      "description": "Hidden file detected: 33c4b7197430d3a4e62f\\transformed\\.gradle-instrumented-classpath.marker (0.0 KB)",
+      "source": "DISK"
+    },
+    {
+      "timestamp": "",
+      "category": "HIDDEN FILE",
+      "severity": "MEDIUM",
+      "description": "Hidden file detected: dbaf51a58a53e47cdcf3\\transformed\\.gradle-instrumented-classpath.marker (0.0 KB)",
+      "source": "DISK"
+    },
+    {
+      "timestamp": "",
+      "category": "HIDDEN FILE",
+      "severity": "MEDIUM",
+      "description": "Hidden file detected: 005e7d0cdca0a96\\transformed\\.gradle-agent-instrumented-external.marker (0.0 KB)",
+      "source": "DISK"
+    },
+    {
+      "timestamp": "",
+      "category": "HIDDEN FILE",
+      "severity": "MEDIUM",
+      "description": "Hidden file detected: 8e8ba005e7d0cdca0a96\\transformed\\.gradle-instrumented-classpath.marker (0.0 KB)",
+      "source": "DISK"
+    },
+    {
+      "timestamp": "",
+      "category": "HIDDEN FILE",
+      "severity": "MEDIUM",
+      "description": "Hidden file detected: 74db997010db518d3c89\\transformed\\.gradle-instrumented-classpath.marker (0.0 KB)",
+      "source": "DISK"
+    },
+    {
+      "timestamp": "",
+      "category": "HIDDEN FILE",
+      "severity": "MEDIUM",
+      "description": "Hidden file detected: eda5722ec6273ce\\transformed\\.gradle-agent-instrumented-external.marker (0.0 KB)",
+      "source": "DISK"
+    },
+    {
+      "timestamp": "",
+      "category": "HIDDEN FILE",
+      "severity": "MEDIUM",
+      "description": "Hidden file detected: 5df50eda5722ec6273ce\\transformed\\.gradle-instrumented-classpath.marker (0.0 KB)",
+      "source": "DISK"
+    },
+    {
+      "timestamp": "",
+      "category": "HIDDEN FILE",
+      "severity": "MEDIUM",
+      "description": "Hidden file detected: 6f15aad1e571fe9d705e\\transformed\\.gradle-instrumented-classpath.marker (0.0 KB)",
+      "source": "DISK"
+    },
+    {
+      "timestamp": "",
+      "category": "HIDDEN FILE",
+      "severity": "MEDIUM",
+      "description": "Hidden file detected: f026e8c7c6475b4\\transformed\\.gradle-agent-instrumented-external.marker (0.0 KB)",
+      "source": "DISK"
+    },
+    {
+      "timestamp": "",
+      "category": "HIDDEN FILE",
+      "severity": "MEDIUM",
+      "description": "Hidden file detected: e8014f026e8c7c6475b4\\transformed\\.gradle-instrumented-classpath.marker (0.0 KB)",
+      "source": "DISK"
+    }
+  ],
+  "timeline_summary": {
+    "CRITICAL": 0,
+    "HIGH": 2,
+    "MEDIUM": 50,
+    "INFO": 0,
+    "total": 52
+  },
+  "scan_end": "2026-11-27 13:30:13"
+}

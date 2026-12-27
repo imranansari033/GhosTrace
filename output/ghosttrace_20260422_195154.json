@@ -1,0 +1,5010 @@
+{
+  "scan_start": "2026-04-22 19:51:53",
+  "modules_run": [
+    "network"
+  ],
+  "network": {
+    "module": "Network Forensics",
+    "timestamp": "2026-04-22 19:51:54",
+    "active_connections": [
+      {
+        "pid": 9368,
+        "process": "warp-svc.exe",
+        "type": "TCP",
+        "local_ip": "127.0.2.3",
+        "local_port": 53,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "LISTEN"
+      },
+      {
+        "pid": 24776,
+        "process": "Code.exe",
+        "type": "TCP",
+        "local_ip": "172.16.0.2",
+        "local_port": 63865,
+        "remote_ip": "140.82.114.22",
+        "remote_port": 443,
+        "status": "ESTABLISHED"
+      },
+      {
+        "pid": 3944,
+        "process": "svchost.exe",
+        "type": "UDP",
+        "local_ip": "fe80::ac88:151:60f9:2683",
+        "local_port": 1900,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "NONE"
+      },
+      {
+        "pid": 6364,
+        "process": "zerotier-one_x64.exe",
+        "type": "UDP",
+        "local_ip": "2606:4700:110:8fd5:444e:be08:82c4:4024",
+        "local_port": 9993,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "NONE"
+      },
+      {
+        "pid": 6364,
+        "process": "zerotier-one_x64.exe",
+        "type": "UDP",
+        "local_ip": "2606:4700:110:8fd5:444e:be08:82c4:4024",
+        "local_port": 35271,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "NONE"
+      },
+      {
+        "pid": 6364,
+        "process": "zerotier-one_x64.exe",
+        "type": "TCP",
+        "local_ip": "::",
+        "local_port": 9993,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "LISTEN"
+      },
+      {
+        "pid": 4,
+        "process": "System",
+        "type": "UDP",
+        "local_ip": "10.12.25.206",
+        "local_port": 137,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "NONE"
+      },
+      {
+        "pid": 4,
+        "process": "System",
+        "type": "TCP",
+        "local_ip": "192.168.146.1",
+        "local_port": 139,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "LISTEN"
+      },
+      {
+        "pid": 0,
+        "process": "N/A",
+        "type": "TCP",
+        "local_ip": "172.16.0.2",
+        "local_port": 63359,
+        "remote_ip": "20.207.73.85",
+        "remote_port": 443,
+        "status": "TIME_WAIT"
+      },
+      {
+        "pid": 6364,
+        "process": "zerotier-one_x64.exe",
+        "type": "UDP",
+        "local_ip": "192.168.147.1",
+        "local_port": 9993,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "NONE"
+      },
+      {
+        "pid": 7968,
+        "process": "mysqld.exe",
+        "type": "TCP",
+        "local_ip": "127.0.0.1",
+        "local_port": 49672,
+        "remote_ip": "127.0.0.1",
+        "remote_port": 49671,
+        "status": "ESTABLISHED"
+      },
+      {
+        "pid": 0,
+        "process": "N/A",
+        "type": "TCP",
+        "local_ip": "172.16.0.2",
+        "local_port": 53329,
+        "remote_ip": "13.107.13.93",
+        "remote_port": 443,
+        "status": "TIME_WAIT"
+      },
+      {
+        "pid": 24776,
+        "process": "Code.exe",
+        "type": "TCP",
+        "local_ip": "2606:4700:110:8fd5:444e:be08:82c4:4024",
+        "local_port": 53885,
+        "remote_ip": "2620:1ec:bdf::48",
+        "remote_port": 443,
+        "status": "CLOSE_WAIT"
+      },
+      {
+        "pid": 24776,
+        "process": "Code.exe",
+        "type": "TCP",
+        "local_ip": "172.16.0.2",
+        "local_port": 50181,
+        "remote_ip": "20.207.73.85",
+        "remote_port": 443,
+        "status": "CLOSE_WAIT"
+      },
+      {
+        "pid": 0,
+        "process": "N/A",
+        "type": "TCP",
+        "local_ip": "172.16.0.2",
+        "local_port": 62026,
+        "remote_ip": "140.82.114.22",
+        "remote_port": 443,
+        "status": "TIME_WAIT"
+      },
+      {
+        "pid": 9368,
+        "process": "warp-svc.exe",
+        "type": "UDP",
+        "local_ip": "0.0.0.0",
+        "local_port": 52169,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "NONE"
+      },
+      {
+        "pid": 6364,
+        "process": "zerotier-one_x64.exe",
+        "type": "UDP",
+        "local_ip": "192.168.147.1",
+        "local_port": 35271,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "NONE"
+      },
+      {
+        "pid": 1708,
+        "process": "svchost.exe",
+        "type": "TCP",
+        "local_ip": "::",
+        "local_port": 135,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "LISTEN"
+      },
+      {
+        "pid": 6364,
+        "process": "zerotier-one_x64.exe",
+        "type": "UDP",
+        "local_ip": "192.168.147.1",
+        "local_port": 63559,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "NONE"
+      },
+      {
+        "pid": 0,
+        "process": "N/A",
+        "type": "TCP",
+        "local_ip": "172.16.0.2",
+        "local_port": 63866,
+        "remote_ip": "140.82.114.22",
+        "remote_port": 443,
+        "status": "TIME_WAIT"
+      },
+      {
+        "pid": 4,
+        "process": "System",
+        "type": "TCP",
+        "local_ip": "192.168.56.1",
+        "local_port": 139,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "LISTEN"
+      },
+      {
+        "pid": 3944,
+        "process": "svchost.exe",
+        "type": "UDP",
+        "local_ip": "127.0.0.1",
+        "local_port": 55433,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "NONE"
+      },
+      {
+        "pid": 15948,
+        "process": "msedgewebview2.exe",
+        "type": "TCP",
+        "local_ip": "2606:4700:110:8fd5:444e:be08:82c4:4024",
+        "local_port": 55474,
+        "remote_ip": "2a03:2880:f350:120:face:b00c:0:167",
+        "remote_port": 443,
+        "status": "CLOSE_WAIT"
+      },
+      {
+        "pid": 6336,
+        "process": "svchost.exe",
+        "type": "UDP",
+        "local_ip": "0.0.0.0",
+        "local_port": 4500,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "NONE"
+      },
+      {
+        "pid": 14060,
+        "process": "msedgewebview2.exe",
+        "type": "TCP",
+        "local_ip": "172.16.0.2",
+        "local_port": 57343,
+        "remote_ip": "150.171.84.254",
+        "remote_port": 443,
+        "status": "ESTABLISHED"
+      },
+      {
+        "pid": 4,
+        "process": "System",
+        "type": "UDP",
+        "local_ip": "192.168.56.1",
+        "local_port": 138,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "NONE"
+      },
+      {
+        "pid": 3944,
+        "process": "svchost.exe",
+        "type": "UDP",
+        "local_ip": "::1",
+        "local_port": 1900,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "NONE"
+      },
+      {
+        "pid": 16100,
+        "process": "nvcontainer.exe",
+        "type": "UDP",
+        "local_ip": "127.0.0.1",
+        "local_port": 10011,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "NONE"
+      },
+      {
+        "pid": 3944,
+        "process": "svchost.exe",
+        "type": "UDP",
+        "local_ip": "fe80::cca7:aa1f:d57f:e914",
+        "local_port": 55421,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "NONE"
+      },
+      {
+        "pid": 3544,
+        "process": "brave.exe",
+        "type": "UDP",
+        "local_ip": "::",
+        "local_port": 64030,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "NONE"
+      },
+      {
+        "pid": 9368,
+        "process": "warp-svc.exe",
+        "type": "UDP",
+        "local_ip": "0.0.0.0",
+        "local_port": 58695,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "NONE"
+      },
+      {
+        "pid": 5436,
+        "process": "brave.exe",
+        "type": "UDP",
+        "local_ip": "::",
+        "local_port": 5353,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "NONE"
+      },
+      {
+        "pid": 3544,
+        "process": "brave.exe",
+        "type": "TCP",
+        "local_ip": "172.16.0.2",
+        "local_port": 53252,
+        "remote_ip": "151.101.193.91",
+        "remote_port": 443,
+        "status": "ESTABLISHED"
+      },
+      {
+        "pid": 15948,
+        "process": "msedgewebview2.exe",
+        "type": "UDP",
+        "local_ip": "0.0.0.0",
+        "local_port": 64936,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "NONE"
+      },
+      {
+        "pid": 6084,
+        "process": "spoolsv.exe",
+        "type": "TCP",
+        "local_ip": "::",
+        "local_port": 49668,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "LISTEN"
+      },
+      {
+        "pid": 6364,
+        "process": "zerotier-one_x64.exe",
+        "type": "UDP",
+        "local_ip": "192.168.56.1",
+        "local_port": 9993,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "NONE"
+      },
+      {
+        "pid": 6364,
+        "process": "zerotier-one_x64.exe",
+        "type": "UDP",
+        "local_ip": "172.16.0.2",
+        "local_port": 9993,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "NONE"
+      },
+      {
+        "pid": 6568,
+        "process": "Code.exe",
+        "type": "TCP",
+        "local_ip": "172.16.0.2",
+        "local_port": 59395,
+        "remote_ip": "20.42.73.28",
+        "remote_port": 443,
+        "status": "ESTABLISHED"
+      },
+      {
+        "pid": 3944,
+        "process": "svchost.exe",
+        "type": "UDP",
+        "local_ip": "fe80::c51f:4a2a:6d19:c5d3",
+        "local_port": 1900,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "NONE"
+      },
+      {
+        "pid": 15948,
+        "process": "msedgewebview2.exe",
+        "type": "UDP",
+        "local_ip": "::",
+        "local_port": 64936,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "NONE"
+      },
+      {
+        "pid": 14060,
+        "process": "msedgewebview2.exe",
+        "type": "TCP",
+        "local_ip": "2606:4700:110:8fd5:444e:be08:82c4:4024",
+        "local_port": 53324,
+        "remote_ip": "2620:1ec:bdf::48",
+        "remote_port": 443,
+        "status": "ESTABLISHED"
+      },
+      {
+        "pid": 1280,
+        "process": "wininit.exe",
+        "type": "TCP",
+        "local_ip": "::",
+        "local_port": 49665,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "LISTEN"
+      },
+      {
+        "pid": 3944,
+        "process": "svchost.exe",
+        "type": "UDP",
+        "local_ip": "172.16.0.2",
+        "local_port": 55427,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "NONE"
+      },
+      {
+        "pid": 7968,
+        "process": "mysqld.exe",
+        "type": "TCP",
+        "local_ip": "127.0.0.1",
+        "local_port": 49669,
+        "remote_ip": "127.0.0.1",
+        "remote_port": 49670,
+        "status": "ESTABLISHED"
+      },
+      {
+        "pid": 3944,
+        "process": "svchost.exe",
+        "type": "UDP",
+        "local_ip": "10.76.228.22",
+        "local_port": 1900,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "NONE"
+      },
+      {
+        "pid": 4,
+        "process": "System",
+        "type": "TCP",
+        "local_ip": "192.168.147.1",
+        "local_port": 139,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "LISTEN"
+      },
+      {
+        "pid": 1420,
+        "process": "services.exe",
+        "type": "TCP",
+        "local_ip": "::",
+        "local_port": 49675,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "LISTEN"
+      },
+      {
+        "pid": 14060,
+        "process": "msedgewebview2.exe",
+        "type": "TCP",
+        "local_ip": "2606:4700:110:8fd5:444e:be08:82c4:4024",
+        "local_port": 62320,
+        "remote_ip": "2600:140f:1e00::17c4:eca",
+        "remote_port": 443,
+        "status": "ESTABLISHED"
+      },
+      {
+        "pid": 3544,
+        "process": "brave.exe",
+        "type": "TCP",
+        "local_ip": "172.16.0.2",
+        "local_port": 56077,
+        "remote_ip": "18.97.36.63",
+        "remote_port": 443,
+        "status": "ESTABLISHED"
+      },
+      {
+        "pid": 24776,
+        "process": "Code.exe",
+        "type": "TCP",
+        "local_ip": "172.16.0.2",
+        "local_port": 51644,
+        "remote_ip": "20.199.39.224",
+        "remote_port": 443,
+        "status": "CLOSE_WAIT"
+      },
+      {
+        "pid": 14060,
+        "process": "msedgewebview2.exe",
+        "type": "TCP",
+        "local_ip": "172.16.0.2",
+        "local_port": 61853,
+        "remote_ip": "13.107.42.254",
+        "remote_port": 443,
+        "status": "ESTABLISHED"
+      },
+      {
+        "pid": 6364,
+        "process": "zerotier-one_x64.exe",
+        "type": "UDP",
+        "local_ip": "192.168.146.1",
+        "local_port": 9993,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "NONE"
+      },
+      {
+        "pid": 26252,
+        "process": "NVIDIA Overlay.exe",
+        "type": "UDP",
+        "local_ip": "127.0.0.1",
+        "local_port": 10010,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "NONE"
+      },
+      {
+        "pid": 9368,
+        "process": "warp-svc.exe",
+        "type": "UDP",
+        "local_ip": "0.0.0.0",
+        "local_port": 53717,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "NONE"
+      },
+      {
+        "pid": 9368,
+        "process": "warp-svc.exe",
+        "type": "UDP",
+        "local_ip": "127.0.2.2",
+        "local_port": 53,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "NONE"
+      },
+      {
+        "pid": 24776,
+        "process": "Code.exe",
+        "type": "TCP",
+        "local_ip": "2606:4700:110:8fd5:444e:be08:82c4:4024",
+        "local_port": 65478,
+        "remote_ip": "2603:1061:14:80::1",
+        "remote_port": 443,
+        "status": "ESTABLISHED"
+      },
+      {
+        "pid": 3944,
+        "process": "svchost.exe",
+        "type": "UDP",
+        "local_ip": "::1",
+        "local_port": 55426,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "NONE"
+      },
+      {
+        "pid": 6364,
+        "process": "zerotier-one_x64.exe",
+        "type": "UDP",
+        "local_ip": "192.168.146.1",
+        "local_port": 35271,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "NONE"
+      },
+      {
+        "pid": 6364,
+        "process": "zerotier-one_x64.exe",
+        "type": "UDP",
+        "local_ip": "172.16.0.2",
+        "local_port": 63559,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "NONE"
+      },
+      {
+        "pid": 3944,
+        "process": "svchost.exe",
+        "type": "UDP",
+        "local_ip": "192.168.56.1",
+        "local_port": 1900,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "NONE"
+      },
+      {
+        "pid": 3944,
+        "process": "svchost.exe",
+        "type": "UDP",
+        "local_ip": "fe80::d8f3:9b33:7d05:2cc",
+        "local_port": 1900,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "NONE"
+      },
+      {
+        "pid": 7968,
+        "process": "mysqld.exe",
+        "type": "TCP",
+        "local_ip": "0.0.0.0",
+        "local_port": 3306,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "LISTEN"
+      },
+      {
+        "pid": 2252,
+        "process": "svchost.exe",
+        "type": "UDP",
+        "local_ip": "::",
+        "local_port": 5353,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "NONE"
+      },
+      {
+        "pid": 9368,
+        "process": "warp-svc.exe",
+        "type": "TCP",
+        "local_ip": "127.0.2.2",
+        "local_port": 53,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "LISTEN"
+      },
+      {
+        "pid": 24776,
+        "process": "Code.exe",
+        "type": "TCP",
+        "local_ip": "172.16.0.2",
+        "local_port": 52396,
+        "remote_ip": "13.107.213.68",
+        "remote_port": 443,
+        "status": "ESTABLISHED"
+      },
+      {
+        "pid": 6364,
+        "process": "zerotier-one_x64.exe",
+        "type": "TCP",
+        "local_ip": "127.0.0.1",
+        "local_port": 49673,
+        "remote_ip": "127.0.0.1",
+        "remote_port": 49674,
+        "status": "ESTABLISHED"
+      },
+      {
+        "pid": 16184,
+        "process": "nvcontainer.exe",
+        "type": "UDP",
+        "local_ip": "127.0.0.1",
+        "local_port": 53512,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "NONE"
+      },
+      {
+        "pid": 14060,
+        "process": "msedgewebview2.exe",
+        "type": "TCP",
+        "local_ip": "172.16.0.2",
+        "local_port": 50931,
+        "remote_ip": "13.107.4.254",
+        "remote_port": 443,
+        "status": "ESTABLISHED"
+      },
+      {
+        "pid": 3944,
+        "process": "svchost.exe",
+        "type": "UDP",
+        "local_ip": "10.12.25.206",
+        "local_port": 55432,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "NONE"
+      },
+      {
+        "pid": 6364,
+        "process": "zerotier-one_x64.exe",
+        "type": "UDP",
+        "local_ip": "172.16.0.2",
+        "local_port": 35271,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "NONE"
+      },
+      {
+        "pid": 4,
+        "process": "System",
+        "type": "TCP",
+        "local_ip": "10.12.25.206",
+        "local_port": 139,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "LISTEN"
+      },
+      {
+        "pid": 0,
+        "process": "N/A",
+        "type": "TCP",
+        "local_ip": "2606:4700:110:8fd5:444e:be08:82c4:4024",
+        "local_port": 61823,
+        "remote_ip": "2603:1063:5:100::365:7ea3",
+        "remote_port": 443,
+        "status": "TIME_WAIT"
+      },
+      {
+        "pid": 6364,
+        "process": "zerotier-one_x64.exe",
+        "type": "UDP",
+        "local_ip": "10.12.25.206",
+        "local_port": 63559,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "NONE"
+      },
+      {
+        "pid": 1448,
+        "process": "lsass.exe",
+        "type": "TCP",
+        "local_ip": "0.0.0.0",
+        "local_port": 49664,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "LISTEN"
+      },
+      {
+        "pid": 0,
+        "process": "N/A",
+        "type": "TCP",
+        "local_ip": "172.16.0.2",
+        "local_port": 62343,
+        "remote_ip": "20.207.73.85",
+        "remote_port": 443,
+        "status": "TIME_WAIT"
+      },
+      {
+        "pid": 6364,
+        "process": "zerotier-one_x64.exe",
+        "type": "TCP",
+        "local_ip": "0.0.0.0",
+        "local_port": 9993,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "LISTEN"
+      },
+      {
+        "pid": 3944,
+        "process": "svchost.exe",
+        "type": "UDP",
+        "local_ip": "fe80::ab4b:bf88:7132:b64f",
+        "local_port": 55424,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "NONE"
+      },
+      {
+        "pid": 14060,
+        "process": "msedgewebview2.exe",
+        "type": "TCP",
+        "local_ip": "2606:4700:110:8fd5:444e:be08:82c4:4024",
+        "local_port": 63771,
+        "remote_ip": "2603:1061:14:80::1",
+        "remote_port": 443,
+        "status": "ESTABLISHED"
+      },
+      {
+        "pid": 4,
+        "process": "System",
+        "type": "TCP",
+        "local_ip": "10.76.228.22",
+        "local_port": 139,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "LISTEN"
+      },
+      {
+        "pid": 6364,
+        "process": "zerotier-one_x64.exe",
+        "type": "UDP",
+        "local_ip": "10.12.25.206",
+        "local_port": 35271,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "NONE"
+      },
+      {
+        "pid": 9368,
+        "process": "warp-svc.exe",
+        "type": "UDP",
+        "local_ip": "0.0.0.0",
+        "local_port": 61683,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "NONE"
+      },
+      {
+        "pid": 3944,
+        "process": "svchost.exe",
+        "type": "UDP",
+        "local_ip": "192.168.147.1",
+        "local_port": 55430,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "NONE"
+      },
+      {
+        "pid": 24776,
+        "process": "Code.exe",
+        "type": "TCP",
+        "local_ip": "2606:4700:110:8fd5:444e:be08:82c4:4024",
+        "local_port": 64756,
+        "remote_ip": "2603:1061:14:80::1",
+        "remote_port": 443,
+        "status": "ESTABLISHED"
+      },
+      {
+        "pid": 6364,
+        "process": "zerotier-one_x64.exe",
+        "type": "UDP",
+        "local_ip": "192.168.56.1",
+        "local_port": 35271,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "NONE"
+      },
+      {
+        "pid": 24776,
+        "process": "Code.exe",
+        "type": "TCP",
+        "local_ip": "172.16.0.2",
+        "local_port": 56353,
+        "remote_ip": "140.82.114.22",
+        "remote_port": 443,
+        "status": "CLOSE_WAIT"
+      },
+      {
+        "pid": 3944,
+        "process": "svchost.exe",
+        "type": "UDP",
+        "local_ip": "192.168.147.1",
+        "local_port": 1900,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "NONE"
+      },
+      {
+        "pid": 3944,
+        "process": "svchost.exe",
+        "type": "UDP",
+        "local_ip": "fe80::cca7:aa1f:d57f:e914",
+        "local_port": 1900,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "NONE"
+      },
+      {
+        "pid": 9368,
+        "process": "warp-svc.exe",
+        "type": "UDP",
+        "local_ip": "0.0.0.0",
+        "local_port": 60799,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "NONE"
+      },
+      {
+        "pid": 3944,
+        "process": "svchost.exe",
+        "type": "UDP",
+        "local_ip": "192.168.146.1",
+        "local_port": 1900,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "NONE"
+      },
+      {
+        "pid": 1420,
+        "process": "services.exe",
+        "type": "TCP",
+        "local_ip": "0.0.0.0",
+        "local_port": 49675,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "LISTEN"
+      },
+      {
+        "pid": 3944,
+        "process": "svchost.exe",
+        "type": "UDP",
+        "local_ip": "127.0.0.1",
+        "local_port": 1900,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "NONE"
+      },
+      {
+        "pid": 3944,
+        "process": "svchost.exe",
+        "type": "UDP",
+        "local_ip": "fe80::a18b:12ad:92c3:1ab7",
+        "local_port": 1900,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "NONE"
+      },
+      {
+        "pid": 7968,
+        "process": "mysqld.exe",
+        "type": "TCP",
+        "local_ip": "127.0.0.1",
+        "local_port": 49671,
+        "remote_ip": "127.0.0.1",
+        "remote_port": 49672,
+        "status": "ESTABLISHED"
+      },
+      {
+        "pid": 6648,
+        "process": "svchost.exe",
+        "type": "TCP",
+        "local_ip": "2606:4700:110:8fd5:444e:be08:82c4:4024",
+        "local_port": 49410,
+        "remote_ip": "2603:1040:a06:6::",
+        "remote_port": 443,
+        "status": "ESTABLISHED"
+      },
+      {
+        "pid": 6364,
+        "process": "zerotier-one_x64.exe",
+        "type": "UDP",
+        "local_ip": "192.168.56.1",
+        "local_port": 63559,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "NONE"
+      },
+      {
+        "pid": 7968,
+        "process": "mysqld.exe",
+        "type": "TCP",
+        "local_ip": "127.0.0.1",
+        "local_port": 49670,
+        "remote_ip": "127.0.0.1",
+        "remote_port": 49669,
+        "status": "ESTABLISHED"
+      },
+      {
+        "pid": 24776,
+        "process": "Code.exe",
+        "type": "TCP",
+        "local_ip": "172.16.0.2",
+        "local_port": 49706,
+        "remote_ip": "20.50.80.212",
+        "remote_port": 443,
+        "status": "ESTABLISHED"
+      },
+      {
+        "pid": 24776,
+        "process": "Code.exe",
+        "type": "TCP",
+        "local_ip": "172.16.0.2",
+        "local_port": 65409,
+        "remote_ip": "13.107.13.93",
+        "remote_port": 443,
+        "status": "ESTABLISHED"
+      },
+      {
+        "pid": 6364,
+        "process": "zerotier-one_x64.exe",
+        "type": "UDP",
+        "local_ip": "10.12.25.206",
+        "local_port": 9993,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "NONE"
+      },
+      {
+        "pid": 2252,
+        "process": "svchost.exe",
+        "type": "UDP",
+        "local_ip": "0.0.0.0",
+        "local_port": 5355,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "NONE"
+      },
+      {
+        "pid": 14060,
+        "process": "msedgewebview2.exe",
+        "type": "TCP",
+        "local_ip": "172.16.0.2",
+        "local_port": 57987,
+        "remote_ip": "13.107.246.68",
+        "remote_port": 443,
+        "status": "CLOSE_WAIT"
+      },
+      {
+        "pid": 6352,
+        "process": "svchost.exe",
+        "type": "UDP",
+        "local_ip": "127.0.0.1",
+        "local_port": 60706,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "NONE"
+      },
+      {
+        "pid": 14060,
+        "process": "msedgewebview2.exe",
+        "type": "TCP",
+        "local_ip": "172.16.0.2",
+        "local_port": 60388,
+        "remote_ip": "204.79.197.222",
+        "remote_port": 443,
+        "status": "ESTABLISHED"
+      },
+      {
+        "pid": 4,
+        "process": "System",
+        "type": "UDP",
+        "local_ip": "192.168.147.1",
+        "local_port": 137,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "NONE"
+      },
+      {
+        "pid": 14060,
+        "process": "msedgewebview2.exe",
+        "type": "TCP",
+        "local_ip": "172.16.0.2",
+        "local_port": 52013,
+        "remote_ip": "72.154.187.226",
+        "remote_port": 443,
+        "status": "ESTABLISHED"
+      },
+      {
+        "pid": 6336,
+        "process": "svchost.exe",
+        "type": "UDP",
+        "local_ip": "::",
+        "local_port": 500,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "NONE"
+      },
+      {
+        "pid": 14060,
+        "process": "msedgewebview2.exe",
+        "type": "TCP",
+        "local_ip": "2606:4700:110:8fd5:444e:be08:82c4:4024",
+        "local_port": 50471,
+        "remote_ip": "2603:1030:501:22::3c",
+        "remote_port": 443,
+        "status": "ESTABLISHED"
+      },
+      {
+        "pid": 24776,
+        "process": "Code.exe",
+        "type": "TCP",
+        "local_ip": "172.16.0.2",
+        "local_port": 59374,
+        "remote_ip": "20.199.39.224",
+        "remote_port": 443,
+        "status": "ESTABLISHED"
+      },
+      {
+        "pid": 4,
+        "process": "System",
+        "type": "UDP",
+        "local_ip": "192.168.146.1",
+        "local_port": 138,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "NONE"
+      },
+      {
+        "pid": 1708,
+        "process": "svchost.exe",
+        "type": "TCP",
+        "local_ip": "0.0.0.0",
+        "local_port": 135,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "LISTEN"
+      },
+      {
+        "pid": 3544,
+        "process": "brave.exe",
+        "type": "UDP",
+        "local_ip": "0.0.0.0",
+        "local_port": 5353,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "NONE"
+      },
+      {
+        "pid": 3544,
+        "process": "brave.exe",
+        "type": "UDP",
+        "local_ip": "0.0.0.0",
+        "local_port": 64030,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "NONE"
+      },
+      {
+        "pid": 3944,
+        "process": "svchost.exe",
+        "type": "UDP",
+        "local_ip": "192.168.146.1",
+        "local_port": 55429,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "NONE"
+      },
+      {
+        "pid": 3544,
+        "process": "brave.exe",
+        "type": "UDP",
+        "local_ip": "::",
+        "local_port": 5353,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "NONE"
+      },
+      {
+        "pid": 7968,
+        "process": "mysqld.exe",
+        "type": "TCP",
+        "local_ip": "0.0.0.0",
+        "local_port": 33060,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "LISTEN"
+      },
+      {
+        "pid": 4020,
+        "process": "svchost.exe",
+        "type": "TCP",
+        "local_ip": "0.0.0.0",
+        "local_port": 49667,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "LISTEN"
+      },
+      {
+        "pid": 6936,
+        "process": "vmware-authd.exe",
+        "type": "TCP",
+        "local_ip": "0.0.0.0",
+        "local_port": 902,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "LISTEN"
+      },
+      {
+        "pid": 4,
+        "process": "System",
+        "type": "UDP",
+        "local_ip": "10.12.25.206",
+        "local_port": 138,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "NONE"
+      },
+      {
+        "pid": 24776,
+        "process": "Code.exe",
+        "type": "TCP",
+        "local_ip": "2606:4700:110:8fd5:444e:be08:82c4:4024",
+        "local_port": 62025,
+        "remote_ip": "2603:1061:10:3::16",
+        "remote_port": 443,
+        "status": "ESTABLISHED"
+      },
+      {
+        "pid": 3944,
+        "process": "svchost.exe",
+        "type": "UDP",
+        "local_ip": "fe80::ab4b:bf88:7132:b64f",
+        "local_port": 1900,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "NONE"
+      },
+      {
+        "pid": 2448,
+        "process": "svchost.exe",
+        "type": "TCP",
+        "local_ip": "0.0.0.0",
+        "local_port": 49666,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "LISTEN"
+      },
+      {
+        "pid": 3944,
+        "process": "svchost.exe",
+        "type": "UDP",
+        "local_ip": "192.168.56.1",
+        "local_port": 55428,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "NONE"
+      },
+      {
+        "pid": 6364,
+        "process": "zerotier-one_x64.exe",
+        "type": "UDP",
+        "local_ip": "2606:4700:110:8fd5:444e:be08:82c4:4024",
+        "local_port": 63559,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "NONE"
+      },
+      {
+        "pid": 22656,
+        "process": "svchost.exe",
+        "type": "TCP",
+        "local_ip": "172.16.0.2",
+        "local_port": 59380,
+        "remote_ip": "40.126.17.132",
+        "remote_port": 443,
+        "status": "ESTABLISHED"
+      },
+      {
+        "pid": 2448,
+        "process": "svchost.exe",
+        "type": "TCP",
+        "local_ip": "::",
+        "local_port": 49666,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "LISTEN"
+      },
+      {
+        "pid": 14060,
+        "process": "msedgewebview2.exe",
+        "type": "TCP",
+        "local_ip": "172.16.0.2",
+        "local_port": 53932,
+        "remote_ip": "13.107.246.68",
+        "remote_port": 443,
+        "status": "ESTABLISHED"
+      },
+      {
+        "pid": 3944,
+        "process": "svchost.exe",
+        "type": "UDP",
+        "local_ip": "10.76.228.22",
+        "local_port": 55431,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "NONE"
+      },
+      {
+        "pid": 24776,
+        "process": "Code.exe",
+        "type": "TCP",
+        "local_ip": "2606:4700:110:8fd5:444e:be08:82c4:4024",
+        "local_port": 65097,
+        "remote_ip": "2603:1061:10::16",
+        "remote_port": 443,
+        "status": "ESTABLISHED"
+      },
+      {
+        "pid": 3944,
+        "process": "svchost.exe",
+        "type": "UDP",
+        "local_ip": "fe80::d8f3:9b33:7d05:2cc",
+        "local_port": 55423,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "NONE"
+      },
+      {
+        "pid": 0,
+        "process": "N/A",
+        "type": "TCP",
+        "local_ip": "172.16.0.2",
+        "local_port": 53326,
+        "remote_ip": "13.107.13.93",
+        "remote_port": 443,
+        "status": "TIME_WAIT"
+      },
+      {
+        "pid": 4,
+        "process": "System",
+        "type": "TCP",
+        "local_ip": "::",
+        "local_port": 445,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "LISTEN"
+      },
+      {
+        "pid": 4,
+        "process": "System",
+        "type": "UDP",
+        "local_ip": "192.168.146.1",
+        "local_port": 137,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "NONE"
+      },
+      {
+        "pid": 9368,
+        "process": "warp-svc.exe",
+        "type": "UDP",
+        "local_ip": "127.0.2.3",
+        "local_port": 53,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "NONE"
+      },
+      {
+        "pid": 4,
+        "process": "System",
+        "type": "UDP",
+        "local_ip": "192.168.56.1",
+        "local_port": 137,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "NONE"
+      },
+      {
+        "pid": 14060,
+        "process": "msedgewebview2.exe",
+        "type": "TCP",
+        "local_ip": "172.16.0.2",
+        "local_port": 52864,
+        "remote_ip": "204.79.197.222",
+        "remote_port": 443,
+        "status": "ESTABLISHED"
+      },
+      {
+        "pid": 4,
+        "process": "System",
+        "type": "UDP",
+        "local_ip": "192.168.147.1",
+        "local_port": 138,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "NONE"
+      },
+      {
+        "pid": 0,
+        "process": "N/A",
+        "type": "TCP",
+        "local_ip": "172.16.0.2",
+        "local_port": 53330,
+        "remote_ip": "140.82.114.22",
+        "remote_port": 443,
+        "status": "TIME_WAIT"
+      },
+      {
+        "pid": 14060,
+        "process": "msedgewebview2.exe",
+        "type": "TCP",
+        "local_ip": "2606:4700:110:8fd5:444e:be08:82c4:4024",
+        "local_port": 64593,
+        "remote_ip": "2603:1061:14:80::1",
+        "remote_port": 443,
+        "status": "ESTABLISHED"
+      },
+      {
+        "pid": 6364,
+        "process": "zerotier-one_x64.exe",
+        "type": "UDP",
+        "local_ip": "192.168.146.1",
+        "local_port": 63559,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "NONE"
+      },
+      {
+        "pid": 14060,
+        "process": "msedgewebview2.exe",
+        "type": "TCP",
+        "local_ip": "172.16.0.2",
+        "local_port": 61091,
+        "remote_ip": "13.107.3.254",
+        "remote_port": 443,
+        "status": "ESTABLISHED"
+      },
+      {
+        "pid": 9960,
+        "process": "svchost.exe",
+        "type": "TCP",
+        "local_ip": "0.0.0.0",
+        "local_port": 5040,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "LISTEN"
+      },
+      {
+        "pid": 6336,
+        "process": "svchost.exe",
+        "type": "UDP",
+        "local_ip": "0.0.0.0",
+        "local_port": 500,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "NONE"
+      },
+      {
+        "pid": 2252,
+        "process": "svchost.exe",
+        "type": "UDP",
+        "local_ip": "0.0.0.0",
+        "local_port": 5353,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "NONE"
+      },
+      {
+        "pid": 6336,
+        "process": "svchost.exe",
+        "type": "UDP",
+        "local_ip": "::",
+        "local_port": 4500,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "NONE"
+      },
+      {
+        "pid": 3544,
+        "process": "brave.exe",
+        "type": "TCP",
+        "local_ip": "2606:4700:110:8fd5:444e:be08:82c4:4024",
+        "local_port": 61822,
+        "remote_ip": "2606:4700:99e1:d8b7:9a0c:0:ccf5:ac50",
+        "remote_port": 443,
+        "status": "ESTABLISHED"
+      },
+      {
+        "pid": 0,
+        "process": "N/A",
+        "type": "TCP",
+        "local_ip": "172.16.0.2",
+        "local_port": 53328,
+        "remote_ip": "13.107.13.93",
+        "remote_port": 443,
+        "status": "TIME_WAIT"
+      },
+      {
+        "pid": 6936,
+        "process": "vmware-authd.exe",
+        "type": "TCP",
+        "local_ip": "0.0.0.0",
+        "local_port": 912,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "LISTEN"
+      },
+      {
+        "pid": 2664,
+        "process": "svchost.exe",
+        "type": "UDP",
+        "local_ip": "127.0.0.1",
+        "local_port": 64241,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "NONE"
+      },
+      {
+        "pid": 6568,
+        "process": "Code.exe",
+        "type": "TCP",
+        "local_ip": "172.16.0.2",
+        "local_port": 59393,
+        "remote_ip": "20.42.73.28",
+        "remote_port": 443,
+        "status": "LAST_ACK"
+      },
+      {
+        "pid": 3944,
+        "process": "svchost.exe",
+        "type": "UDP",
+        "local_ip": "172.16.0.2",
+        "local_port": 1900,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "NONE"
+      },
+      {
+        "pid": 3944,
+        "process": "svchost.exe",
+        "type": "UDP",
+        "local_ip": "10.12.25.206",
+        "local_port": 1900,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "NONE"
+      },
+      {
+        "pid": 0,
+        "process": "N/A",
+        "type": "TCP",
+        "local_ip": "172.16.0.2",
+        "local_port": 53832,
+        "remote_ip": "20.207.73.85",
+        "remote_port": 443,
+        "status": "TIME_WAIT"
+      },
+      {
+        "pid": 16184,
+        "process": "nvcontainer.exe",
+        "type": "TCP",
+        "local_ip": "172.16.0.2",
+        "local_port": 63664,
+        "remote_ip": "23.55.244.170",
+        "remote_port": 443,
+        "status": "CLOSE_WAIT"
+      },
+      {
+        "pid": 7968,
+        "process": "mysqld.exe",
+        "type": "TCP",
+        "local_ip": "::",
+        "local_port": 3306,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "LISTEN"
+      },
+      {
+        "pid": 3544,
+        "process": "brave.exe",
+        "type": "TCP",
+        "local_ip": "2606:4700:110:8fd5:444e:be08:82c4:4024",
+        "local_port": 56011,
+        "remote_ip": "2606:4700:83b6:d299:d30c:0:ae35:d89c",
+        "remote_port": 443,
+        "status": "ESTABLISHED"
+      },
+      {
+        "pid": 24776,
+        "process": "Code.exe",
+        "type": "TCP",
+        "local_ip": "2606:4700:110:8fd5:444e:be08:82c4:4024",
+        "local_port": 61825,
+        "remote_ip": "2600:140f:1800::173a:5f8a",
+        "remote_port": 443,
+        "status": "ESTABLISHED"
+      },
+      {
+        "pid": 2252,
+        "process": "svchost.exe",
+        "type": "UDP",
+        "local_ip": "::",
+        "local_port": 5355,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "NONE"
+      },
+      {
+        "pid": 3944,
+        "process": "svchost.exe",
+        "type": "UDP",
+        "local_ip": "fe80::ac88:151:60f9:2683",
+        "local_port": 55420,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "NONE"
+      },
+      {
+        "pid": 4,
+        "process": "System",
+        "type": "UDP",
+        "local_ip": "10.76.228.22",
+        "local_port": 138,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "NONE"
+      },
+      {
+        "pid": 7968,
+        "process": "mysqld.exe",
+        "type": "TCP",
+        "local_ip": "::",
+        "local_port": 33060,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "LISTEN"
+      },
+      {
+        "pid": 5436,
+        "process": "brave.exe",
+        "type": "UDP",
+        "local_ip": "0.0.0.0",
+        "local_port": 5353,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "NONE"
+      },
+      {
+        "pid": 3944,
+        "process": "svchost.exe",
+        "type": "UDP",
+        "local_ip": "fe80::c51f:4a2a:6d19:c5d3",
+        "local_port": 55422,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "NONE"
+      },
+      {
+        "pid": 4,
+        "process": "System",
+        "type": "TCP",
+        "local_ip": "0.0.0.0",
+        "local_port": 445,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "LISTEN"
+      },
+      {
+        "pid": 24776,
+        "process": "Code.exe",
+        "type": "TCP",
+        "local_ip": "172.16.0.2",
+        "local_port": 58196,
+        "remote_ip": "20.50.80.212",
+        "remote_port": 443,
+        "status": "ESTABLISHED"
+      },
+      {
+        "pid": 0,
+        "process": "N/A",
+        "type": "TCP",
+        "local_ip": "172.16.0.2",
+        "local_port": 49708,
+        "remote_ip": "13.107.13.93",
+        "remote_port": 443,
+        "status": "TIME_WAIT"
+      },
+      {
+        "pid": 22788,
+        "process": "Code.exe",
+        "type": "TCP",
+        "local_ip": "127.0.0.1",
+        "local_port": 57510,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "LISTEN"
+      },
+      {
+        "pid": 3544,
+        "process": "brave.exe",
+        "type": "TCP",
+        "local_ip": "172.16.0.2",
+        "local_port": 59858,
+        "remote_ip": "13.204.228.184",
+        "remote_port": 443,
+        "status": "ESTABLISHED"
+      },
+      {
+        "pid": 1280,
+        "process": "wininit.exe",
+        "type": "TCP",
+        "local_ip": "0.0.0.0",
+        "local_port": 49665,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "LISTEN"
+      },
+      {
+        "pid": 6364,
+        "process": "zerotier-one_x64.exe",
+        "type": "TCP",
+        "local_ip": "127.0.0.1",
+        "local_port": 49674,
+        "remote_ip": "127.0.0.1",
+        "remote_port": 49673,
+        "status": "ESTABLISHED"
+      },
+      {
+        "pid": 3944,
+        "process": "svchost.exe",
+        "type": "UDP",
+        "local_ip": "fe80::a18b:12ad:92c3:1ab7",
+        "local_port": 55425,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "NONE"
+      },
+      {
+        "pid": 0,
+        "process": "N/A",
+        "type": "TCP",
+        "local_ip": "172.16.0.2",
+        "local_port": 51274,
+        "remote_ip": "140.82.114.22",
+        "remote_port": 443,
+        "status": "TIME_WAIT"
+      },
+      {
+        "pid": 4,
+        "process": "System",
+        "type": "UDP",
+        "local_ip": "10.76.228.22",
+        "local_port": 137,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "NONE"
+      },
+      {
+        "pid": 24776,
+        "process": "Code.exe",
+        "type": "TCP",
+        "local_ip": "172.16.0.2",
+        "local_port": 65323,
+        "remote_ip": "20.207.73.85",
+        "remote_port": 443,
+        "status": "FIN_WAIT2"
+      },
+      {
+        "pid": 3544,
+        "process": "brave.exe",
+        "type": "TCP",
+        "local_ip": "2606:4700:110:8fd5:444e:be08:82c4:4024",
+        "local_port": 52430,
+        "remote_ip": "2606:4700:8d91:d8b7:9a0c:0:ccf5:ac50",
+        "remote_port": 443,
+        "status": "ESTABLISHED"
+      },
+      {
+        "pid": 1448,
+        "process": "lsass.exe",
+        "type": "TCP",
+        "local_ip": "::",
+        "local_port": 49664,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "LISTEN"
+      },
+      {
+        "pid": 6084,
+        "process": "spoolsv.exe",
+        "type": "TCP",
+        "local_ip": "0.0.0.0",
+        "local_port": 49668,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "LISTEN"
+      },
+      {
+        "pid": 9960,
+        "process": "svchost.exe",
+        "type": "UDP",
+        "local_ip": "0.0.0.0",
+        "local_port": 5050,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "NONE"
+      },
+      {
+        "pid": 9368,
+        "process": "warp-svc.exe",
+        "type": "UDP",
+        "local_ip": "0.0.0.0",
+        "local_port": 56990,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "NONE"
+      },
+      {
+        "pid": 4020,
+        "process": "svchost.exe",
+        "type": "TCP",
+        "local_ip": "::",
+        "local_port": 49667,
+        "remote_ip": "N/A",
+        "remote_port": 0,
+        "status": "LISTEN"
+      },
+      {
+        "pid": 3544,
+        "process": "brave.exe",
+        "type": "TCP",
+        "local_ip": "2606:4700:110:8fd5:444e:be08:82c4:4024",
+        "local_port": 50600,
+        "remote_ip": "2606:4700:9a97:34d2:300c:0:823c:3ec",
+        "remote_port": 443,
+        "status": "ESTABLISHED"
+      }
+    ],
+    "listening_ports": [
+      {
+        "port": 53,
+        "ip": "127.0.2.3",
+        "pid": 9368,
+        "process": "warp-svc.exe"
+      },
+      {
+        "port": 9993,
+        "ip": "::",
+        "pid": 6364,
+        "process": "zerotier-one_x64.exe"
+      },
+      {
+        "port": 139,
+        "ip": "192.168.146.1",
+        "pid": 4,
+        "process": "System"
+      },
+      {
+        "port": 135,
+        "ip": "::",
+        "pid": 1708,
+        "process": "svchost.exe"
+      },
+      {
+        "port": 139,
+        "ip": "192.168.56.1",
+        "pid": 4,
+        "process": "System"
+      },
+      {
+        "port": 49668,
+        "ip": "::",
+        "pid": 6084,
+        "process": "spoolsv.exe"
+      },
+      {
+        "port": 49665,
+        "ip": "::",
+        "pid": 1280,
+        "process": "wininit.exe"
+      },
+      {
+        "port": 139,
+        "ip": "192.168.147.1",
+        "pid": 4,
+        "process": "System"
+      },
+      {
+        "port": 49675,
+        "ip": "::",
+        "pid": 1420,
+        "process": "services.exe"
+      },
+      {
+        "port": 3306,
+        "ip": "0.0.0.0",
+        "pid": 7968,
+        "process": "mysqld.exe"
+      },
+      {
+        "port": 53,
+        "ip": "127.0.2.2",
+        "pid": 9368,
+        "process": "warp-svc.exe"
+      },
+      {
+        "port": 139,
+        "ip": "10.12.25.206",
+        "pid": 4,
+        "process": "System"
+      },
+      {
+        "port": 49664,
+        "ip": "0.0.0.0",
+        "pid": 1448,
+        "process": "lsass.exe"
+      },
+      {
+        "port": 9993,
+        "ip": "0.0.0.0",
+        "pid": 6364,
+        "process": "zerotier-one_x64.exe"
+      },
+      {
+        "port": 139,
+        "ip": "10.76.228.22",
+        "pid": 4,
+        "process": "System"
+      },
+      {
+        "port": 49675,
+        "ip": "0.0.0.0",
+        "pid": 1420,
+        "process": "services.exe"
+      },
+      {
+        "port": 135,
+        "ip": "0.0.0.0",
+        "pid": 1708,
+        "process": "svchost.exe"
+      },
+      {
+        "port": 33060,
+        "ip": "0.0.0.0",
+        "pid": 7968,
+        "process": "mysqld.exe"
+      },
+      {
+        "port": 49667,
+        "ip": "0.0.0.0",
+        "pid": 4020,
+        "process": "svchost.exe"
+      },
+      {
+        "port": 902,
+        "ip": "0.0.0.0",
+        "pid": 6936,
+        "process": "vmware-authd.exe"
+      },
+      {
+        "port": 49666,
+        "ip": "0.0.0.0",
+        "pid": 2448,
+        "process": "svchost.exe"
+      },
+      {
+        "port": 49666,
+        "ip": "::",
+        "pid": 2448,
+        "process": "svchost.exe"
+      },
+      {
+        "port": 445,
+        "ip": "::",
+        "pid": 4,
+        "process": "System"
+      },
+      {
+        "port": 5040,
+        "ip": "0.0.0.0",
+        "pid": 9960,
+        "process": "svchost.exe"
+      },
+      {
+        "port": 912,
+        "ip": "0.0.0.0",
+        "pid": 6936,
+        "process": "vmware-authd.exe"
+      },
+      {
+        "port": 3306,
+        "ip": "::",
+        "pid": 7968,
+        "process": "mysqld.exe"
+      },
+      {
+        "port": 33060,
+        "ip": "::",
+        "pid": 7968,
+        "process": "mysqld.exe"
+      },
+      {
+        "port": 445,
+        "ip": "0.0.0.0",
+        "pid": 4,
+        "process": "System"
+      },
+      {
+        "port": 57510,
+        "ip": "127.0.0.1",
+        "pid": 22788,
+        "process": "Code.exe"
+      },
+      {
+        "port": 49665,
+        "ip": "0.0.0.0",
+        "pid": 1280,
+        "process": "wininit.exe"
+      },
+      {
+        "port": 49664,
+        "ip": "::",
+        "pid": 1448,
+        "process": "lsass.exe"
+      },
+      {
+        "port": 49668,
+        "ip": "0.0.0.0",
+        "pid": 6084,
+        "process": "spoolsv.exe"
+      },
+      {
+        "port": 49667,
+        "ip": "::",
+        "pid": 4020,
+        "process": "svchost.exe"
+      }
+    ],
+    "network_interfaces": [
+      {
+        "interface": "Ethernet",
+        "is_up": false,
+        "speed_mbps": 0,
+        "addresses": [
+          {
+            "family": "-1",
+            "address": "E0-73-E7-2B-E0-5E",
+            "netmask": null,
+            "broadcast": null
+          },
+          {
+            "family": "2",
+            "address": "169.254.86.243",
+            "netmask": "255.255.0.0",
+            "broadcast": null
+          },
+          {
+            "family": "23",
+            "address": "fe80::de92:9513:95be:2dbb",
+            "netmask": null,
+            "broadcast": null
+          }
+        ]
+      },
+      {
+        "interface": "Ethernet 3",
+        "is_up": true,
+        "speed_mbps": 1000,
+        "addresses": [
+          {
+            "family": "-1",
+            "address": "0A-00-27-00-00-11",
+            "netmask": null,
+            "broadcast": null
+          },
+          {
+            "family": "2",
+            "address": "192.168.56.1",
+            "netmask": "255.255.255.0",
+            "broadcast": null
+          },
+          {
+            "family": "23",
+            "address": "fe80::cca7:aa1f:d57f:e914",
+            "netmask": null,
+            "broadcast": null
+          }
+        ]
+      },
+      {
+        "interface": "Local Area Connection* 8",
+        "is_up": false,
+        "speed_mbps": 0,
+        "addresses": [
+          {
+            "family": "-1",
+            "address": "2E-3B-70-D6-95-23",
+            "netmask": null,
+            "broadcast": null
+          },
+          {
+            "family": "2",
+            "address": "169.254.71.248",
+            "netmask": "255.255.0.0",
+            "broadcast": null
+          },
+          {
+            "family": "23",
+            "address": "fe80::8cd0:b101:98a1:f607",
+            "netmask": null,
+            "broadcast": null
+          }
+        ]
+      },
+      {
+        "interface": "Local Area Connection* 10",
+        "is_up": false,
+        "speed_mbps": 0,
+        "addresses": [
+          {
+            "family": "-1",
+            "address": "2E-3B-70-D6-95-33",
+            "netmask": null,
+            "broadcast": null
+          },
+          {
+            "family": "2",
+            "address": "169.254.211.122",
+            "netmask": "255.255.0.0",
+            "broadcast": null
+          },
+          {
+            "family": "23",
+            "address": "fe80::587f:db8b:6be5:255c",
+            "netmask": null,
+            "broadcast": null
+          }
+        ]
+      },
+      {
+        "interface": "VMware Network Adapter VMnet1",
+        "is_up": true,
+        "speed_mbps": 100,
+        "addresses": [
+          {
+            "family": "-1",
+            "address": "00-50-56-C0-00-01",
+            "netmask": null,
+            "broadcast": null
+          },
+          {
+            "family": "2",
+            "address": "192.168.146.1",
+            "netmask": "255.255.255.0",
+            "broadcast": null
+          },
+          {
+            "family": "23",
+            "address": "fe80::c51f:4a2a:6d19:c5d3",
+            "netmask": null,
+            "broadcast": null
+          }
+        ]
+      },
+      {
+        "interface": "VMware Network Adapter VMnet8",
+        "is_up": true,
+        "speed_mbps": 100,
+        "addresses": [
+          {
+            "family": "-1",
+            "address": "00-50-56-C0-00-08",
+            "netmask": null,
+            "broadcast": null
+          },
+          {
+            "family": "2",
+            "address": "192.168.147.1",
+            "netmask": "255.255.255.0",
+            "broadcast": null
+          },
+          {
+            "family": "23",
+            "address": "fe80::d8f3:9b33:7d05:2cc",
+            "netmask": null,
+            "broadcast": null
+          }
+        ]
+      },
+      {
+        "interface": "ZeroTier One [154a350c864e9c0e]",
+        "is_up": true,
+        "speed_mbps": 100,
+        "addresses": [
+          {
+            "family": "-1",
+            "address": "0E-24-D9-49-B6-50",
+            "netmask": null,
+            "broadcast": null
+          },
+          {
+            "family": "2",
+            "address": "10.76.228.22",
+            "netmask": "255.255.255.0",
+            "broadcast": null
+          },
+          {
+            "family": "23",
+            "address": "fe80::ab4b:bf88:7132:b64f",
+            "netmask": null,
+            "broadcast": null
+          }
+        ]
+      },
+      {
+        "interface": "Wi-Fi",
+        "is_up": true,
+        "speed_mbps": 286,
+        "addresses": [
+          {
+            "family": "-1",
+            "address": "2C-3B-70-D6-95-73",
+            "netmask": null,
+            "broadcast": null
+          },
+          {
+            "family": "2",
+            "address": "10.12.25.206",
+            "netmask": "255.255.0.0",
+            "broadcast": null
+          },
+          {
+            "family": "23",
+            "address": "fe80::a18b:12ad:92c3:1ab7",
+            "netmask": null,
+            "broadcast": null
+          }
+        ]
+      },
+      {
+        "interface": "Bluetooth Network Connection",
+        "is_up": false,
+        "speed_mbps": 3,
+        "addresses": [
+          {
+            "family": "-1",
+            "address": "2C-3B-70-D6-95-72",
+            "netmask": null,
+            "broadcast": null
+          },
+          {
+            "family": "2",
+            "address": "169.254.57.169",
+            "netmask": "255.255.0.0",
+            "broadcast": null
+          },
+          {
+            "family": "23",
+            "address": "fe80::578b:e3b:8d67:6c10",
+            "netmask": null,
+            "broadcast": null
+          }
+        ]
+      },
+      {
+        "interface": "CloudflareWARP",
+        "is_up": true,
+        "speed_mbps": 4294,
+        "addresses": [
+          {
+            "family": "2",
+            "address": "172.16.0.2",
+            "netmask": "255.255.255.255",
+            "broadcast": null
+          },
+          {
+            "family": "23",
+            "address": "2606:4700:110:8fd5:444e:be08:82c4:4024",
+            "netmask": null,
+            "broadcast": null
+          },
+          {
+            "family": "23",
+            "address": "fe80::ac88:151:60f9:2683",
+            "netmask": null,
+            "broadcast": null
+          }
+        ]
+      },
+      {
+        "interface": "Loopback Pseudo-Interface 1",
+        "is_up": true,
+        "speed_mbps": 1073,
+        "addresses": [
+          {
+            "family": "2",
+            "address": "127.0.0.1",
+            "netmask": "255.0.0.0",
+            "broadcast": null
+          },
+          {
+            "family": "23",
+            "address": "::1",
+            "netmask": null,
+            "broadcast": null
+          }
+        ]
+      }
+    ],
+    "network_io": {
+      "Ethernet": {
+        "bytes_sent": 0,
+        "bytes_recv": 0,
+        "packets_sent": 0,
+        "packets_recv": 0,
+        "errors_in": 0,
+        "errors_out": 0
+      },
+      "CloudflareWARP": {
+        "bytes_sent": 66040021,
+        "bytes_recv": 430384224,
+        "packets_sent": 498988,
+        "packets_recv": 524632,
+        "errors_in": 68,
+        "errors_out": 0
+      },
+      "Ethernet 3": {
+        "bytes_sent": 0,
+        "bytes_recv": 0,
+        "packets_sent": 0,
+        "packets_recv": 0,
+        "errors_in": 0,
+        "errors_out": 0
+      },
+      "Local Area Connection* 8": {
+        "bytes_sent": 0,
+        "bytes_recv": 0,
+        "packets_sent": 0,
+        "packets_recv": 0,
+        "errors_in": 0,
+        "errors_out": 0
+      },
+      "Local Area Connection* 10": {
+        "bytes_sent": 0,
+        "bytes_recv": 0,
+        "packets_sent": 0,
+        "packets_recv": 0,
+        "errors_in": 0,
+        "errors_out": 0
+      },
+      "VMware Network Adapter VMnet1": {
+        "bytes_sent": 1138,
+        "bytes_recv": 25,
+        "packets_sent": 1138,
+        "packets_recv": 25,
+        "errors_in": 0,
+        "errors_out": 0
+      },
+      "VMware Network Adapter VMnet8": {
+        "bytes_sent": 2838,
+        "bytes_recv": 25,
+        "packets_sent": 2838,
+        "packets_recv": 25,
+        "errors_in": 0,
+        "errors_out": 0
+      },
+      "ZeroTier One [154a350c864e9c0e]": {
+        "bytes_sent": 192553,
+        "bytes_recv": 87129,
+        "packets_sent": 1213,
+        "packets_recv": 485,
+        "errors_in": 0,
+        "errors_out": 0
+      },
+      "Wi-Fi": {
+        "bytes_sent": 109060383,
+        "bytes_recv": 500162345,
+        "packets_sent": 467231,
+        "packets_recv": 761779,
+        "errors_in": 0,
+        "errors_out": 0
+      },
+      "Bluetooth Network Connection": {
+        "bytes_sent": 0,
+        "bytes_recv": 0,
+        "packets_sent": 0,
+        "packets_recv": 0,
+        "errors_in": 0,
+        "errors_out": 0
+      },
+      "Loopback Pseudo-Interface 1": {
+        "bytes_sent": 0,
+        "bytes_recv": 0,
+        "packets_sent": 0,
+        "packets_recv": 0,
+        "errors_in": 0,
+        "errors_out": 0
+      }
+    },
+    "arp_table": [
+      {
+        "ip": "192.168.146.254",
+        "mac": "00-50-56-e6-7f-5a",
+        "type": "dynamic"
+      },
+      {
+        "ip": "192.168.146.255",
+        "mac": "ff-ff-ff-ff-ff-ff",
+        "type": "static"
+      },
+      {
+        "ip": "224.0.0.22",
+        "mac": "01-00-5e-00-00-16",
+        "type": "static"
+      },
+      {
+        "ip": "224.0.0.251",
+        "mac": "01-00-5e-00-00-fb",
+        "type": "static"
+      },
+      {
+        "ip": "224.0.0.252",
+        "mac": "01-00-5e-00-00-fc",
+        "type": "static"
+      },
+      {
+        "ip": "239.255.255.250",
+        "mac": "01-00-5e-7f-ff-fa",
+        "type": "static"
+      },
+      {
+        "ip": "255.255.255.255",
+        "mac": "ff-ff-ff-ff-ff-ff",
+        "type": "static"
+      },
+      {
+        "ip": "192.168.147.254",
+        "mac": "00-50-56-f8-9e-db",
+        "type": "dynamic"
+      },
+      {
+        "ip": "192.168.147.255",
+        "mac": "ff-ff-ff-ff-ff-ff",
+        "type": "static"
+      },
+      {
+        "ip": "224.0.0.22",
+        "mac": "01-00-5e-00-00-16",
+        "type": "static"
+      },
+      {
+        "ip": "224.0.0.251",
+        "mac": "01-00-5e-00-00-fb",
+        "type": "static"
+      },
+      {
+        "ip": "224.0.0.252",
+        "mac": "01-00-5e-00-00-fc",
+        "type": "static"
+      },
+      {
+        "ip": "239.255.255.250",
+        "mac": "01-00-5e-7f-ff-fa",
+        "type": "static"
+      },
+      {
+        "ip": "255.255.255.255",
+        "mac": "ff-ff-ff-ff-ff-ff",
+        "type": "static"
+      },
+      {
+        "ip": "10.12.0.5",
+        "mac": "50-2f-a8-7e-4b-cb",
+        "type": "dynamic"
+      },
+      {
+        "ip": "10.12.25.96",
+        "mac": "28-d0-43-74-46-ba",
+        "type": "dynamic"
+      },
+      {
+        "ip": "10.12.47.173",
+        "mac": "78-46-5c-42-8f-35",
+        "type": "dynamic"
+      },
+      {
+        "ip": "10.12.49.158",
+        "mac": "a8-59-5f-68-36-e3",
+        "type": "dynamic"
+      },
+      {
+        "ip": "10.12.66.8",
+        "mac": "28-7f-cf-d7-36-74",
+        "type": "dynamic"
+      },
+      {
+        "ip": "10.12.68.142",
+        "mac": "a0-80-69-b6-49-a0",
+        "type": "dynamic"
+      },
+      {
+        "ip": "10.12.71.241",
+        "mac": "14-ac-60-34-37-17",
+        "type": "dynamic"
+      },
+      {
+        "ip": "10.12.72.45",
+        "mac": "5c-b4-7e-37-29-f4",
+        "type": "dynamic"
+      },
+      {
+        "ip": "10.12.75.65",
+        "mac": "6a-b6-71-84-c1-e0",
+        "type": "dynamic"
+      },
+      {
+        "ip": "10.12.76.197",
+        "mac": "10-68-38-b2-95-35",
+        "type": "dynamic"
+      },
+      {
+        "ip": "10.12.78.59",
+        "mac": "7c-70-db-e7-40-dc",
+        "type": "dynamic"
+      },
+      {
+        "ip": "10.12.82.165",
+        "mac": "9c-d2-1e-a0-a8-71",
+        "type": "dynamic"
+      },
+      {
+        "ip": "10.12.90.113",
+        "mac": "38-d5-7a-01-07-ff",
+        "type": "dynamic"
+      },
+      {
+        "ip": "10.12.255.255",
+        "mac": "ff-ff-ff-ff-ff-ff",
+        "type": "static"
+      },
+      {
+        "ip": "224.0.0.22",
+        "mac": "01-00-5e-00-00-16",
+        "type": "static"
+      },
+      {
+        "ip": "224.0.0.251",
+        "mac": "01-00-5e-00-00-fb",
+        "type": "static"
+      },
+      {
+        "ip": "224.0.0.252",
+        "mac": "01-00-5e-00-00-fc",
+        "type": "static"
+      },
+      {
+        "ip": "239.255.255.250",
+        "mac": "01-00-5e-7f-ff-fa",
+        "type": "static"
+      },
+      {
+        "ip": "255.255.255.255",
+        "mac": "ff-ff-ff-ff-ff-ff",
+        "type": "static"
+      },
+      {
+        "ip": "192.168.56.255",
+        "mac": "ff-ff-ff-ff-ff-ff",
+        "type": "static"
+      },
+      {
+        "ip": "224.0.0.22",
+        "mac": "01-00-5e-00-00-16",
+        "type": "static"
+      },
+      {
+        "ip": "224.0.0.251",
+        "mac": "01-00-5e-00-00-fb",
+        "type": "static"
+      },
+      {
+        "ip": "224.0.0.252",
+        "mac": "01-00-5e-00-00-fc",
+        "type": "static"
+      },
+      {
+        "ip": "239.255.255.250",
+        "mac": "01-00-5e-7f-ff-fa",
+        "type": "static"
+      },
+      {
+        "ip": "10.76.228.255",
+        "mac": "ff-ff-ff-ff-ff-ff",
+        "type": "static"
+      },
+      {
+        "ip": "25.255.255.254",
+        "mac": "1e-00-fc-34-78-35",
+        "type": "static"
+      },
+      {
+        "ip": "224.0.0.22",
+        "mac": "01-00-5e-00-00-16",
+        "type": "static"
+      },
+      {
+        "ip": "224.0.0.251",
+        "mac": "01-00-5e-00-00-fb",
+        "type": "static"
+      },
+      {
+        "ip": "224.0.0.252",
+        "mac": "01-00-5e-00-00-fc",
+        "type": "static"
+      },
+      {
+        "ip": "239.255.255.250",
+        "mac": "01-00-5e-7f-ff-fa",
+        "type": "static"
+      }
+    ],
+    "dns_cache": [
+      {
+        "name": "ww9.fitgirl-repacks.xyz",
+        "type": "1",
+        "data": "4"
+      },
+      {
+        "name": "marketplace.visualstudio.com",
+        "type": "5",
+        "data": "8"
+      },
+      {
+        "name": "market-l0.trafficmanager.net",
+        "type": "5",
+        "data": "8"
+      },
+      {
+        "name": "market.bx-0007.bx-msedge.net",
+        "type": "5",
+        "data": "8"
+      },
+      {
+        "name": "bx-0007.bx-msedge.net",
+        "type": "1",
+        "data": "4"
+      },
+      {
+        "name": "*.fitgirl-repacks.xyz",
+        "type": "1",
+        "data": "4"
+      },
+      {
+        "name": "www.fitgirlrepacks.co",
+        "type": "1",
+        "data": "4"
+      },
+      {
+        "name": "www.fitgirl-repack.com",
+        "type": "1",
+        "data": "4"
+      },
+      {
+        "name": "ugc-gta5-prod.ros.rockstargames.com",
+        "type": "1",
+        "data": "4"
+      },
+      {
+        "name": "time.cloudflare.com",
+        "type": "1",
+        "data": "4"
+      },
+      {
+        "name": "time.cloudflare.com",
+        "type": "28",
+        "data": "16"
+      },
+      {
+        "name": "signaler-pa.clients6.google.com",
+        "type": "1",
+        "data": "4"
+      },
+      {
+        "name": "signaler-pa.clients6.google.com",
+        "type": "1",
+        "data": "4"
+      },
+      {
+        "name": "chatgpt.com",
+        "type": "1",
+        "data": "4"
+      },
+      {
+        "name": "www.fitgirl-repacks.cc",
+        "type": "1",
+        "data": "4"
+      },
+      {
+        "name": "waa-pa.clients6.google.com",
+        "type": "28",
+        "data": "16"
+      },
+      {
+        "name": "tm-gta5-prod.ros.rockstargames.com",
+        "type": "1",
+        "data": "4"
+      },
+      {
+        "name": "ext2-bom2.steamserver.net",
+        "type": "1",
+        "data": "4"
+      },
+      {
+        "name": "westus-0.in.applicationinsights.azure.com",
+        "type": "5",
+        "data": "8"
+      },
+      {
+        "name": "westus-0.in.ai.monitor.azure.com",
+        "type": "5",
+        "data": "8"
+      },
+      {
+        "name": "westus-0.in.ai.privatelink.monitor.azure.com",
+        "type": "5",
+        "data": "8"
+      },
+      {
+        "name": "gig-ai-prod-westus-0.trafficmanager.net",
+        "type": "28",
+        "data": "16"
+      },
+      {
+        "name": "westus-0.in.applicationinsights.azure.com",
+        "type": "5",
+        "data": "8"
+      },
+      {
+        "name": "westus-0.in.ai.monitor.azure.com",
+        "type": "5",
+        "data": "8"
+      },
+      {
+        "name": "westus-0.in.ai.privatelink.monitor.azure.com",
+        "type": "5",
+        "data": "8"
+      },
+      {
+        "name": "gig-ai-prod-westus-0.trafficmanager.net",
+        "type": "1",
+        "data": "4"
+      },
+      {
+        "name": "fitgirl-repack.net",
+        "type": "1",
+        "data": "4"
+      },
+      {
+        "name": "cs-rgl-prod.ros.rockstargames.com",
+        "type": "1",
+        "data": "4"
+      },
+      {
+        "name": "ps-gta5-prod.ros.rockstargames.com",
+        "type": "1",
+        "data": "4"
+      },
+      {
+        "name": "www.fitgirl-repack.net",
+        "type": "1",
+        "data": "4"
+      },
+      {
+        "name": "addons-pa.clients6.google.com",
+        "type": "28",
+        "data": "16"
+      },
+      {
+        "name": "ssl.gstatic.com",
+        "type": "1",
+        "data": "4"
+      },
+      {
+        "name": "ssl.gstatic.com",
+        "type": "28",
+        "data": "16"
+      },
+      {
+        "name": "ssl.gstatic.com",
+        "type": "1",
+        "data": "4"
+      },
+      {
+        "name": "optimizationguide-pa.googleapis.com",
+        "type": "28",
+        "data": "16"
+      },
+      {
+        "name": "optimizationguide-pa.googleapis.com",
+        "type": "1",
+        "data": "4"
+      },
+      {
+        "name": "prs-gta5-prod.ros.rockstargames.com",
+        "type": "1",
+        "data": "4"
+      },
+      {
+        "name": "fitgirl-repacks.xyz",
+        "type": "1",
+        "data": "4"
+      },
+      {
+        "name": "api.github.com",
+        "type": "1",
+        "data": "4"
+      },
+      {
+        "name": "p-ring.msedge.net",
+        "type": "5",
+        "data": "8"
+      },
+      {
+        "name": "p-ring.p-9999.p-msedge.net",
+        "type": "5",
+        "data": "8"
+      },
+      {
+        "name": "p-9999.p-msedge.net",
+        "type": "28",
+        "data": "16"
+      },
+      {
+        "name": "p-ring.msedge.net",
+        "type": "5",
+        "data": "8"
+      },
+      {
+        "name": "p-ring.p-9999.p-msedge.net",
+        "type": "5",
+        "data": "8"
+      },
+      {
+        "name": "p-9999.p-msedge.net",
+        "type": "1",
+        "data": "4"
+      },
+      {
+        "name": "cmp2-sgp1.steamserver.net",
+        "type": "1",
+        "data": "4"
+      },
+      {
+        "name": "ext1-maa2.steamserver.net",
+        "type": "1",
+        "data": "4"
+      },
+      {
+        "name": "afdxtest.z01.azurefd.net",
+        "type": "5",
+        "data": "8"
+      },
+      {
+        "name": "azurefd-critical-t-prod.trafficmanager.net",
+        "type": "5",
+        "data": "8"
+      },
+      {
+        "name": "shed.dual-low.part-0040.t-0009.t-msedge.net",
+        "type": "5",
+        "data": "8"
+      },
+      {
+        "name": "part-0040.t-0009.t-msedge.net",
+        "type": "1",
+        "data": "4"
+      },
+      {
+        "name": "ext2-dxb1.steamserver.net",
+        "type": "1",
+        "data": "4"
+      },
+      {
+        "name": "accounts.youtube.com",
+        "type": "5",
+        "data": "8"
+      },
+      {
+        "name": "www3.l.google.com",
+        "type": "28",
+        "data": "16"
+      },
+      {
+        "name": "70.209.94.109.in-addr.arpa.",
+        "type": "12",
+        "data": "8"
+      },
+      {
+        "name": "70.209.94.109.in-addr.arpa.",
+        "type": "12",
+        "data": "8"
+      },
+      {
+        "name": "70.209.94.109.in-addr.arpa.",
+        "type": "12",
+        "data": "8"
+      },
+      {
+        "name": "70.209.94.109.in-addr.arpa.",
+        "type": "12",
+        "data": "8"
+      },
+      {
+        "name": "70.209.94.109.in-addr.arpa.",
+        "type": "12",
+        "data": "8"
+      },
+      {
+        "name": "70.209.94.109.in-addr.arpa.",
+        "type": "12",
+        "data": "8"
+      },
+      {
+        "name": "70.209.94.109.in-addr.arpa.",
+        "type": "12",
+        "data": "8"
+      },
+      {
+        "name": "70.209.94.109.in-addr.arpa.",
+        "type": "12",
+        "data": "8"
+      },
+      {
+        "name": "70.209.94.109.in-addr.arpa.",
+        "type": "12",
+        "data": "8"
+      },
+      {
+        "name": "70.209.94.109.in-addr.arpa.",
+        "type": "12",
+        "data": "8"
+      },
+      {
+        "name": "70.209.94.109.in-addr.arpa.",
+        "type": "12",
+        "data": "8"
+      },
+      {
+        "name": "70.209.94.109.in-addr.arpa.",
+        "type": "12",
+        "data": "8"
+      },
+      {
+        "name": "70.209.94.109.in-addr.arpa.",
+        "type": "12",
+        "data": "8"
+      },
+      {
+        "name": "70.209.94.109.in-addr.arpa.",
+        "type": "12",
+        "data": "8"
+      },
+      {
+        "name": "70.209.94.109.in-addr.arpa.",
+        "type": "12",
+        "data": "8"
+      },
+      {
+        "name": "prod.p01sjc.pod.rockstargames.com",
+        "type": "1",
+        "data": "4"
+      },
+      {
+        "name": "rgl-prod.ros.rockstargames.com",
+        "type": "1",
+        "data": "4"
+      },
+      {
+        "name": "rr2---sn-u1qxac-54.googlevideo.com",
+        "type": "5",
+        "data": "8"
+      },
+      {
+        "name": "rr2.sn-u1qxac-54.googlevideo.com",
+        "type": "1",
+        "data": "4"
+      },
+      {
+        "name": "rr2---sn-u1qxac-54.googlevideo.com",
+        "type": "5",
+        "data": "8"
+      },
+      {
+        "name": "rr2.sn-u1qxac-54.googlevideo.com",
+        "type": "1",
+        "data": "4"
+      },
+      {
+        "name": "www.fitgirlpack.site",
+        "type": "1",
+        "data": "4"
+      },
+      {
+        "name": "fitgirl-repacks.website",
+        "type": "1",
+        "data": "4"
+      },
+      {
+        "name": "default.exp-tas.com",
+        "type": "5",
+        "data": "8"
+      },
+      {
+        "name": "deault-exp-tas-com.e-0014.e-msedge.net",
+        "type": "5",
+        "data": "8"
+      },
+      {
+        "name": "e-0014.e-dc-msedge.net",
+        "type": "1",
+        "data": "4"
+      },
+      {
+        "name": "fitgirlpack.site",
+        "type": "1",
+        "data": "4"
+      },
+      {
+        "name": "app-rgl-prod.ros.rockstargames.com",
+        "type": "1",
+        "data": "4"
+      },
+      {
+        "name": "c-ring.msedge.net",
+        "type": "5",
+        "data": "8"
+      },
+      {
+        "name": "c-ring.c-9999.c-msedge.net",
+        "type": "5",
+        "data": "8"
+      },
+      {
+        "name": "c-9999.c-msedge.net",
+        "type": "1",
+        "data": "4"
+      },
+      {
+        "name": "cs-gta5-prod.ros.rockstargames.com",
+        "type": "1",
+        "data": "4"
+      },
+      {
+        "name": "s-ring.msedge.net",
+        "type": "5",
+        "data": "8"
+      },
+      {
+        "name": "s-ring.s-9999.s-msedge.net",
+        "type": "5",
+        "data": "8"
+      },
+      {
+        "name": "s-9999.s-msedge.net",
+        "type": "1",
+        "data": "4"
+      },
+      {
+        "name": "fp-afd.azureedge.net",
+        "type": "5",
+        "data": "8"
+      },
+      {
+        "name": "fp-afd.afd.azureedge.net",
+        "type": "5",
+        "data": "8"
+      },
+      {
+        "name": "firstparty-azurefd-prod-first.trafficmanager.net",
+        "type": "5",
+        "data": "8"
+      },
+      {
+        "name": "shed.dual-low.s-part-0020.t-0009.t-msedge.net",
+        "type": "5",
+        "data": "8"
+      },
+      {
+        "name": "s-part-0020.t-0009.t-msedge.net",
+        "type": "28",
+        "data": "16"
+      },
+      {
+        "name": "fp-afd.azureedge.net",
+        "type": "5",
+        "data": "8"
+      },
+      {
+        "name": "fp-afd.afd.azureedge.net",
+        "type": "5",
+        "data": "8"
+      },
+      {
+        "name": "firstparty-azurefd-prod-first.trafficmanager.net",
+        "type": "5",
+        "data": "8"
+      },
+      {
+        "name": "shed.dual-low.s-part-0020.t-0009.t-msedge.net",
+        "type": "5",
+        "data": "8"
+      },
+      {
+        "name": "s-part-0020.t-0009.t-msedge.net",
+        "type": "1",
+        "data": "4"
+      },
+      {
+        "name": "web.whatsapp.com",
+        "type": "5",
+        "data": "8"
+      },
+      {
+        "name": "mmx-ds.cdn.whatsapp.net",
+        "type": "28",
+        "data": "16"
+      },
+      {
+        "name": "web.whatsapp.com",
+        "type": "5",
+        "data": "8"
+      },
+      {
+        "name": "mmx-ds.cdn.whatsapp.net",
+        "type": "1",
+        "data": "4"
+      },
+      {
+        "name": "education.github.com",
+        "type": "5",
+        "data": "8"
+      },
+      {
+        "name": "glb-db52c2cf8be544.github.com",
+        "type": "1",
+        "data": "4"
+      },
+      {
+        "name": "fitgirlrepacks.co",
+        "type": "1",
+        "data": "4"
+      },
+      {
+        "name": "copilot-telemetry.githubusercontent.com",
+        "type": "5",
+        "data": "8"
+      },
+      {
+        "name": "copilot-telemetry-service.githubusercontent.com",
+        "type": "5",
+        "data": "8"
+      },
+      {
+        "name": "glb-db52c2cf8be544.github.com",
+        "type": "1",
+        "data": "4"
+      },
+      {
+        "name": "scui.rockstargames.com",
+        "type": "1",
+        "data": "4"
+      },
+      {
+        "name": "cmp1-tyo3.steamserver.net",
+        "type": "1",
+        "data": "4"
+      },
+      {
+        "name": "conductor-prod.ros.rockstargames.com",
+        "type": "1",
+        "data": "4"
+      },
+      {
+        "name": "tldraw-org.gallery.vsassets.io",
+        "type": "5",
+        "data": "8"
+      },
+      {
+        "name": "gallery-vsassets-io.bx-0007.bx-msedge.net",
+        "type": "5",
+        "data": "8"
+      },
+      {
+        "name": "bx-0007.bx-msedge.net",
+        "type": "28",
+        "data": "16"
+      },
+      {
+        "name": "tldraw-org.gallery.vsassets.io",
+        "type": "5",
+        "data": "8"
+      },
+      {
+        "name": "gallery-vsassets-io.bx-0007.bx-msedge.net",
+        "type": "5",
+        "data": "8"
+      },
+      {
+        "name": "bx-0007.bx-msedge.net",
+        "type": "1",
+        "data": "4"
+      },
+      {
+        "name": "accounts.google.com",
+        "type": "28",
+        "data": "16"
+      },
+      {
+        "name": "accounts.google.com",
+        "type": "1",
+        "data": "4"
+      },
+      {
+        "name": "api.individual.githubcopilot.com",
+        "type": "5",
+        "data": "8"
+      },
+      {
+        "name": "api.githubcopilot.com",
+        "type": "5",
+        "data": "8"
+      },
+      {
+        "name": "glb-db52c2cf8be544.github.com",
+        "type": "1",
+        "data": "4"
+      },
+      {
+        "name": "fitgirl-repacks.cc",
+        "type": "1",
+        "data": "4"
+      },
+      {
+        "name": "ext1-bom2.steamserver.net",
+        "type": "1",
+        "data": "4"
+      },
+      {
+        "name": "fitgirl-repack.com",
+        "type": "1",
+        "data": "4"
+      },
+      {
+        "name": "www.fitgirl-repacks.website",
+        "type": "1",
+        "data": "4"
+      },
+      {
+        "name": "signin.rockstargames.com",
+        "type": "1",
+        "data": "4"
+      },
+      {
+        "name": "inbox-gta5-prod.ros.rockstargames.com",
+        "type": "1",
+        "data": "4"
+      }
+    ],
+    "routing_table": [
+      {
+        "network": "0.0.0.0",
+        "netmask": "0.0.0.0",
+        "gateway": "25.255.255.254",
+        "interface": "10.76.228.22",
+        "metric": "10034"
+      },
+      {
+        "network": "0.0.0.0",
+        "netmask": "0.0.0.0",
+        "gateway": "10.12.0.5",
+        "interface": "10.12.25.206",
+        "metric": "45"
+      },
+      {
+        "network": "0.0.0.0",
+        "netmask": "248.0.0.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "8.0.0.0",
+        "netmask": "254.0.0.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "10.12.0.0",
+        "netmask": "255.255.0.0",
+        "gateway": "On-link",
+        "interface": "10.12.25.206",
+        "metric": "301"
+      },
+      {
+        "network": "10.12.25.206",
+        "netmask": "255.255.255.255",
+        "gateway": "On-link",
+        "interface": "10.12.25.206",
+        "metric": "301"
+      },
+      {
+        "network": "10.12.255.255",
+        "netmask": "255.255.255.255",
+        "gateway": "On-link",
+        "interface": "10.12.25.206",
+        "metric": "301"
+      },
+      {
+        "network": "10.76.228.0",
+        "netmask": "255.255.255.0",
+        "gateway": "On-link",
+        "interface": "10.76.228.22",
+        "metric": "291"
+      },
+      {
+        "network": "10.76.228.22",
+        "netmask": "255.255.255.255",
+        "gateway": "On-link",
+        "interface": "10.76.228.22",
+        "metric": "291"
+      },
+      {
+        "network": "10.76.228.255",
+        "netmask": "255.255.255.255",
+        "gateway": "On-link",
+        "interface": "10.76.228.22",
+        "metric": "291"
+      },
+      {
+        "network": "11.0.0.0",
+        "netmask": "255.0.0.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "12.0.0.0",
+        "netmask": "252.0.0.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "16.0.0.0",
+        "netmask": "255.0.0.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "17.0.0.0",
+        "netmask": "255.224.0.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "17.32.0.0",
+        "netmask": "255.240.0.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "17.48.0.0",
+        "netmask": "255.248.0.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "17.56.0.0",
+        "netmask": "255.255.0.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "17.57.0.0",
+        "netmask": "255.255.128.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "17.57.128.0",
+        "netmask": "255.255.240.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "17.57.148.0",
+        "netmask": "255.255.252.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "17.57.152.0",
+        "netmask": "255.255.248.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "17.57.160.0",
+        "netmask": "255.255.224.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "17.57.192.0",
+        "netmask": "255.255.192.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "17.58.0.0",
+        "netmask": "255.254.0.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "17.60.0.0",
+        "netmask": "255.252.0.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "17.64.0.0",
+        "netmask": "255.192.0.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "17.128.0.0",
+        "netmask": "255.224.0.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "17.160.0.0",
+        "netmask": "255.240.0.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "17.176.0.0",
+        "netmask": "255.248.0.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "17.184.0.0",
+        "netmask": "255.252.0.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "17.188.0.0",
+        "netmask": "255.255.240.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "17.188.16.0",
+        "netmask": "255.255.252.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "17.188.22.0",
+        "netmask": "255.255.254.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "17.188.24.0",
+        "netmask": "255.255.248.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "17.188.32.0",
+        "netmask": "255.255.224.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "17.188.64.0",
+        "netmask": "255.255.192.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "17.188.192.0",
+        "netmask": "255.255.192.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "17.189.0.0",
+        "netmask": "255.255.0.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "17.190.0.0",
+        "netmask": "255.254.0.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "17.192.0.0",
+        "netmask": "255.224.0.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "17.224.0.0",
+        "netmask": "255.240.0.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "17.240.0.0",
+        "netmask": "255.248.0.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "17.248.0.0",
+        "netmask": "255.255.0.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "17.250.0.0",
+        "netmask": "255.254.0.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "17.253.0.0",
+        "netmask": "255.255.0.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "17.254.0.0",
+        "netmask": "255.254.0.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "18.0.0.0",
+        "netmask": "254.0.0.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "20.0.0.0",
+        "netmask": "252.0.0.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "24.0.0.0",
+        "netmask": "248.0.0.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "32.0.0.0",
+        "netmask": "224.0.0.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "64.0.0.0",
+        "netmask": "224.0.0.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "96.0.0.0",
+        "netmask": "252.0.0.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "100.0.0.0",
+        "netmask": "255.192.0.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "100.128.0.0",
+        "netmask": "255.128.0.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "101.0.0.0",
+        "netmask": "255.0.0.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "102.0.0.0",
+        "netmask": "254.0.0.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "104.0.0.0",
+        "netmask": "248.0.0.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "112.0.0.0",
+        "netmask": "240.0.0.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "127.0.0.0",
+        "netmask": "255.0.0.0",
+        "gateway": "On-link",
+        "interface": "127.0.0.1",
+        "metric": "331"
+      },
+      {
+        "network": "127.0.0.1",
+        "netmask": "255.255.255.255",
+        "gateway": "On-link",
+        "interface": "127.0.0.1",
+        "metric": "331"
+      },
+      {
+        "network": "127.255.255.255",
+        "netmask": "255.255.255.255",
+        "gateway": "On-link",
+        "interface": "127.0.0.1",
+        "metric": "331"
+      },
+      {
+        "network": "128.0.0.0",
+        "netmask": "224.0.0.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "160.0.0.0",
+        "netmask": "254.0.0.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "162.0.0.0",
+        "netmask": "255.128.0.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "162.128.0.0",
+        "netmask": "255.240.0.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "162.144.0.0",
+        "netmask": "255.248.0.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "162.152.0.0",
+        "netmask": "255.252.0.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "162.156.0.0",
+        "netmask": "255.254.0.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "162.158.0.0",
+        "netmask": "255.255.0.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "162.159.0.0",
+        "netmask": "255.255.128.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "162.159.128.0",
+        "netmask": "255.255.192.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "162.159.192.0",
+        "netmask": "255.255.252.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "162.159.196.0",
+        "netmask": "255.255.254.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "162.159.198.0",
+        "netmask": "255.255.255.254",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "162.159.198.3",
+        "netmask": "255.255.255.255",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "162.159.198.4",
+        "netmask": "255.255.255.252",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "162.159.198.8",
+        "netmask": "255.255.255.248",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "162.159.198.16",
+        "netmask": "255.255.255.240",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "162.159.198.32",
+        "netmask": "255.255.255.224",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "162.159.198.64",
+        "netmask": "255.255.255.192",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "162.159.198.128",
+        "netmask": "255.255.255.128",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "162.159.199.0",
+        "netmask": "255.255.255.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "162.159.200.0",
+        "netmask": "255.255.248.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "162.159.208.0",
+        "netmask": "255.255.240.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "162.159.224.0",
+        "netmask": "255.255.224.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "162.160.0.0",
+        "netmask": "255.224.0.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "162.192.0.0",
+        "netmask": "255.192.0.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "163.0.0.0",
+        "netmask": "255.0.0.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "164.0.0.0",
+        "netmask": "252.0.0.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "168.0.0.0",
+        "netmask": "255.0.0.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "169.0.0.0",
+        "netmask": "255.128.0.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "169.128.0.0",
+        "netmask": "255.192.0.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "169.192.0.0",
+        "netmask": "255.224.0.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "169.224.0.0",
+        "netmask": "255.240.0.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "169.240.0.0",
+        "netmask": "255.248.0.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "169.248.0.0",
+        "netmask": "255.252.0.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "169.252.0.0",
+        "netmask": "255.254.0.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "169.255.0.0",
+        "netmask": "255.255.0.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "170.0.0.0",
+        "netmask": "254.0.0.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "172.0.0.0",
+        "netmask": "255.240.0.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "172.16.0.2",
+        "netmask": "255.255.255.255",
+        "gateway": "On-link",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "172.32.0.0",
+        "netmask": "255.224.0.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "172.64.0.0",
+        "netmask": "255.192.0.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "172.128.0.0",
+        "netmask": "255.128.0.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "173.0.0.0",
+        "netmask": "255.0.0.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "174.0.0.0",
+        "netmask": "254.0.0.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "176.0.0.0",
+        "netmask": "240.0.0.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "192.0.1.0",
+        "netmask": "255.255.255.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "192.0.2.0",
+        "netmask": "255.255.254.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "192.0.4.0",
+        "netmask": "255.255.252.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "192.0.8.0",
+        "netmask": "255.255.248.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "192.0.16.0",
+        "netmask": "255.255.240.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "192.0.32.0",
+        "netmask": "255.255.224.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "192.0.64.0",
+        "netmask": "255.255.192.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "192.0.128.0",
+        "netmask": "255.255.128.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "192.1.0.0",
+        "netmask": "255.255.0.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "192.2.0.0",
+        "netmask": "255.254.0.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "192.4.0.0",
+        "netmask": "255.252.0.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "192.8.0.0",
+        "netmask": "255.248.0.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "192.16.0.0",
+        "netmask": "255.240.0.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "192.32.0.0",
+        "netmask": "255.224.0.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "192.64.0.0",
+        "netmask": "255.192.0.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "192.128.0.0",
+        "netmask": "255.224.0.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "192.160.0.0",
+        "netmask": "255.248.0.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "192.168.56.0",
+        "netmask": "255.255.255.0",
+        "gateway": "On-link",
+        "interface": "192.168.56.1",
+        "metric": "281"
+      },
+      {
+        "network": "192.168.56.1",
+        "netmask": "255.255.255.255",
+        "gateway": "On-link",
+        "interface": "192.168.56.1",
+        "metric": "281"
+      },
+      {
+        "network": "192.168.56.255",
+        "netmask": "255.255.255.255",
+        "gateway": "On-link",
+        "interface": "192.168.56.1",
+        "metric": "281"
+      },
+      {
+        "network": "192.168.146.0",
+        "netmask": "255.255.255.0",
+        "gateway": "On-link",
+        "interface": "192.168.146.1",
+        "metric": "291"
+      },
+      {
+        "network": "192.168.146.1",
+        "netmask": "255.255.255.255",
+        "gateway": "On-link",
+        "interface": "192.168.146.1",
+        "metric": "291"
+      },
+      {
+        "network": "192.168.146.255",
+        "netmask": "255.255.255.255",
+        "gateway": "On-link",
+        "interface": "192.168.146.1",
+        "metric": "291"
+      },
+      {
+        "network": "192.168.147.0",
+        "netmask": "255.255.255.0",
+        "gateway": "On-link",
+        "interface": "192.168.147.1",
+        "metric": "291"
+      },
+      {
+        "network": "192.168.147.1",
+        "netmask": "255.255.255.255",
+        "gateway": "On-link",
+        "interface": "192.168.147.1",
+        "metric": "291"
+      },
+      {
+        "network": "192.168.147.255",
+        "netmask": "255.255.255.255",
+        "gateway": "On-link",
+        "interface": "192.168.147.1",
+        "metric": "291"
+      },
+      {
+        "network": "192.169.0.0",
+        "netmask": "255.255.0.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "192.170.0.0",
+        "netmask": "255.254.0.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "192.172.0.0",
+        "netmask": "255.252.0.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "192.176.0.0",
+        "netmask": "255.240.0.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "192.192.0.0",
+        "netmask": "255.192.0.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "193.0.0.0",
+        "netmask": "255.0.0.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "194.0.0.0",
+        "netmask": "254.0.0.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "196.0.0.0",
+        "netmask": "252.0.0.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "200.0.0.0",
+        "netmask": "248.0.0.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "208.0.0.0",
+        "netmask": "240.0.0.0",
+        "gateway": "192.0.2.1",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      },
+      {
+        "network": "224.0.0.0",
+        "netmask": "240.0.0.0",
+        "gateway": "On-link",
+        "interface": "127.0.0.1",
+        "metric": "331"
+      },
+      {
+        "network": "224.0.0.0",
+        "netmask": "240.0.0.0",
+        "gateway": "On-link",
+        "interface": "192.168.146.1",
+        "metric": "291"
+      },
+      {
+        "network": "224.0.0.0",
+        "netmask": "240.0.0.0",
+        "gateway": "On-link",
+        "interface": "192.168.147.1",
+        "metric": "291"
+      },
+      {
+        "network": "224.0.0.0",
+        "netmask": "240.0.0.0",
+        "gateway": "On-link",
+        "interface": "192.168.56.1",
+        "metric": "281"
+      },
+      {
+        "network": "224.0.0.0",
+        "netmask": "240.0.0.0",
+        "gateway": "On-link",
+        "interface": "10.12.25.206",
+        "metric": "301"
+      },
+      {
+        "network": "224.0.0.0",
+        "netmask": "240.0.0.0",
+        "gateway": "On-link",
+        "interface": "10.76.228.22",
+        "metric": "291"
+      },
+      {
+        "network": "255.255.255.255",
+        "netmask": "255.255.255.255",
+        "gateway": "On-link",
+        "interface": "127.0.0.1",
+        "metric": "331"
+      },
+      {
+        "network": "255.255.255.255",
+        "netmask": "255.255.255.255",
+        "gateway": "On-link",
+        "interface": "192.168.146.1",
+        "metric": "291"
+      },
+      {
+        "network": "255.255.255.255",
+        "netmask": "255.255.255.255",
+        "gateway": "On-link",
+        "interface": "192.168.147.1",
+        "metric": "291"
+      },
+      {
+        "network": "255.255.255.255",
+        "netmask": "255.255.255.255",
+        "gateway": "On-link",
+        "interface": "192.168.56.1",
+        "metric": "281"
+      },
+      {
+        "network": "255.255.255.255",
+        "netmask": "255.255.255.255",
+        "gateway": "On-link",
+        "interface": "10.12.25.206",
+        "metric": "301"
+      },
+      {
+        "network": "255.255.255.255",
+        "netmask": "255.255.255.255",
+        "gateway": "On-link",
+        "interface": "10.76.228.22",
+        "metric": "291"
+      },
+      {
+        "network": "255.255.255.255",
+        "netmask": "255.255.255.255",
+        "gateway": "On-link",
+        "interface": "172.16.0.2",
+        "metric": "261"
+      }
+    ],
+    "packet_capture": {
+      "status": "error",
+      "reason": "Sniffing and sending packets is not available at layer 2: winpcap is not installed. You may use conf.L3socket or conf.L3socket6 to access layer 3",
+      "packets": []
+    }
+  },
+  "virustotal": [],
+  "timeline": [
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "NETWORK CONNECTION",
+      "severity": "INFO",
+      "description": "Code.exe (PID 24776) \u2192 140.82.114.22:443 [TCP ESTABLISHED]",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "NETWORK CONNECTION",
+      "severity": "INFO",
+      "description": "N/A (PID 0) \u2192 20.207.73.85:443 [TCP TIME_WAIT]",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "NETWORK CONNECTION",
+      "severity": "INFO",
+      "description": "mysqld.exe (PID 7968) \u2192 127.0.0.1:49671 [TCP ESTABLISHED]",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "NETWORK CONNECTION",
+      "severity": "INFO",
+      "description": "N/A (PID 0) \u2192 13.107.13.93:443 [TCP TIME_WAIT]",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "NETWORK CONNECTION",
+      "severity": "INFO",
+      "description": "Code.exe (PID 24776) \u2192 2620:1ec:bdf::48:443 [TCP CLOSE_WAIT]",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "NETWORK CONNECTION",
+      "severity": "INFO",
+      "description": "Code.exe (PID 24776) \u2192 20.207.73.85:443 [TCP CLOSE_WAIT]",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "NETWORK CONNECTION",
+      "severity": "INFO",
+      "description": "N/A (PID 0) \u2192 140.82.114.22:443 [TCP TIME_WAIT]",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "NETWORK CONNECTION",
+      "severity": "INFO",
+      "description": "N/A (PID 0) \u2192 140.82.114.22:443 [TCP TIME_WAIT]",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "NETWORK CONNECTION",
+      "severity": "INFO",
+      "description": "msedgewebview2.exe (PID 15948) \u2192 2a03:2880:f350:120:face:b00c:0:167:443 [TCP CLOSE_WAIT]",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "NETWORK CONNECTION",
+      "severity": "INFO",
+      "description": "msedgewebview2.exe (PID 14060) \u2192 150.171.84.254:443 [TCP ESTABLISHED]",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "NETWORK CONNECTION",
+      "severity": "INFO",
+      "description": "brave.exe (PID 3544) \u2192 151.101.193.91:443 [TCP ESTABLISHED]",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "NETWORK CONNECTION",
+      "severity": "INFO",
+      "description": "Code.exe (PID 6568) \u2192 20.42.73.28:443 [TCP ESTABLISHED]",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "NETWORK CONNECTION",
+      "severity": "INFO",
+      "description": "msedgewebview2.exe (PID 14060) \u2192 2620:1ec:bdf::48:443 [TCP ESTABLISHED]",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "NETWORK CONNECTION",
+      "severity": "INFO",
+      "description": "mysqld.exe (PID 7968) \u2192 127.0.0.1:49670 [TCP ESTABLISHED]",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "NETWORK CONNECTION",
+      "severity": "INFO",
+      "description": "msedgewebview2.exe (PID 14060) \u2192 2600:140f:1e00::17c4:eca:443 [TCP ESTABLISHED]",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "NETWORK CONNECTION",
+      "severity": "INFO",
+      "description": "brave.exe (PID 3544) \u2192 18.97.36.63:443 [TCP ESTABLISHED]",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "NETWORK CONNECTION",
+      "severity": "INFO",
+      "description": "Code.exe (PID 24776) \u2192 20.199.39.224:443 [TCP CLOSE_WAIT]",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "NETWORK CONNECTION",
+      "severity": "INFO",
+      "description": "msedgewebview2.exe (PID 14060) \u2192 13.107.42.254:443 [TCP ESTABLISHED]",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "NETWORK CONNECTION",
+      "severity": "INFO",
+      "description": "Code.exe (PID 24776) \u2192 2603:1061:14:80::1:443 [TCP ESTABLISHED]",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "NETWORK CONNECTION",
+      "severity": "INFO",
+      "description": "Code.exe (PID 24776) \u2192 13.107.213.68:443 [TCP ESTABLISHED]",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "NETWORK CONNECTION",
+      "severity": "INFO",
+      "description": "zerotier-one_x64.exe (PID 6364) \u2192 127.0.0.1:49674 [TCP ESTABLISHED]",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "NETWORK CONNECTION",
+      "severity": "INFO",
+      "description": "msedgewebview2.exe (PID 14060) \u2192 13.107.4.254:443 [TCP ESTABLISHED]",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "NETWORK CONNECTION",
+      "severity": "INFO",
+      "description": "N/A (PID 0) \u2192 2603:1063:5:100::365:7ea3:443 [TCP TIME_WAIT]",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "NETWORK CONNECTION",
+      "severity": "INFO",
+      "description": "N/A (PID 0) \u2192 20.207.73.85:443 [TCP TIME_WAIT]",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "NETWORK CONNECTION",
+      "severity": "INFO",
+      "description": "msedgewebview2.exe (PID 14060) \u2192 2603:1061:14:80::1:443 [TCP ESTABLISHED]",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "NETWORK CONNECTION",
+      "severity": "INFO",
+      "description": "Code.exe (PID 24776) \u2192 2603:1061:14:80::1:443 [TCP ESTABLISHED]",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "NETWORK CONNECTION",
+      "severity": "INFO",
+      "description": "Code.exe (PID 24776) \u2192 140.82.114.22:443 [TCP CLOSE_WAIT]",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "NETWORK CONNECTION",
+      "severity": "INFO",
+      "description": "mysqld.exe (PID 7968) \u2192 127.0.0.1:49672 [TCP ESTABLISHED]",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "NETWORK CONNECTION",
+      "severity": "INFO",
+      "description": "svchost.exe (PID 6648) \u2192 2603:1040:a06:6:::443 [TCP ESTABLISHED]",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "NETWORK CONNECTION",
+      "severity": "INFO",
+      "description": "mysqld.exe (PID 7968) \u2192 127.0.0.1:49669 [TCP ESTABLISHED]",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "NETWORK CONNECTION",
+      "severity": "INFO",
+      "description": "Code.exe (PID 24776) \u2192 20.50.80.212:443 [TCP ESTABLISHED]",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "NETWORK CONNECTION",
+      "severity": "INFO",
+      "description": "Code.exe (PID 24776) \u2192 13.107.13.93:443 [TCP ESTABLISHED]",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "NETWORK CONNECTION",
+      "severity": "INFO",
+      "description": "msedgewebview2.exe (PID 14060) \u2192 13.107.246.68:443 [TCP CLOSE_WAIT]",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "NETWORK CONNECTION",
+      "severity": "INFO",
+      "description": "msedgewebview2.exe (PID 14060) \u2192 204.79.197.222:443 [TCP ESTABLISHED]",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "NETWORK CONNECTION",
+      "severity": "INFO",
+      "description": "msedgewebview2.exe (PID 14060) \u2192 72.154.187.226:443 [TCP ESTABLISHED]",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "NETWORK CONNECTION",
+      "severity": "INFO",
+      "description": "msedgewebview2.exe (PID 14060) \u2192 2603:1030:501:22::3c:443 [TCP ESTABLISHED]",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "NETWORK CONNECTION",
+      "severity": "INFO",
+      "description": "Code.exe (PID 24776) \u2192 20.199.39.224:443 [TCP ESTABLISHED]",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "NETWORK CONNECTION",
+      "severity": "INFO",
+      "description": "Code.exe (PID 24776) \u2192 2603:1061:10:3::16:443 [TCP ESTABLISHED]",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "NETWORK CONNECTION",
+      "severity": "INFO",
+      "description": "svchost.exe (PID 22656) \u2192 40.126.17.132:443 [TCP ESTABLISHED]",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "NETWORK CONNECTION",
+      "severity": "INFO",
+      "description": "msedgewebview2.exe (PID 14060) \u2192 13.107.246.68:443 [TCP ESTABLISHED]",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "NETWORK CONNECTION",
+      "severity": "INFO",
+      "description": "Code.exe (PID 24776) \u2192 2603:1061:10::16:443 [TCP ESTABLISHED]",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "NETWORK CONNECTION",
+      "severity": "INFO",
+      "description": "N/A (PID 0) \u2192 13.107.13.93:443 [TCP TIME_WAIT]",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "NETWORK CONNECTION",
+      "severity": "INFO",
+      "description": "msedgewebview2.exe (PID 14060) \u2192 204.79.197.222:443 [TCP ESTABLISHED]",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "NETWORK CONNECTION",
+      "severity": "INFO",
+      "description": "N/A (PID 0) \u2192 140.82.114.22:443 [TCP TIME_WAIT]",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "NETWORK CONNECTION",
+      "severity": "INFO",
+      "description": "msedgewebview2.exe (PID 14060) \u2192 2603:1061:14:80::1:443 [TCP ESTABLISHED]",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "NETWORK CONNECTION",
+      "severity": "INFO",
+      "description": "msedgewebview2.exe (PID 14060) \u2192 13.107.3.254:443 [TCP ESTABLISHED]",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "NETWORK CONNECTION",
+      "severity": "INFO",
+      "description": "brave.exe (PID 3544) \u2192 2606:4700:99e1:d8b7:9a0c:0:ccf5:ac50:443 [TCP ESTABLISHED]",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "NETWORK CONNECTION",
+      "severity": "INFO",
+      "description": "N/A (PID 0) \u2192 13.107.13.93:443 [TCP TIME_WAIT]",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "NETWORK CONNECTION",
+      "severity": "INFO",
+      "description": "Code.exe (PID 6568) \u2192 20.42.73.28:443 [TCP LAST_ACK]",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "NETWORK CONNECTION",
+      "severity": "INFO",
+      "description": "N/A (PID 0) \u2192 20.207.73.85:443 [TCP TIME_WAIT]",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "NETWORK CONNECTION",
+      "severity": "INFO",
+      "description": "nvcontainer.exe (PID 16184) \u2192 23.55.244.170:443 [TCP CLOSE_WAIT]",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "NETWORK CONNECTION",
+      "severity": "INFO",
+      "description": "brave.exe (PID 3544) \u2192 2606:4700:83b6:d299:d30c:0:ae35:d89c:443 [TCP ESTABLISHED]",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "NETWORK CONNECTION",
+      "severity": "INFO",
+      "description": "Code.exe (PID 24776) \u2192 2600:140f:1800::173a:5f8a:443 [TCP ESTABLISHED]",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "NETWORK CONNECTION",
+      "severity": "INFO",
+      "description": "Code.exe (PID 24776) \u2192 20.50.80.212:443 [TCP ESTABLISHED]",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "NETWORK CONNECTION",
+      "severity": "INFO",
+      "description": "N/A (PID 0) \u2192 13.107.13.93:443 [TCP TIME_WAIT]",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "NETWORK CONNECTION",
+      "severity": "INFO",
+      "description": "brave.exe (PID 3544) \u2192 13.204.228.184:443 [TCP ESTABLISHED]",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "NETWORK CONNECTION",
+      "severity": "INFO",
+      "description": "zerotier-one_x64.exe (PID 6364) \u2192 127.0.0.1:49673 [TCP ESTABLISHED]",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "NETWORK CONNECTION",
+      "severity": "INFO",
+      "description": "N/A (PID 0) \u2192 140.82.114.22:443 [TCP TIME_WAIT]",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "NETWORK CONNECTION",
+      "severity": "INFO",
+      "description": "Code.exe (PID 24776) \u2192 20.207.73.85:443 [TCP FIN_WAIT2]",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "NETWORK CONNECTION",
+      "severity": "INFO",
+      "description": "brave.exe (PID 3544) \u2192 2606:4700:8d91:d8b7:9a0c:0:ccf5:ac50:443 [TCP ESTABLISHED]",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "NETWORK CONNECTION",
+      "severity": "INFO",
+      "description": "brave.exe (PID 3544) \u2192 2606:4700:9a97:34d2:300c:0:823c:3ec:443 [TCP ESTABLISHED]",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "LISTENING PORT",
+      "severity": "INFO",
+      "description": "Port 53 open \u2014 warp-svc.exe (PID 9368)",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "LISTENING PORT",
+      "severity": "INFO",
+      "description": "Port 9993 open \u2014 zerotier-one_x64.exe (PID 6364)",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "LISTENING PORT",
+      "severity": "INFO",
+      "description": "Port 139 open \u2014 System (PID 4)",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "LISTENING PORT",
+      "severity": "INFO",
+      "description": "Port 135 open \u2014 svchost.exe (PID 1708)",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "LISTENING PORT",
+      "severity": "INFO",
+      "description": "Port 139 open \u2014 System (PID 4)",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "LISTENING PORT",
+      "severity": "INFO",
+      "description": "Port 49668 open \u2014 spoolsv.exe (PID 6084)",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "LISTENING PORT",
+      "severity": "INFO",
+      "description": "Port 49665 open \u2014 wininit.exe (PID 1280)",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "LISTENING PORT",
+      "severity": "INFO",
+      "description": "Port 139 open \u2014 System (PID 4)",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "LISTENING PORT",
+      "severity": "INFO",
+      "description": "Port 49675 open \u2014 services.exe (PID 1420)",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "LISTENING PORT",
+      "severity": "INFO",
+      "description": "Port 3306 open \u2014 mysqld.exe (PID 7968)",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "LISTENING PORT",
+      "severity": "INFO",
+      "description": "Port 53 open \u2014 warp-svc.exe (PID 9368)",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "LISTENING PORT",
+      "severity": "INFO",
+      "description": "Port 139 open \u2014 System (PID 4)",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "LISTENING PORT",
+      "severity": "INFO",
+      "description": "Port 49664 open \u2014 lsass.exe (PID 1448)",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "LISTENING PORT",
+      "severity": "INFO",
+      "description": "Port 9993 open \u2014 zerotier-one_x64.exe (PID 6364)",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "LISTENING PORT",
+      "severity": "INFO",
+      "description": "Port 139 open \u2014 System (PID 4)",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "LISTENING PORT",
+      "severity": "INFO",
+      "description": "Port 49675 open \u2014 services.exe (PID 1420)",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "LISTENING PORT",
+      "severity": "INFO",
+      "description": "Port 135 open \u2014 svchost.exe (PID 1708)",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "LISTENING PORT",
+      "severity": "INFO",
+      "description": "Port 33060 open \u2014 mysqld.exe (PID 7968)",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "LISTENING PORT",
+      "severity": "INFO",
+      "description": "Port 49667 open \u2014 svchost.exe (PID 4020)",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "LISTENING PORT",
+      "severity": "INFO",
+      "description": "Port 902 open \u2014 vmware-authd.exe (PID 6936)",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "LISTENING PORT",
+      "severity": "INFO",
+      "description": "Port 49666 open \u2014 svchost.exe (PID 2448)",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "LISTENING PORT",
+      "severity": "INFO",
+      "description": "Port 49666 open \u2014 svchost.exe (PID 2448)",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "LISTENING PORT",
+      "severity": "INFO",
+      "description": "Port 445 open \u2014 System (PID 4)",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "LISTENING PORT",
+      "severity": "INFO",
+      "description": "Port 5040 open \u2014 svchost.exe (PID 9960)",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "LISTENING PORT",
+      "severity": "INFO",
+      "description": "Port 912 open \u2014 vmware-authd.exe (PID 6936)",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "LISTENING PORT",
+      "severity": "INFO",
+      "description": "Port 3306 open \u2014 mysqld.exe (PID 7968)",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "LISTENING PORT",
+      "severity": "INFO",
+      "description": "Port 33060 open \u2014 mysqld.exe (PID 7968)",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "LISTENING PORT",
+      "severity": "INFO",
+      "description": "Port 445 open \u2014 System (PID 4)",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "LISTENING PORT",
+      "severity": "INFO",
+      "description": "Port 57510 open \u2014 Code.exe (PID 22788)",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "LISTENING PORT",
+      "severity": "INFO",
+      "description": "Port 49665 open \u2014 wininit.exe (PID 1280)",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "LISTENING PORT",
+      "severity": "INFO",
+      "description": "Port 49664 open \u2014 lsass.exe (PID 1448)",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "LISTENING PORT",
+      "severity": "INFO",
+      "description": "Port 49668 open \u2014 spoolsv.exe (PID 6084)",
+      "source": "NETWORK"
+    },
+    {
+      "timestamp": "2026-04-22 19:51:53",
+      "category": "LISTENING PORT",
+      "severity": "INFO",
+      "description": "Port 49667 open \u2014 svchost.exe (PID 4020)",
+      "source": "NETWORK"
+    }
+  ],
+  "timeline_summary": {
+    "CRITICAL": 0,
+    "HIGH": 0,
+    "MEDIUM": 0,
+    "INFO": 94,
+    "total": 94
+  },
+  "scan_end": "2026-04-22 19:51:54"
+}

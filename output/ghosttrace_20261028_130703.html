@@ -1,0 +1,2550 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>GhostTrace Report — 2026-10-28 13:06:23</title>
+<style>
+:root {
+  --bg:       #0d1117; --bg2: #161b22; --bg3: #1c2128;
+  --border:   #30363d; --border2: #21262d;
+  --green:    #3fb950; --red:    #f85149; --yellow: #d29922;
+  --blue:     #79c0ff; --purple: #bc8cff; --orange: #ffa657;
+  --text:     #e6edf3; --muted:  #8b949e;
+  --critical: #f85149; --high: #ffa657; --medium: #d29922; --info: #79c0ff;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Segoe UI',system-ui,sans-serif;background:var(--bg);color:var(--text);font-size:14px}
+
+/* ── Header */
+.header{background:linear-gradient(135deg,#161b22 0%,#0d1117 100%);
+         border-bottom:2px solid var(--green);padding:20px 40px;
+         display:flex;align-items:center;justify-content:space-between}
+.header-left{display:flex;align-items:center;gap:16px}
+.logo-icon{font-size:36px;filter:drop-shadow(0 0 8px #3fb95066)}
+.header h1{color:var(--green);font-size:22px;letter-spacing:1.5px;font-weight:700}
+.header .subtitle{color:var(--muted);font-size:12px;margin-top:3px}
+.header-right{text-align:right;color:var(--muted);font-size:12px}
+.header-right span{display:block;margin-top:3px;color:var(--blue)}
+
+/* ── Navigation tabs */
+.tabs{background:var(--bg2);border-bottom:1px solid var(--border);
+       display:flex;padding:0 30px;overflow-x:auto}
+.tab{padding:12px 20px;cursor:pointer;font-size:13px;color:var(--muted);
+      border-bottom:2px solid transparent;transition:all .2s;white-space:nowrap;
+      font-weight:500}
+.tab:hover{color:var(--text)}
+.tab.active{color:var(--green);border-bottom-color:var(--green)}
+
+/* ── Content */
+.content{padding:24px 30px;display:none}
+.content.active{display:block}
+
+/* ── Summary cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:14px;margin-bottom:24px}
+.card{background:var(--bg2);border:1px solid var(--border);border-radius:12px;
+       padding:18px 20px;transition:border-color .2s}
+.card:hover{border-color:var(--border2)}
+.card .c-label{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:1px;font-weight:500}
+.card .c-value{font-size:32px;font-weight:700;margin-top:8px;line-height:1}
+.card .c-sub{font-size:11px;color:var(--muted);margin-top:4px}
+.c-green{color:var(--green)} .c-red{color:var(--red)}
+.c-yellow{color:var(--yellow)} .c-blue{color:var(--blue)}
+.c-orange{color:var(--orange)} .c-purple{color:var(--purple)}
+
+/* ── Sections */
+.section{background:var(--bg2);border:1px solid var(--border);
+          border-radius:12px;margin-bottom:18px;overflow:hidden}
+.sec-head{background:var(--bg3);padding:12px 20px;border-bottom:1px solid var(--border);
+           display:flex;justify-content:space-between;align-items:center}
+.sec-head h3{font-size:13px;font-weight:600;color:var(--text)}
+.sec-body{padding:0}
+.sec-body-p{padding:16px 20px}
+
+/* ── Badges */
+.badge{border-radius:20px;font-size:11px;padding:3px 10px;font-weight:500;border:1px solid}
+.bg{background:#1a3a2a;color:var(--green);border-color:#238636}
+.br{background:#3d1a1a;color:var(--red);border-color:#6e1f1f}
+.by{background:#3d3010;color:var(--yellow);border-color:#6e5210}
+.bb{background:#1a2a3d;color:var(--blue);border-color:#1f4a6e}
+.bo{background:#3d2a10;color:var(--orange);border-color:#6e4a1f}
+
+/* ── Table */
+.tbl-wrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:12px}
+th{text-align:left;color:var(--muted);font-weight:500;padding:8px 16px;
+    border-bottom:1px solid var(--border);font-size:11px;
+    text-transform:uppercase;letter-spacing:.5px;background:var(--bg3)}
+td{padding:7px 16px;border-bottom:1px solid var(--border2);color:#c9d1d9;
+    word-break:break-all;max-width:300px}
+tr:last-child td{border-bottom:none}
+tr:hover td{background:#1c2128}
+.mono{font-family:'Consolas','Courier New',monospace;font-size:11px;color:var(--blue)}
+.empty{color:#484f58;font-style:italic;padding:20px;text-align:center;display:block}
+
+/* ── Threat badges */
+.t-critical{background:#3d1a1a;color:#f85149;border:1px solid #6e1f1f;
+             border-radius:4px;font-size:10px;padding:2px 7px;font-weight:600}
+.t-high{background:#3d2a10;color:#ffa657;border:1px solid #6e4a1f;
+         border-radius:4px;font-size:10px;padding:2px 7px;font-weight:600}
+.t-medium{background:#3d3010;color:#d29922;border:1px solid #6e5210;
+           border-radius:4px;font-size:10px;padding:2px 7px;font-weight:600}
+.t-low{background:#1a2a3d;color:#79c0ff;border:1px solid #1f4a6e;
+        border-radius:4px;font-size:10px;padding:2px 7px;font-weight:600}
+.t-info{background:#1a3a2a;color:#3fb950;border:1px solid #238636;
+         border-radius:4px;font-size:10px;padding:2px 7px;font-weight:600}
+
+/* ── Reason tags */
+.reason-tag{display:inline-block;background:#3d1a1a;color:#f85149;
+             border:1px solid #6e1f1f;border-radius:4px;
+             font-size:10px;padding:2px 7px;margin:1px}
+
+/* ── Score bar */
+.score-wrap{display:flex;align-items:center;gap:8px}
+.score-bar{height:6px;border-radius:3px;background:#21262d;flex:1;min-width:60px}
+.score-fill{height:100%;border-radius:3px;transition:width .3s}
+
+/* ── Timeline */
+.tl-item{display:flex;gap:16px;padding:10px 20px;border-bottom:1px solid var(--border2)}
+.tl-item:last-child{border-bottom:none}
+.tl-item:hover{background:var(--bg3)}
+.tl-left{text-align:right;min-width:130px;flex-shrink:0}
+.tl-time{font-size:11px;color:var(--muted);font-family:monospace}
+.tl-cat{font-size:10px;color:var(--blue);text-transform:uppercase;margin-top:2px}
+.tl-line{width:2px;background:var(--border);flex-shrink:0;border-radius:2px;position:relative}
+.tl-dot{width:10px;height:10px;border-radius:50%;position:absolute;
+         left:-4px;top:4px;border:2px solid var(--bg2)}
+.tl-desc{font-size:12px;color:var(--text);padding-top:2px;flex:1}
+.dot-c{background:var(--critical)} .dot-h{background:var(--high)}
+.dot-m{background:var(--medium)}   .dot-i{background:var(--info)}
+
+/* ── VT results */
+.vt-card{border:1px solid var(--border);border-radius:8px;padding:14px 16px;
+          margin-bottom:10px}
+.vt-mal{border-color:#6e1f1f;background:#1a0a0a}
+.vt-sus{border-color:#6e4a1f;background:#1a1000}
+.vt-clean{border-color:#238636;background:#0a1a0a}
+.vt-unk{border-color:var(--border);background:var(--bg3)}
+.vt-fname{font-weight:600;font-size:13px;margin-bottom:6px}
+.vt-hash{font-family:monospace;font-size:11px;color:var(--muted)}
+.vt-link{color:var(--blue);font-size:11px;text-decoration:none}
+.vt-link:hover{text-decoration:underline}
+.det-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.det-tag{background:#3d1a1a;color:#f85149;border:1px solid #6e1f1f;
+          border-radius:4px;font-size:10px;padding:2px 7px}
+
+/* ── Info grid */
+.info-grid{display:grid;grid-template-columns:1fr 1fr;gap:0}
+.info-row{display:flex;gap:12px;padding:7px 16px;border-bottom:1px solid var(--border2)}
+.info-row:last-child{border-bottom:none}
+.info-key{color:var(--muted);min-width:160px;flex-shrink:0;font-size:12px}
+.info-val{color:var(--text);font-size:12px}
+
+/* ── RAM bar */
+.ram-bar-wrap{padding:14px 20px;background:var(--bg3);border-bottom:1px solid var(--border)}
+.ram-bar{height:8px;border-radius:4px;background:#21262d;overflow:hidden}
+.ram-fill{height:100%;border-radius:4px;background:linear-gradient(90deg,#3fb950,#d29922)}
+.ram-labels{display:flex;justify-content:space-between;font-size:11px;
+             color:var(--muted);margin-top:5px}
+
+/* ── Print / PDF */
+@media print {
+  .tabs,.tab{display:none!important}
+  .content{display:block!important;padding:10px}
+  .header{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .section{break-inside:avoid}
+}
+
+footer{text-align:center;padding:30px;color:#484f58;font-size:11px;border-top:1px solid var(--border);margin-top:10px}
+</style>
+</head>
+<body>
+
+<!-- Header -->
+<div class="header">
+  <div class="header-left">
+    <div class="logo-icon">👻</div>
+    <div>
+      <h1>GHOSTTRACE</h1>
+      <div class="subtitle">Digital Forensics Analysis Report</div>
+    </div>
+  </div>
+  <div class="header-right">
+    2026-10-28 13:06:23
+    <span>Modules: ram, os, disk</span>
+    <span style="margin-top:6px">
+      <button onclick="window.print()" style="background:#238636;color:#fff;border:none;
+        border-radius:6px;padding:5px 14px;cursor:pointer;font-size:11px;font-weight:600">
+        ⬇ Export PDF
+      </button>
+    </span>
+  </div>
+</div>
+
+<!-- Tabs -->
+<div class="tabs">
+  <div class="tab active" onclick="showTab('overview')">📊 Overview</div>
+  <div class="tab" onclick="showTab('ram')">🧠 RAM</div>
+  <div class="tab" onclick="showTab('os')">💻 OS</div>
+  <div class="tab" onclick="showTab('disk')">💾 Disk</div>
+  <div class="tab" onclick="showTab('network')">🌐 Network</div>
+  <div class="tab" onclick="showTab('timeline')">⏱ Timeline</div>
+  <div class="tab" onclick="showTab('virustotal')">🦠 VirusTotal</div>
+</div>
+
+<!-- ── OVERVIEW TAB ── -->
+<div id="tab-overview" class="content active">
+  <div class="cards">
+    <div class="card">
+      <div class="c-label">Total Processes</div>
+      <div class="c-value c-blue">309</div>
+      <div class="c-sub">Running at scan time</div>
+    </div>
+    <div class="card">
+      <div class="c-label">Suspicious Processes</div>
+      <div class="c-value c-red">5</div>
+      <div class="c-sub">Flagged by heuristics</div>
+    </div>
+    <div class="card">
+      <div class="c-label">Active Connections</div>
+      <div class="c-value c-green">0</div>
+      <div class="c-sub">TCP/UDP at scan time</div>
+    </div>
+    <div class="card">
+      <div class="c-label">Suspicious Files</div>
+      <div class="c-value c-orange">2</div>
+      <div class="c-sub">By extension type</div>
+    </div>
+    <div class="card">
+      <div class="c-label">Critical Events</div>
+      <div class="c-value c-red">1</div>
+      <div class="c-sub">In timeline</div>
+    </div>
+    <div class="card">
+      <div class="c-label">High Events</div>
+      <div class="c-value c-orange">7</div>
+      <div class="c-sub">In timeline</div>
+    </div>
+    <div class="card">
+      <div class="c-label">Hidden Files</div>
+      <div class="c-value c-yellow">50</div>
+      <div class="c-sub">Detected on disk</div>
+    </div>
+    <div class="card">
+      <div class="c-label">Open Ports</div>
+      <div class="c-value c-purple">0</div>
+      <div class="c-sub">Listening services</div>
+    </div>
+  </div>
+
+  <!-- Threat overview section -->
+  <div class="section">
+    <div class="sec-head">
+      <h3>🔴 High Priority Alerts</h3>
+      <span class="badge br">8 alerts</span>
+    </div>
+    <div class="sec-body">
+      <div class="tl-item">
+              <div class="tl-left">
+                <div class="tl-time">2026-09-16 00:59</div>
+                <div class="tl-cat">DISK</div>
+              </div>
+              <div style="display:flex;align-items:flex-start;gap:10px;flex:1;padding-top:2px">
+                <span class="t-high">HIGH</span>
+                <span style="font-size:12px">Suspicious file [.js]: skills\memory-leak-debugging\references\compare_snapshots.js | MD5: 39df495f66fbf594...</span>
+              </div>
+            </div><div class="tl-item">
+              <div class="tl-left">
+                <div class="tl-time">2026-09-16 00:59</div>
+                <div class="tl-cat">DISK</div>
+              </div>
+              <div style="display:flex;align-items:flex-start;gap:10px;flex:1;padding-top:2px">
+                <span class="t-high">HIGH</span>
+                <span style="font-size:12px">Suspicious file [.exe]: C:\Users\imran\.gemini\antigravity\bin\webm_encoder.exe | MD5: 9877dc8db1f089c7...</span>
+              </div>
+            </div><div class="tl-item">
+              <div class="tl-left">
+                <div class="tl-time">2026-10-26 13:07</div>
+                <div class="tl-cat">RAM</div>
+              </div>
+              <div style="display:flex;align-items:flex-start;gap:10px;flex:1;padding-top:2px">
+                <span class="t-high">HIGH</span>
+                <span style="font-size:12px">[THREAT 50] zerotier-one_x64.exe (PID 7040) — Executing from suspicious path: ...c:\programdata\zerotier\one\zerotier-one_x64.exe</span>
+              </div>
+            </div><div class="tl-item">
+              <div class="tl-left">
+                <div class="tl-time">2026-10-28 12:12</div>
+                <div class="tl-cat">RAM</div>
+              </div>
+              <div style="display:flex;align-items:flex-start;gap:10px;flex:1;padding-top:2px">
+                <span class="t-high">HIGH</span>
+                <span style="font-size:12px">[THREAT 50] MpDefenderCoreService.exe (PID 20348) — Executing from suspicious path: ...\platform\4.18.26100.4-0\mpdefendercoreservice.exe</span>
+              </div>
+            </div><div class="tl-item">
+              <div class="tl-left">
+                <div class="tl-time">2026-10-28 12:12</div>
+                <div class="tl-cat">RAM</div>
+              </div>
+              <div style="display:flex;align-items:flex-start;gap:10px;flex:1;padding-top:2px">
+                <span class="t-high">HIGH</span>
+                <span style="font-size:12px">[THREAT 50] DefenderAiPlatformHost.exe (PID 14332) — Executing from suspicious path: ...platform\4.18.26100.4-0\defenderaiplatformhost.exe</span>
+              </div>
+            </div><div class="tl-item">
+              <div class="tl-left">
+                <div class="tl-time">2026-10-28 12:12</div>
+                <div class="tl-cat">RAM</div>
+              </div>
+              <div style="display:flex;align-items:flex-start;gap:10px;flex:1;padding-top:2px">
+                <span class="t-high">HIGH</span>
+                <span style="font-size:12px">[THREAT 50] NisSrv.exe (PID 2264) — Executing from suspicious path: ...indows defender\platform\4.18.26100.4-0\nissrv.exe</span>
+              </div>
+            </div><div class="tl-item">
+              <div class="tl-left">
+                <div class="tl-time">2026-10-28 12:51</div>
+                <div class="tl-cat">RAM</div>
+              </div>
+              <div style="display:flex;align-items:flex-start;gap:10px;flex:1;padding-top:2px">
+                <span class="t-high">HIGH</span>
+                <span style="font-size:12px">[THREAT 50] DefenderSessionHelper.exe (PID 17608) — Executing from suspicious path: ...\platform\4.18.26100.4-0\defendersessionhelper.exe</span>
+              </div>
+            </div><div class="tl-item">
+              <div class="tl-left">
+                <div class="tl-time">2026-10-28 13:06</div>
+                <div class="tl-cat">VIRUSTOTAL</div>
+              </div>
+              <div style="display:flex;align-items:flex-start;gap:10px;flex:1;padding-top:2px">
+                <span class="t-critical">CRITICAL</span>
+                <span style="font-size:12px">VT MALICIOUS: webm_encoder.exe — 1/70 engines detected</span>
+              </div>
+            </div>
+    </div>
+  </div>
+
+  <!-- System Info quick -->
+  <div class="section">
+    <div class="sec-head"><h3>System Information</h3></div>
+    <div class="sec-body">
+      <div class="info-grid"><div class="info-row"><span class="info-key">Hostname</span><span class="info-val">Imran</span></div><div class="info-row"><span class="info-key">OS</span><span class="info-val">Windows 11</span></div><div class="info-row"><span class="info-key">Version</span><span class="info-val">10.0.26300</span></div><div class="info-row"><span class="info-key">Processor</span><span class="info-val">AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD</span></div><div class="info-row"><span class="info-key">Boot Time</span><span class="info-val">2026-10-26 13:07:19</span></div><div class="info-row"><span class="info-key">Scan Time</span><span class="info-val">2026-10-28 13:06:23</span></div><div class="info-row"><span class="info-key">Python</span><span class="info-val">3.14.7</span></div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ── RAM TAB ── -->
+<div id="tab-ram" class="content">
+  
+    <div class="ram-bar-wrap">
+      <div style="font-size:12px;color:var(--muted);margin-bottom:6px">
+        RAM Usage &nbsp;
+        <b style="color:#d29922">61.9%</b>
+        &nbsp; — &nbsp; 14.46 GB / 23.34 GB
+        &nbsp;|&nbsp; Swap: 0.06 / 6.0 GB
+      </div>
+      <div class="ram-bar"><div class="ram-fill" style="width:61.9%"></div></div>
+    </div>
+  <div class="section">
+    <div class="sec-head">
+      <h3>⚠ Suspicious Processes</h3>
+      <span class="badge br">5 flagged</span>
+    </div>
+    <div class="sec-body">
+      <table><thead><tr><th>PID</th><th>Name</th><th>Threat Score</th><th>Level</th><th>User</th><th>Exe</th><th>Reasons</th></tr></thead><tbody><tr>
+              <td>2264</td>
+              <td style="color:#f85149;font-weight:600">NisSrv.exe</td>
+              <td><div class="score-wrap"><div class="score-bar"><div class="score-fill" style="width:50%;background:#ffa657"></div></div><span style="font-size:11px;color:#ffa657;font-weight:600">50</span></div></td>
+              <td><span class="t-high">HIGH</span></td>
+              <td class="mono">N/A</td>
+              <td class="mono">C:\ProgramData\Microsoft\Windows Defender\Platform\4.18</td>
+              <td><span class="reason-tag">Executing from suspicious path: ...indows defender\platform\4.18.26100.4-0\nissrv.exe</span></td>
+            </tr><tr>
+              <td>7040</td>
+              <td style="color:#f85149;font-weight:600">zerotier-one_x64.exe</td>
+              <td><div class="score-wrap"><div class="score-bar"><div class="score-fill" style="width:50%;background:#ffa657"></div></div><span style="font-size:11px;color:#ffa657;font-weight:600">50</span></div></td>
+              <td><span class="t-high">HIGH</span></td>
+              <td class="mono">N/A</td>
+              <td class="mono">C:\ProgramData\ZeroTier\One\zerotier-one_x64.exe</td>
+              <td><span class="reason-tag">Executing from suspicious path: ...c:\programdata\zerotier\one\zerotier-one_x64.exe</span></td>
+            </tr><tr>
+              <td>14332</td>
+              <td style="color:#f85149;font-weight:600">DefenderAiPlatformHost.exe</td>
+              <td><div class="score-wrap"><div class="score-bar"><div class="score-fill" style="width:50%;background:#ffa657"></div></div><span style="font-size:11px;color:#ffa657;font-weight:600">50</span></div></td>
+              <td><span class="t-high">HIGH</span></td>
+              <td class="mono">N/A</td>
+              <td class="mono">C:\ProgramData\Microsoft\Windows Defender\Platform\4.18</td>
+              <td><span class="reason-tag">Executing from suspicious path: ...platform\4.18.26100.4-0\defenderaiplatformhost.exe</span></td>
+            </tr><tr>
+              <td>17608</td>
+              <td style="color:#f85149;font-weight:600">DefenderSessionHelper.exe</td>
+              <td><div class="score-wrap"><div class="score-bar"><div class="score-fill" style="width:50%;background:#ffa657"></div></div><span style="font-size:11px;color:#ffa657;font-weight:600">50</span></div></td>
+              <td><span class="t-high">HIGH</span></td>
+              <td class="mono">IMRAN\imran</td>
+              <td class="mono">C:\ProgramData\Microsoft\Windows Defender\Platform\4.18</td>
+              <td><span class="reason-tag">Executing from suspicious path: ...\platform\4.18.26100.4-0\defendersessionhelper.exe</span></td>
+            </tr><tr>
+              <td>20348</td>
+              <td style="color:#f85149;font-weight:600">MpDefenderCoreService.exe</td>
+              <td><div class="score-wrap"><div class="score-bar"><div class="score-fill" style="width:50%;background:#ffa657"></div></div><span style="font-size:11px;color:#ffa657;font-weight:600">50</span></div></td>
+              <td><span class="t-high">HIGH</span></td>
+              <td class="mono">N/A</td>
+              <td class="mono">C:\ProgramData\Microsoft\Windows Defender\Platform\4.18</td>
+              <td><span class="reason-tag">Executing from suspicious path: ...\platform\4.18.26100.4-0\mpdefendercoreservice.exe</span></td>
+            </tr></tbody></table>
+    </div>
+  </div>
+  <div class="section">
+    <div class="sec-head"><h3>All Running Processes</h3>
+      <span class="badge bb">309 total</span>
+    </div>
+    <div class="sec-body tbl-wrap">
+      <table><thead><tr><th>PID</th><th>Name</th><th>User</th><th>Status</th><th>RSS MB</th><th>CPU%</th><th>Exe</th></tr></thead><tbody><tr><td>0</td><td>System Idle Process</td><td>NT AUTHORITY\SYSTEM</td><td>running</td><td>0.01</td><td>1090.4%</td><td>N/A</td></tr><tr><td>4</td><td>System</td><td>NT AUTHORITY\SYSTEM</td><td>running</td><td>7.16</td><td>11.0%</td><td>N/A</td></tr><tr><td>188</td><td>N/A</td><td>N/A</td><td>stopped</td><td>94.12</td><td>0.0%</td><td>N/A</td></tr><tr><td>232</td><td>Registry</td><td>N/A</td><td>running</td><td>39.66</td><td>0.0%</td><td>Registry</td></tr><tr><td>648</td><td>msedgewebview2.exe</td><td>IMRAN\imran</td><td>running</td><td>13.12</td><td>0.0%</td><td>C:\Program Files (x86)\Microsoft\EdgeWebView\Appli</td></tr><tr><td>816</td><td>smss.exe</td><td>N/A</td><td>running</td><td>1.71</td><td>0.0%</td><td class="mono">C:\Windows\System32\smss.exe</td></tr><tr><td>1176</td><td>conhost.exe</td><td>IMRAN\imran</td><td>running</td><td>7.08</td><td>0.0%</td><td class="mono">C:\Windows\System32\conhost.exe</td></tr><tr><td>1208</td><td>csrss.exe</td><td>N/A</td><td>running</td><td>7.49</td><td>0.0%</td><td class="mono">C:\Windows\System32\csrss.exe</td></tr><tr><td>1372</td><td>wininit.exe</td><td>N/A</td><td>running</td><td>9.98</td><td>0.0%</td><td class="mono">C:\Windows\System32\wininit.exe</td></tr><tr><td>1412</td><td>svchost.exe</td><td>N/A</td><td>running</td><td>13.64</td><td>0.0%</td><td class="mono">C:\Windows\System32\svchost.exe</td></tr><tr><td>1516</td><td>services.exe</td><td>N/A</td><td>running</td><td>19.91</td><td>0.2%</td><td class="mono">C:\Windows\System32\services.exe</td></tr><tr><td>1524</td><td>LsaIso.exe</td><td>N/A</td><td>running</td><td>4.0</td><td>0.0%</td><td class="mono">C:\Windows\System32\LsaIso.exe</td></tr><tr><td>1544</td><td>lsass.exe</td><td>N/A</td><td>running</td><td>36.01</td><td>0.4%</td><td class="mono">C:\Windows\System32\lsass.exe</td></tr><tr><td>1676</td><td>svchost.exe</td><td>N/A</td><td>running</td><td>48.92</td><td>0.2%</td><td class="mono">C:\Windows\System32\svchost.exe</td></tr><tr><td>1704</td><td>fontdrvhost.exe</td><td>N/A</td><td>running</td><td>3.92</td><td>0.0%</td><td class="mono">C:\Windows\System32\fontdrvhost.exe</td></tr><tr><td>1816</td><td>svchost.exe</td><td>N/A</td><td>running</td><td>23.48</td><td>0.8%</td><td class="mono">C:\Windows\System32\svchost.exe</td></tr><tr><td>1864</td><td>svchost.exe</td><td>N/A</td><td>running</td><td>15.96</td><td>0.0%</td><td class="mono">C:\Windows\System32\svchost.exe</td></tr><tr><td>2016</td><td>svchost.exe</td><td>N/A</td><td>running</td><td>6.79</td><td>0.0%</td><td class="mono">C:\Windows\System32\svchost.exe</td></tr><tr><td>2040</td><td class="mono">SpotifyLauncher.exe</td><td>IMRAN\imran</td><td>running</td><td>49.69</td><td>0.3%</td><td>C:\Program Files\WindowsApps\SpotifyAB.SpotifyMusi</td></tr><tr><td>2044</td><td>svchost.exe</td><td>N/A</td><td>running</td><td>10.49</td><td>0.0%</td><td class="mono">C:\Windows\System32\svchost.exe</td></tr><tr><td>2096</td><td>svchost.exe</td><td>N/A</td><td>running</td><td>12.52</td><td>0.0%</td><td class="mono">C:\Windows\System32\svchost.exe</td></tr><tr><td>2104</td><td>svchost.exe</td><td>N/A</td><td>running</td><td>19.88</td><td>0.0%</td><td class="mono">C:\Windows\System32\svchost.exe</td></tr><tr><td>2112</td><td>svchost.exe</td><td>N/A</td><td>running</td><td>10.98</td><td>0.0%</td><td class="mono">C:\Windows\System32\svchost.exe</td></tr><tr><td>2120</td><td>svchost.exe</td><td>N/A</td><td>running</td><td>19.16</td><td>0.0%</td><td class="mono">C:\Windows\System32\svchost.exe</td></tr><tr><td>2160</td><td>brave.exe</td><td>IMRAN\imran</td><td>running</td><td>422.18</td><td>1.6%</td><td class="mono">C:\Users\imran\AppData\Local\BraveSoftware\Brave-B</td></tr><tr><td>2244</td><td>svchost.exe</td><td>N/A</td><td>running</td><td>5.7</td><td>0.0%</td><td class="mono">C:\Windows\System32\svchost.exe</td></tr><tr><td>2264</td><td>NisSrv.exe</td><td>N/A</td><td>running</td><td>16.76</td><td>0.1%</td><td>C:\ProgramData\Microsoft\Windows Defender\Platform</td></tr><tr><td>2324</td><td>svchost.exe</td><td>N/A</td><td>running</td><td>14.17</td><td>0.0%</td><td class="mono">C:\Windows\System32\svchost.exe</td></tr><tr><td>2332</td><td>svchost.exe</td><td>N/A</td><td>running</td><td>7.69</td><td>0.0%</td><td class="mono">C:\Windows\System32\svchost.exe</td></tr><tr><td>2340</td><td>svchost.exe</td><td>N/A</td><td>running</td><td>15.2</td><td>0.0%</td><td class="mono">C:\Windows\System32\svchost.exe</td></tr><tr><td>2356</td><td>svchost.exe</td><td>N/A</td><td>running</td><td>12.91</td><td>0.9%</td><td class="mono">C:\Windows\System32\svchost.exe</td></tr><tr><td>2456</td><td>atieclxx.exe</td><td>N/A</td><td>running</td><td>21.25</td><td>0.3%</td><td class="mono">C:\Windows\System32\DriverStore\FileRepository\u02</td></tr><tr><td>2492</td><td>svchost.exe</td><td>N/A</td><td>running</td><td>24.13</td><td>0.3%</td><td class="mono">C:\Windows\System32\svchost.exe</td></tr><tr><td>2528</td><td>svchost.exe</td><td>N/A</td><td>running</td><td>10.59</td><td>0.1%</td><td class="mono">C:\Windows\System32\svchost.exe</td></tr><tr><td>2580</td><td>svchost.exe</td><td>N/A</td><td>running</td><td>14.71</td><td>0.0%</td><td class="mono">C:\Windows\System32\svchost.exe</td></tr><tr><td>2640</td><td>svchost.exe</td><td>N/A</td><td>running</td><td>14.1</td><td>0.0%</td><td class="mono">C:\Windows\System32\svchost.exe</td></tr><tr><td>2884</td><td>svchost.exe</td><td>N/A</td><td>running</td><td>10.1</td><td>0.0%</td><td class="mono">C:\Windows\System32\svchost.exe</td></tr><tr><td>2900</td><td>svchost.exe</td><td>N/A</td><td>running</td><td>23.96</td><td>0.1%</td><td class="mono">C:\Windows\System32\svchost.exe</td></tr><tr><td>2992</td><td>WmiPrvSE.exe</td><td>N/A</td><td>running</td><td>35.64</td><td>0.4%</td><td class="mono">C:\Windows\System32\wbem\WmiPrvSE.exe</td></tr><tr><td>3040</td><td>AUEPDU.exe</td><td>N/A</td><td>running</td><td>14.65</td><td>0.0%</td><td>C:\Program Files\AMD\Performance Profile Client\AU</td></tr><tr><td>3096</td><td>svchost.exe</td><td>N/A</td><td>running</td><td>13.48</td><td>0.0%</td><td class="mono">C:\Windows\System32\svchost.exe</td></tr><tr><td>3140</td><td>Code.exe</td><td>IMRAN\imran</td><td>running</td><td>303.52</td><td>0.8%</td><td>C:\Users\imran\AppData\Local\Programs\Microsoft VS</td></tr><tr><td>3268</td><td>svchost.exe</td><td>N/A</td><td>running</td><td>8.96</td><td>0.0%</td><td class="mono">C:\Windows\System32\svchost.exe</td></tr><tr><td>3280</td><td>svchost.exe</td><td>N/A</td><td>running</td><td>13.79</td><td>0.0%</td><td class="mono">C:\Windows\System32\svchost.exe</td></tr><tr><td>3384</td><td>svchost.exe</td><td>N/A</td><td>running</td><td>12.98</td><td>0.0%</td><td class="mono">C:\Windows\System32\svchost.exe</td></tr><tr><td>3428</td><td>svchost.exe</td><td>IMRAN\imran</td><td>running</td><td>32.55</td><td>0.0%</td><td class="mono">C:\Windows\System32\svchost.exe</td></tr><tr><td>3436</td><td>WidgetService.exe</td><td>IMRAN\imran</td><td>running</td><td>26.75</td><td>0.0%</td><td>C:\Program Files\WindowsApps\Microsoft.WidgetsPlat</td></tr><tr><td>3504</td><td>svchost.exe</td><td>N/A</td><td>running</td><td>14.0</td><td>0.0%</td><td class="mono">C:\Windows\System32\svchost.exe</td></tr><tr><td>3604</td><td>svchost.exe</td><td>N/A</td><td>running</td><td>17.43</td><td>0.1%</td><td class="mono">C:\Windows\System32\svchost.exe</td></tr><tr><td>3612</td><td>OmenCap.exe</td><td>N/A</td><td>running</td><td>11.11</td><td>0.0%</td><td class="mono">C:\Windows\System32\DriverStore\FileRepository\hpo</td></tr><tr><td>3632</td><td>brave.exe</td><td>IMRAN\imran</td><td>running</td><td>56.34</td><td>0.1%</td><td class="mono">C:\Users\imran\AppData\Local\BraveSoftware\Brave-B</td></tr><tr><td>3636</td><td>TabTip.exe</td><td>IMRAN\imran</td><td>running</td><td>63.38</td><td>0.1%</td><td>C:\Program Files\Common Files\microsoft shared\ink</td></tr><tr><td>3648</td><td>svchost.exe</td><td>N/A</td><td>running</td><td>17.68</td><td>0.0%</td><td class="mono">C:\Windows\System32\svchost.exe</td></tr><tr><td>3680</td><td class="mono">NVDisplay.Container.exe</td><td>N/A</td><td>running</td><td>40.33</td><td>0.1%</td><td class="mono">C:\Windows\System32\DriverStore\FileRepository\nvh</td></tr><tr><td>3692</td><td>NVIDIA Overlay.exe</td><td>IMRAN\imran</td><td>running</td><td>38.09</td><td>0.0%</td><td>C:\Program Files\NVIDIA Corporation\NVIDIA App\CEF</td></tr><tr><td>3748</td><td>atiesrxx.exe</td><td>N/A</td><td>running</td><td>8.95</td><td>0.0%</td><td class="mono">C:\Windows\System32\DriverStore\FileRepository\u02</td></tr><tr><td>3752</td><td>amdfendrsr.exe</td><td>N/A</td><td>running</td><td>9.33</td><td>0.0%</td><td class="mono">C:\Windows\System32\DriverStore\FileRepository\amd</td></tr><tr><td>3776</td><td class="mono">ApplicationFrameHost.exe</td><td>IMRAN\imran</td><td>running</td><td>52.49</td><td>0.0%</td><td class="mono">C:\Windows\System32\ApplicationFrameHost.exe</td></tr><tr><td>3780</td><td>svchost.exe</td><td>N/A</td><td>running</td><td>23.73</td><td>0.1%</td><td class="mono">C:\Windows\System32\svchost.exe</td></tr><tr><td>3848</td><td class="mono">GameInputRedistService.exe</td><td>IMRAN\imran</td><td>running</td><td>18.01</td><td>0.0%</td><td>C:\Program Files\Microsoft GameInput\x64\GameInput</td></tr><tr><td>3852</td><td>NVIDIA Overlay.exe</td><td>IMRAN\imran</td><td>running</td><td>94.28</td><td>0.1%</td><td>C:\Program Files\NVIDIA Corporation\NVIDIA App\CEF</td></tr><tr><td>3948</td><td>svchost.exe</td><td>N/A</td><td>running</td><td>24.8</td><td>0.0%</td><td class="mono">C:\Windows\System32\svchost.exe</td></tr><tr><td>4148</td><td>svchost.exe</td><td>N/A</td><td>running</td><td>24.02</td><td>0.1%</td><td class="mono">C:\Windows\System32\svchost.exe</td></tr><tr><td>4232</td><td>OpenConsole.exe</td><td>IMRAN\imran</td><td>running</td><td>11.48</td><td>0.0%</td><td>C:\Users\imran\AppData\Local\Programs\Microsoft VS</td></tr><tr><td>4252</td><td>msedgewebview2.exe</td><td>IMRAN\imran</td><td>running</td><td>25.83</td><td>0.7%</td><td>C:\Program Files (x86)\Microsoft\EdgeWebView\Appli</td></tr><tr><td>4256</td><td>svchost.exe</td><td>N/A</td><td>running</td><td>10.24</td><td>0.0%</td><td class="mono">C:\Windows\System32\svchost.exe</td></tr><tr><td>4264</td><td>svchost.exe</td><td>N/A</td><td>running</td><td>25.6</td><td>0.0%</td><td class="mono">C:\Windows\System32\svchost.exe</td></tr><tr><td>4372</td><td>svchost.exe</td><td>N/A</td><td>running</td><td>19.94</td><td>0.0%</td><td class="mono">C:\Windows\System32\svchost.exe</td></tr><tr><td>4436</td><td>msedge.exe</td><td>IMRAN\imran</td><td>running</td><td>40.7</td><td>0.0%</td><td>C:\Program Files (x86)\Microsoft\Edge\Application\</td></tr><tr><td>4444</td><td>brave.exe</td><td>IMRAN\imran</td><td>running</td><td>280.22</td><td>0.0%</td><td class="mono">C:\Users\imran\AppData\Local\BraveSoftware\Brave-B</td></tr><tr><td>4464</td><td>svchost.exe</td><td>N/A</td><td>running</td><td>16.78</td><td>0.0%</td><td class="mono">C:\Windows\System32\svchost.exe</td></tr><tr><td>4480</td><td>svchost.exe</td><td>N/A</td><td>running</td><td>7.65</td><td>0.0%</td><td class="mono">C:\Windows\System32\svchost.exe</td></tr><tr><td>4548</td><td>svchost.exe</td><td>N/A</td><td>running</td><td>41.43</td><td>0.6%</td><td class="mono">C:\Windows\System32\svchost.exe</td></tr><tr><td>4560</td><td>svchost.exe</td><td>N/A</td><td>running</td><td>11.65</td><td>0.0%</td><td class="mono">C:\Windows\System32\svchost.exe</td></tr><tr><td>4576</td><td>svchost.exe</td><td>N/A</td><td>running</td><td>19.25</td><td>0.3%</td><td class="mono">C:\Windows\System32\svchost.exe</td></tr><tr><td>4584</td><td>svchost.exe</td><td>N/A</td><td>running</td><td>7.38</td><td>0.0%</td><td class="mono">C:\Windows\System32\svchost.exe</td></tr><tr><td>4676</td><td>svchost.exe</td><td>N/A</td><td>running</td><td>11.27</td><td>0.0%</td><td class="mono">C:\Windows\System32\svchost.exe</td></tr><tr><td>4688</td><td>AppHelperCap.exe</td><td>N/A</td><td>running</td><td>34.98</td><td>0.0%</td><td class="mono">C:\Windows\System32\DriverStore\FileRepository\hpc</td></tr><tr><td>4696</td><td>svchost.exe</td><td>N/A</td><td>running</td><td>19.82</td><td>0.1%</td><td class="mono">C:\Windows\System32\svchost.exe</td></tr><tr><td>4704</td><td>DiagsCap.exe</td><td>N/A</td><td>running</td><td>33.28</td><td>0.0%</td><td class="mono">C:\Windows\System32\DriverStore\FileRepository\hpc</td></tr></tbody></table>
+    </div>
+  </div>
+  <div class="section">
+    <div class="sec-head"><h3>Active Network Connections</h3></div>
+    <div class="sec-body tbl-wrap"><table><thead><tr><th>PID</th><th>Process</th><th>Type</th><th>Local</th><th>Remote</th><th>Status</th></tr></thead><tbody><tr><td>13580</td><td>brave.exe</td><td>TCP</td><td class="mono">2606:4700:110:8ac9:9c05:553d:3fc1:c1f2:54109</td><td class="mono">2606:4700:440b::6812:2715:443</td><td>ESTABLISHED</td></tr><tr><td>1816</td><td>svchost.exe</td><td>TCP</td><td>:::135</td><td>N/A</td><td>LISTEN</td></tr><tr><td>13580</td><td>brave.exe</td><td>TCP</td><td class="mono">2606:4700:110:8ac9:9c05:553d:3fc1:c1f2:51093</td><td class="mono">2606:4700:440b::6812:2715:443</td><td>ESTABLISHED</td></tr><tr><td>13580</td><td>brave.exe</td><td>TCP</td><td class="mono">2606:4700:110:8ac9:9c05:553d:3fc1:c1f2:50080</td><td class="mono">2606:4700:440b::6812:2715:443</td><td>ESTABLISHED</td></tr><tr><td>7040</td><td class="mono">zerotier-one_x64.exe</td><td>UDP</td><td>172.16.0.2:56264</td><td>N/A</td><td>NONE</td></tr><tr><td>7076</td><td>svchost.exe</td><td>UDP</td><td class="mono">fe80::e248:dded:44de:acc1:1900</td><td>N/A</td><td>NONE</td></tr><tr><td>13580</td><td>brave.exe</td><td>TCP</td><td class="mono">2606:4700:110:8ac9:9c05:553d:3fc1:c1f2:51452</td><td class="mono">2606:4700:440b::6812:2715:443</td><td>ESTABLISHED</td></tr><tr><td>22876</td><td>svchost.exe</td><td>TCP</td><td class="mono">2606:4700:110:8ac9:9c05:553d:3fc1:c1f2:60542</td><td class="mono">2a04:4e42:4f::684:80</td><td>ESTABLISHED</td></tr><tr><td>0</td><td>N/A</td><td>TCP</td><td class="mono">2606:4700:110:8ac9:9c05:553d:3fc1:c1f2:61787</td><td class="mono">2620:1ec:50::17:443</td><td>TIME_WAIT</td></tr><tr><td>4</td><td>System</td><td>TCP</td><td>192.168.56.1:139</td><td>N/A</td><td>LISTEN</td></tr><tr><td>4436</td><td>msedge.exe</td><td>TCP</td><td class="mono">2606:4700:110:8ac9:9c05:553d:3fc1:c1f2:51213</td><td class="mono">2600:140f:fc00::1737:6a40:80</td><td>ESTABLISHED</td></tr><tr><td>4</td><td>System</td><td>TCP</td><td>:::445</td><td>N/A</td><td>LISTEN</td></tr><tr><td>4</td><td>System</td><td>UDP</td><td>10.76.228.84:138</td><td>N/A</td><td>NONE</td></tr><tr><td>3780</td><td>svchost.exe</td><td>TCP</td><td>:::49667</td><td>N/A</td><td>LISTEN</td></tr><tr><td>18512</td><td>POWERPNT.EXE</td><td>TCP</td><td class="mono">2606:4700:110:8ac9:9c05:553d:3fc1:c1f2:64870</td><td class="mono">2603:1061:1600:1924::365:c0:443</td><td>ESTABLISHED</td></tr><tr><td>0</td><td>N/A</td><td>TCP</td><td class="mono">2606:4700:110:8ac9:9c05:553d:3fc1:c1f2:52921</td><td class="mono">2620:1ec:33::11:443</td><td>TIME_WAIT</td></tr><tr><td>0</td><td>N/A</td><td>TCP</td><td class="mono">2606:4700:110:8ac9:9c05:553d:3fc1:c1f2:62085</td><td class="mono">2001:4860:4846:400:::443</td><td>TIME_WAIT</td></tr><tr><td>0</td><td>N/A</td><td>TCP</td><td class="mono">2606:4700:110:8ac9:9c05:553d:3fc1:c1f2:65458</td><td class="mono">2404:6800:4013:813::66:443</td><td>TIME_WAIT</td></tr><tr><td>7040</td><td class="mono">zerotier-one_x64.exe</td><td>UDP</td><td>192.168.56.1:56264</td><td>N/A</td><td>NONE</td></tr><tr><td>6624</td><td>spoolsv.exe</td><td>TCP</td><td>0.0.0.0:49668</td><td>N/A</td><td>LISTEN</td></tr><tr><td>0</td><td>N/A</td><td>TCP</td><td class="mono">2606:4700:110:8ac9:9c05:553d:3fc1:c1f2:52586</td><td class="mono">2620:1ec:50::17:443</td><td>TIME_WAIT</td></tr><tr><td>26112</td><td>WINWORD.EXE</td><td>TCP</td><td>172.16.0.2:51214</td><td>74.151.238.135:443</td><td>ESTABLISHED</td></tr><tr><td>3604</td><td>svchost.exe</td><td>TCP</td><td>:::49666</td><td>N/A</td><td>LISTEN</td></tr><tr><td>0</td><td>N/A</td><td>TCP</td><td class="mono">2606:4700:110:8ac9:9c05:553d:3fc1:c1f2:59860</td><td class="mono">2620:1ec:33::11:443</td><td>TIME_WAIT</td></tr><tr><td>0</td><td>N/A</td><td>TCP</td><td class="mono">2606:4700:110:8ac9:9c05:553d:3fc1:c1f2:61570</td><td class="mono">2404:6800:4013:811::84:443</td><td>TIME_WAIT</td></tr><tr><td>2356</td><td>svchost.exe</td><td>UDP</td><td>0.0.0.0:5353</td><td>N/A</td><td>NONE</td></tr><tr><td>15756</td><td>brave.exe</td><td>UDP</td><td>:::5353</td><td>N/A</td><td>NONE</td></tr><tr><td>0</td><td>N/A</td><td>TCP</td><td class="mono">2606:4700:110:8ac9:9c05:553d:3fc1:c1f2:52204</td><td class="mono">2600:140f:7200:980::21cc:80</td><td>TIME_WAIT</td></tr><tr><td>7040</td><td class="mono">zerotier-one_x64.exe</td><td>UDP</td><td class="mono">2606:4700:110:8ac9:9c05:553d:3fc1:c1f2:31693</td><td>N/A</td><td>NONE</td></tr><tr><td>7040</td><td class="mono">zerotier-one_x64.exe</td><td>TCP</td><td>127.0.0.1:49692</td><td>127.0.0.1:49691</td><td>ESTABLISHED</td></tr><tr><td>11224</td><td>svchost.exe</td><td>UDP</td><td>0.0.0.0:5050</td><td>N/A</td><td>NONE</td></tr><tr><td>4</td><td>System</td><td>TCP</td><td>0.0.0.0:445</td><td>N/A</td><td>LISTEN</td></tr><tr><td>0</td><td>N/A</td><td>TCP</td><td class="mono">2606:4700:110:8ac9:9c05:553d:3fc1:c1f2:55067</td><td class="mono">2620:1ec:50::17:443</td><td>TIME_WAIT</td></tr><tr><td>26112</td><td>WINWORD.EXE</td><td>TCP</td><td class="mono">2606:4700:110:8ac9:9c05:553d:3fc1:c1f2:60912</td><td class="mono">2603:1061:1600:23a::365:c0:443</td><td>ESTABLISHED</td></tr><tr><td>7040</td><td class="mono">zerotier-one_x64.exe</td><td>UDP</td><td>192.168.56.1:9993</td><td>N/A</td><td>NONE</td></tr><tr><td>6928</td><td>warp-svc.exe</td><td>TCP</td><td>127.0.2.2:53</td><td>N/A</td><td>LISTEN</td></tr><tr><td>7076</td><td>svchost.exe</td><td>UDP</td><td>10.76.228.84:1900</td><td>N/A</td><td>NONE</td></tr><tr><td>2356</td><td>svchost.exe</td><td>UDP</td><td>0.0.0.0:58371</td><td>N/A</td><td>NONE</td></tr><tr><td>27120</td><td>svchost.exe</td><td>TCP</td><td>172.16.0.2:54426</td><td>20.190.145.142:443</td><td>ESTABLISHED</td></tr><tr><td>2356</td><td>svchost.exe</td><td>UDP</td><td>0.0.0.0:5355</td><td>N/A</td><td>NONE</td></tr></tbody></table></div>
+  </div>
+</div>
+
+<!-- ── OS TAB ── -->
+<div id="tab-os" class="content">
+  <div class="section">
+    <div class="sec-head"><h3>Operating System Info</h3></div>
+    <div class="sec-body"><div class="info-grid"><div class="info-row"><span class="info-key">system</span><span class="info-val">Windows</span></div><div class="info-row"><span class="info-key">node</span><span class="info-val">Imran</span></div><div class="info-row"><span class="info-key">release</span><span class="info-val">11</span></div><div class="info-row"><span class="info-key">version</span><span class="info-val">10.0.26300</span></div><div class="info-row"><span class="info-key">machine</span><span class="info-val">AMD64</span></div><div class="info-row"><span class="info-key">processor</span><span class="info-val">AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD</span></div><div class="info-row"><span class="info-key">python_version</span><span class="info-val">3.14.7</span></div><div class="info-row"><span class="info-key">boot_time</span><span class="info-val">2026-10-26 13:07:19</span></div></div></div>
+  </div>
+  <div class="section">
+    <div class="sec-head"><h3>User Accounts</h3></div>
+    <div class="sec-body tbl-wrap"><span class="empty">No user accounts found.</span></div>
+  </div>
+  <div class="section">
+    <div class="sec-head">
+      <h3>Startup Entries</h3>
+      <span class="badge by">10 entries</span>
+    </div>
+    <div class="sec-body tbl-wrap"><table><thead><tr><th>Name</th><th>Source</th><th>Value</th></tr></thead><tbody><tr><td>SecurityHealth</td><td class="mono">SOFTWARE\Microsoft\Windows\CurrentVersion\Run</td><td class="mono">%windir%\system32\SecurityHealthSystray.exe</td></tr><tr><td>RtkAudUService</td><td class="mono">SOFTWARE\Microsoft\Windows\CurrentVersion\Run</td><td class="mono">"C:\WINDOWS\System32\DriverStore\FileRepository\realtekservi</td></tr><tr><td>CloudflareWARP</td><td class="mono">SOFTWARE\Microsoft\Windows\CurrentVersion\Run</td><td>C:\Program Files\Cloudflare\Cloudflare WARP\Cloudflare WARP.</td></tr><tr><td>OneDrive</td><td class="mono">SOFTWARE\Microsoft\Windows\CurrentVersion\Run</td><td>"C:\Program Files\Microsoft OneDrive\OneDrive.exe" /backgrou</td></tr><tr><td>BraveSoftware Update</td><td class="mono">SOFTWARE\Microsoft\Windows\CurrentVersion\Run</td><td class="mono">"C:\Users\imran\AppData\Local\BraveSoftware\Update\1.3.361.1</td></tr><tr><td>Steam</td><td class="mono">SOFTWARE\Microsoft\Windows\CurrentVersion\Run</td><td>"C:\Program Files (x86)\Steam\steam.exe" -silent</td></tr><tr><td>EpicGamesLauncher</td><td class="mono">SOFTWARE\Microsoft\Windows\CurrentVersion\Run</td><td>"C:\Program Files\Epic Games\Launcher\Portal\Binaries\Win64\</td></tr><tr><td>Discord</td><td class="mono">SOFTWARE\Microsoft\Windows\CurrentVersion\Run</td><td>"C:\Users\imran\AppData\Local\Discord\Update.exe" --processS</td></tr><tr><td class="mono">AMDNoiseSuppression</td><td class="mono">SOFTWARE\Microsoft\Windows\CurrentVersion\Run</td><td class="mono">"C:\WINDOWS\system32\AMD\ANR\AMDNoiseSuppression.exe"</td></tr><tr><td class="mono">MicrosoftEdgeAutoLaunch_3F183E72354DCCFFDFE02DDF662F9E76</td><td class="mono">SOFTWARE\Microsoft\Windows\CurrentVersion\Run</td><td>"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.ex</td></tr></tbody></table></div>
+  </div>
+  <div class="section">
+    <div class="sec-head"><h3>Recently Modified Files (last 3 days)</h3></div>
+    <div class="sec-body tbl-wrap"><table><thead><tr><th>Modified</th><th>Size KB</th><th>Path</th></tr></thead><tbody><tr><td>2026-10-28 12:20:20</td><td>16384.0</td><td class="mono">C:\Users\imran\NTUSER.DAT</td></tr><tr><td>2026-10-28 12:20:20</td><td>4.0</td><td class="mono">mran\NTUSER.DAT{5926e411-985c-11f1-a6d4-2c3b70d69573}.TM.blf.cnpf</td></tr><tr><td>2026-10-28 12:20:20</td><td>4.0</td><td class="mono">d4-2c3b70d69573}.TMContainer00000000000000000001.regtrans-ms.cnpf</td></tr><tr><td>2026-10-28 12:20:20</td><td>4.0</td><td class="mono">d4-2c3b70d69573}.TMContainer00000000000000000002.regtrans-ms.cnpf</td></tr><tr><td>2026-10-28 12:52:43</td><td>42.24</td><td>oning material\projects\GhostTrace\GhostTrace_Project_Report.docx</td></tr><tr><td>2026-10-28 12:54:08</td><td>0.16</td><td>oning material\projects\GhostTrace\~$GhostTrace_Presentation.pptx</td></tr><tr><td>2026-10-28 12:52:01</td><td>0.16</td><td>oning material\projects\GhostTrace\~$ostTrace_Project_Report.docx</td></tr><tr><td>2026-10-28 11:26:25</td><td>154.7</td><td class="mono">Drive\Documents\ghostTrace\output\ghosttrace_20261028_112624.html</td></tr><tr><td>2026-10-28 11:26:24</td><td>389.37</td><td class="mono">Drive\Documents\ghostTrace\output\ghosttrace_20261028_112624.json</td></tr><tr><td>2026-10-28 11:26:25</td><td>55.27</td><td class="mono">cuments\ghostTrace\output\ghosttrace_20261028_112624_evidence.zip</td></tr><tr><td>2026-10-28 12:57:21</td><td>155.79</td><td class="mono">Drive\Documents\ghostTrace\output\ghosttrace_20261028_125721.html</td></tr><tr><td>2026-10-28 12:57:21</td><td>404.43</td><td class="mono">Drive\Documents\ghostTrace\output\ghosttrace_20261028_125721.json</td></tr><tr><td>2026-10-28 12:57:22</td><td>56.98</td><td class="mono">cuments\ghostTrace\output\ghosttrace_20261028_125721_evidence.zip</td></tr><tr><td>2026-10-25 20:27:54</td><td>186.83</td><td>an\OneDrive\Pictures\Screenshots\Screenshot 2026-10-25 202754.png</td></tr><tr><td>2026-10-28 11:18:38</td><td>32.46</td><td>an\OneDrive\Pictures\Screenshots\Screenshot 2026-10-28 111838.png</td></tr><tr><td>2026-10-28 11:29:54</td><td>52.49</td><td>an\OneDrive\Pictures\Screenshots\Screenshot 2026-10-28 112954.png</td></tr></tbody></table></div>
+  </div>
+  <div class="section">
+    <div class="sec-head"><h3>Installed Software</h3></div>
+    <div class="sec-body tbl-wrap"><table><thead><tr><th>Software Name</th></tr></thead><tbody><tr><td>AMD Software</td></tr><tr><td>Display Driver Uninstaller</td></tr><tr><td>Git</td></tr><tr><td>Microsoft 365 Apps for enterprise - en-gb</td></tr><tr><td>Microsoft OneDrive</td></tr><tr><td>Red Dead Redemption 2</td></tr><tr><td>Stumble Guys</td></tr><tr><td>Grand Theft Auto V Enhanced</td></tr><tr><td>PEAK</td></tr><tr><td>RV There Yet?</td></tr><tr><td>MECCHA CHAMELEON</td></tr><tr><td>Lossless Scaling</td></tr><tr><td>AMD DVR64</td></tr><tr><td>Oracle VirtualBox 7.2.16</td></tr><tr><td>Microsoft Windows Application Compatibility Fix Database</td></tr><tr><td>AMD WVR64</td></tr><tr><td>Cloudflare One Client</td></tr><tr><td>Branding64</td></tr><tr><td>AMD User Experience Program Installer</td></tr><tr><td>Microsoft Visual C++ 2022 X64 Additional Runtime - 14.51.36247</td></tr><tr><td>Epic Games Launcher</td></tr><tr><td>AMD Settings</td></tr><tr><td>Office 16 Click-to-Run Extensibility Component</td></tr><tr><td>Microsoft Visual C++ 2022 X64 Minimum Runtime - 14.51.36247</td></tr><tr><td>RyzenMasterSDK</td></tr><tr><td>NVIDIA Graphics Driver 617.42</td></tr><tr><td>NVIDIA App 11.0.9.565</td></tr><tr><td>NVIDIA MessageBus 3 for NvApp</td></tr><tr><td>NVIDIA Backend</td></tr><tr><td>NVIDIA App driver settings</td></tr><tr><td>NVIDIA PhysX System Software 9.26.0703</td></tr><tr><td>NVIDIA FrameView SDK 1.9.12728.38614306</td></tr><tr><td>NVIDIA HD Audio Driver 1.4.6.3</td></tr><tr><td>NVIDIA Install Application</td></tr><tr><td>NVIDIA Container</td></tr><tr><td>NVIDIA AIUser Container</td></tr><tr><td>NVIDIA LocalSystem Container</td></tr><tr><td>NVIDIA Session Container</td></tr><tr><td>NVIDIA User Container</td></tr><tr><td>NVIDIA NvDLISR</td></tr><tr><td>NVIDIA Watchdog Plugin for NvContainer</td></tr><tr><td>NVIDIA Telemetry Client</td></tr><tr><td>NVIDIA ShadowPlay 11.0.9.0</td></tr><tr><td>NVIDIA Virtual Audio 4.92.0.0</td></tr><tr><td>Java(TM) SE Development Kit 26.0.2 (64-bit)</td></tr><tr><td>Microsoft GameInput</td></tr><tr><td>AMD Ryzen Master SDK</td></tr><tr><td>Windows Subsystem for Linux</td></tr></tbody></table></div>
+  </div>
+</div>
+
+<!-- ── DISK TAB ── -->
+<div id="tab-disk" class="content">
+  <div class="section">
+    <div class="sec-head"><h3>Disk Partitions</h3></div>
+    <div class="sec-body tbl-wrap"><table><thead><tr><th>Device</th><th>Mount</th><th>FS</th><th>Total</th><th>Used</th><th>%</th></tr></thead><tbody><tr><td>C:\</td><td>C:\</td><td>NTFS</td><td>930.46 GB</td><td>815.85 GB</td><td>87.7%</td></tr></tbody></table></div>
+  </div>
+  <div class="section">
+    <div class="sec-head">
+      <h3>⚠ Suspicious Extension Files</h3>
+      <span class="badge br">2 files</span>
+    </div>
+    <div class="sec-body tbl-wrap"><table><thead><tr><th>Name</th><th>Ext</th><th>Size KB</th><th>MD5 (partial)</th><th>Path</th></tr></thead><tbody><tr><td>webm_encoder.exe</td><td>.exe</td><td>13296.0</td><td class="mono">9877dc8db1f089c7...</td><td class="mono">C:\Users\imran\.gemini\antigravity\bin\webm_encoder.exe</td></tr><tr><td class="mono">compare_snapshots.js</td><td>.js</td><td>3.03</td><td class="mono">39df495f66fbf594...</td><td class="mono">s\memory-leak-debugging\references\compare_snapshots.js</td></tr></tbody></table></div>
+  </div>
+  <div class="section">
+    <div class="sec-head">
+      <h3>Hidden Files</h3>
+      <span class="badge by">50 files</span>
+    </div>
+    <div class="sec-body tbl-wrap"><table><thead><tr><th>Path</th><th>Size KB</th></tr></thead><tbody><tr><td class="mono">C:\Users\imran\NTUSER.DAT</td><td>16384.0</td></tr><tr><td class="mono">C:\Users\imran\ntuser.dat.LOG1</td><td>4160.0</td></tr><tr><td class="mono">C:\Users\imran\ntuser.dat.LOG2</td><td>1536.0</td></tr><tr><td class="mono">ers\imran\NTUSER.DAT{5926e411-985c-11f1-a6d4-2c3b70d69573}.TM.blf</td><td>72.0</td></tr><tr><td class="mono">mran\NTUSER.DAT{5926e411-985c-11f1-a6d4-2c3b70d69573}.TM.blf.cnpf</td><td>4.0</td></tr><tr><td class="mono">f1-a6d4-2c3b70d69573}.TMContainer00000000000000000001.regtrans-ms</td><td>548.0</td></tr><tr><td class="mono">d4-2c3b70d69573}.TMContainer00000000000000000001.regtrans-ms.cnpf</td><td>4.0</td></tr><tr><td class="mono">f1-a6d4-2c3b70d69573}.TMContainer00000000000000000002.regtrans-ms</td><td>548.0</td></tr><tr><td class="mono">d4-2c3b70d69573}.TMContainer00000000000000000002.regtrans-ms.cnpf</td><td>4.0</td></tr><tr><td class="mono">C:\Users\imran\ntuser.ini</td><td>0.02</td></tr><tr><td class="mono">C:\Users\imran\.copilot\logs\.copilot-log.lock</td><td>0.0</td></tr><tr><td class="mono">C:\Users\imran\.gemini\antigravity\builtin\.checksum</td><td>0.07</td></tr><tr><td class="mono">C:\Users\imran\.gemini\config\.migrated</td><td>0.0</td></tr><tr><td class="mono">ase\skills\xcode_project_setup\scripts\xcode_spm_setup\.gitignore</td><td>0.15</td></tr><tr><td class="mono">.vscode\extensions\formulahendry.code-runner-0.12.2\.vsixmanifest</td><td>3.21</td></tr><tr><td class="mono">ry.code-runner-0.12.2\node_modules\applicationinsights\.npmignore</td><td>0.26</td></tr><tr><td class="mono">n\.vscode\extensions\ms-python.debugpy-2026.6.0-win32-x64\.flake8</td><td>0.29</td></tr><tr><td class="mono">ode\extensions\ms-python.debugpy-2026.6.0-win32-x64\.vsixmanifest</td><td>2.73</td></tr><tr><td class="mono">-python.debugpy-2026.6.0-win32-x64\.config\guardian\.gdnbaselines</td><td>6.78</td></tr><tr><td class="mono">vendored\pydevd\pydevd_attach_to_process\linux_and_mac\.gitignore</td><td>0.08</td></tr></tbody></table></div>
+  </div>
+  <div class="section">
+    <div class="sec-head"><h3>Large Files (&gt;50MB)</h3></div>
+    <div class="sec-body tbl-wrap"><table><thead><tr><th>Path</th><th>Size</th></tr></thead><tbody><tr><td class="mono">sions\ms-vscode.cpptools-1.34.4-win32-x64\LLVM\bin\clang-tidy.exe</td><td>84.59 MB</td></tr><tr><td class="mono">edhat.java-1.58.0-win32-x64\jre\25.0.4.1-win32-x86_64\lib\modules</td><td>52.86 MB</td></tr><tr><td class="mono">C:\Users\imran\AppData\Local\antigravity-updater\installer.exe</td><td>142.92 MB</td></tr><tr><td class="mono">DDriverByteCodeBlob_V4318_D8093_S-1975644100_R161.ushaderprecache</td><td>616.0 MB</td></tr><tr><td class="mono">al\BraveSoftware\Brave-Browser\Application\156.1.98.60\chrome.dll</td><td>318.34 MB</td></tr><tr><td class="mono">oftware\Brave-Browser\Application\156.1.98.60\Installer\chrome.7z</td><td>536.19 MB</td></tr><tr><td class="mono">\32983aa46d647243a662d2918db4a80d620a21b08508eb1df5f221621d6fce5c</td><td>116.53 MB</td></tr><tr><td>eSoftware\Brave-Browser\User Data\Default\Cache\Cache_Data\data_3</td><td>52.01 MB</td></tr><tr><td class="mono">C:\Users\imran\AppData\Local\Discord\app-1.0.9188\Discord.exe</td><td>171.47 MB</td></tr><tr><td class="mono">C:\Users\imran\AppData\Local\Discord\app-1.0.9255\Discord.exe</td><td>211.55 MB</td></tr><tr><td class="mono">\imran\AppData\Local\Discord\packages\Discord-1.0.9188-full.nupkg</td><td>109.58 MB</td></tr><tr><td class="mono">\32983aa46d647243a662d2918db4a80d620a21b08508eb1df5f221621d6fce5c</td><td>116.53 MB</td></tr><tr><td>ata\Local\Google\Chrome\User Data\Default\Cache\Cache_Data\data_3</td><td>52.01 MB</td></tr><tr><td class="mono">\4a5f7e961ea97af8f4034dddba562191f374e8a9053d3d88548104cd44c8f4b1</td><td>76.23 MB</td></tr><tr><td>\Chrome\User Data\OptGuideOnDeviceModel\2025.8.8.1141\weights.bin</td><td>4072.12 MB</td></tr><tr><td class="mono">\f081de18a604e95a175eaf4dd91b35b7f17ad4de24ee2f20eeb034c979bbcccb</td><td>155.47 MB</td></tr><tr><td>e\User Data\ProvenanceData\2025.10.7.5\vti-b-p32-visual.quant.ort</td><td>168.59 MB</td></tr><tr><td class="mono">ft\vscode-cpptools\18927540e636c1117b18a59d54e7dc4c\.BROWSE.VC.DB</td><td>54.79 MB</td></tr><tr><td class="mono">rosoft\vscode-cpptools\ipch\3a86f7faaae9354e\COPYCONSTRUCTOR.ipch</td><td>71.94 MB</td></tr><tr><td class="mono">\Local\Microsoft\vscode-cpptools\ipch\494153bac21fb213\FIRST.ipch</td><td>63.19 MB</td></tr></tbody></table></div>
+  </div>
+  <div class="section">
+    <div class="sec-head"><h3>Temp Directory Files</h3></div>
+    <div class="sec-body tbl-wrap"><table><thead><tr><th>Path</th><th>Size KB</th><th>Modified</th></tr></thead><tbody><tr><td class="mono">C:\Users\imran\AppData\Local\Temp\.ses</td><td>0.05</td><td>2026-10-28 13:01:39</td></tr><tr><td class="mono">C:\Users\imran\AppData\Local\Temp\1125.tmp</td><td>0.0</td><td>2026-10-28 12:51:19</td></tr><tr><td class="mono">ata\Local\Temp\1b150383-4f5c-450e-9d97-954323f772d3.tmp</td><td>0.0</td><td>2026-10-28 12:52:19</td></tr><tr><td class="mono">ata\Local\Temp\1d0046b0-dcab-4d1c-9381-32b30ef5b82c.tmp</td><td>0.0</td><td>2026-10-28 12:51:41</td></tr><tr><td class="mono">C:\Users\imran\AppData\Local\Temp\26C1.tmp</td><td>0.0</td><td>2026-10-28 12:51:25</td></tr><tr><td class="mono">C:\Users\imran\AppData\Local\Temp\273F.tmp</td><td>0.0</td><td>2026-10-28 12:51:25</td></tr><tr><td class="mono">C:\Users\imran\AppData\Local\Temp\276F.tmp</td><td>0.0</td><td>2026-10-28 12:51:25</td></tr><tr><td class="mono">ata\Local\Temp\28d43d1f-369c-4c5d-a3ac-df5fcfdda05f.tmp</td><td>0.0</td><td>2026-10-28 12:56:13</td></tr><tr><td class="mono">ata\Local\Temp\39a85673-2847-450f-b0ba-d77403b3131f.tmp</td><td>0.0</td><td>2026-10-28 12:52:05</td></tr><tr><td class="mono">ata\Local\Temp\427bec51-c436-491c-98b5-1ec392f5faf2.tmp</td><td>0.0</td><td>2026-10-28 12:51:52</td></tr><tr><td class="mono">ata\Local\Temp\5889108b-6609-4795-b9f4-46accdbe456e.tmp</td><td>0.0</td><td>2026-10-28 12:51:57</td></tr><tr><td class="mono">ata\Local\Temp\5afe851a-c511-4e20-92a5-d3cb7d6f835a.tmp</td><td>7.93</td><td>2026-10-28 12:52:51</td></tr><tr><td class="mono">ata\Local\Temp\635255c4-cdb3-49b9-912d-e4e3998864ba.tmp</td><td>0.0</td><td>2026-10-28 12:51:49</td></tr><tr><td class="mono">ata\Local\Temp\6db21f8a-8d6e-4897-86ac-6a2833ed583c.tmp</td><td>150.56</td><td>2026-10-28 12:52:26</td></tr><tr><td class="mono">ata\Local\Temp\7a0320aa-1fb3-4870-9ec6-aad36f3ee6c6.tmp</td><td>0.0</td><td>2026-10-28 12:51:45</td></tr><tr><td class="mono">ata\Local\Temp\86307a3e-c1de-4d78-9d7d-1801e036e4be.tmp</td><td>38.45</td><td>2026-10-28 12:52:50</td></tr><tr><td class="mono">ata\Local\Temp\8a9c9767-21d4-4446-b123-32fc4426d470.tmp</td><td>1902.94</td><td>2026-10-28 12:52:29</td></tr><tr><td class="mono">ata\Local\Temp\8d07287a-1163-40db-9a26-3b1afffc6187.tmp</td><td>249.7</td><td>2026-10-28 12:52:34</td></tr><tr><td class="mono">ata\Local\Temp\8d4ea1a3-2191-4e7d-b30f-b3e0aba21085.tmp</td><td>1.2</td><td>2026-10-28 12:52:29</td></tr><tr><td class="mono">ata\Local\Temp\8e73c9e2-bf25-4428-99c9-fd657647c04e.tmp</td><td>289.66</td><td>2026-10-28 12:52:53</td></tr><tr><td class="mono">ata\Local\Temp\a03c18fd-ba82-48c1-827f-05079e585b93.tmp</td><td>0.0</td><td>2026-10-28 12:52:17</td></tr><tr><td class="mono">ata\Local\Temp\ab98c71b-b079-47c2-9999-e74c61aa4184.tmp</td><td>228.74</td><td>2026-10-28 12:52:48</td></tr><tr><td class="mono">ata\Local\Temp\ae8e56ff-ff94-4759-82e0-d3af3601c7dd.tmp</td><td>137.45</td><td>2026-10-28 12:52:18</td></tr><tr><td class="mono">ata\Local\Temp\aeaee731-b322-4874-8d53-e199f0c786b0.tmp</td><td>0.0</td><td>2026-10-28 12:52:11</td></tr><tr><td class="mono">ata\Local\Temp\b7919280-0cca-4cbd-ae30-0a8254e692f1.tmp</td><td>0.0</td><td>2026-10-28 13:00:17</td></tr><tr><td class="mono">ata\Local\Temp\ba39f6a3-b576-4d8a-b758-e8c3b86be10b.tmp</td><td>755.33</td><td>2026-10-28 13:00:19</td></tr><tr><td class="mono">ata\Local\Temp\be131900-4f6c-4c31-b64b-2e298cad699d.tmp</td><td>35.38</td><td>2026-10-28 12:52:53</td></tr><tr><td class="mono">ata\Local\Temp\be7a263f-99a6-4386-8a7b-19f6aae33bbe.tmp</td><td>0.0</td><td>2026-10-28 13:05:44</td></tr><tr><td class="mono">ata\Local\Temp\c083985c-7a41-4174-9cbb-b86e626bac75.tmp</td><td>0.0</td><td>2026-10-28 12:51:48</td></tr><tr><td class="mono">C:\Users\imran\AppData\Local\Temp\cv_debug.log</td><td>9.08</td><td>2026-10-28 13:05:46</td></tr></tbody></table></div>
+  </div>
+</div>
+
+<!-- ── NETWORK TAB ── -->
+<div id="tab-network" class="content">
+  <div class="section">
+    <div class="sec-head"><h3>Active Connections</h3>
+      <span class="badge bb">0 total</span>
+    </div>
+    <div class="sec-body tbl-wrap"><span class="empty">No data.</span></div>
+  </div>
+  <div class="section">
+    <div class="sec-head"><h3>Listening Ports</h3>
+      <span class="badge by">0 open</span>
+    </div>
+    <div class="sec-body tbl-wrap"><span class="empty">No listening ports.</span></div>
+  </div>
+  <div class="section">
+    <div class="sec-head"><h3>Network Interfaces</h3></div>
+    <div class="sec-body tbl-wrap"><span class="empty">No data.</span></div>
+  </div>
+  <div class="section">
+    <div class="sec-head"><h3>ARP Table</h3></div>
+    <div class="sec-body tbl-wrap"><span class="empty">No ARP entries.</span></div>
+  </div>
+  <div class="section">
+    <div class="sec-head"><h3>DNS Cache / Hosts</h3></div>
+    <div class="sec-body tbl-wrap"><span class="empty">No DNS entries.</span></div>
+  </div>
+</div>
+
+<!-- ── TIMELINE TAB ── -->
+<div id="tab-timeline" class="content">
+  <div class="cards" style="grid-template-columns:repeat(4,1fr)">
+    <div class="card"><div class="c-label">Critical</div><div class="c-value c-red">1</div></div>
+    <div class="card"><div class="c-label">High</div><div class="c-value c-orange">7</div></div>
+    <div class="card"><div class="c-label">Medium</div><div class="c-value c-yellow">50</div></div>
+    <div class="card"><div class="c-label">Info</div><div class="c-value c-blue">324</div></div>
+  </div>
+  <div class="section">
+    <div class="sec-head"><h3>Event Timeline (chronological)</h3>
+      <span class="badge bb">382 events</span>
+    </div>
+    <div class="sec-body"><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-04-28 14:38</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 11900) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-09-16 00:59</div>
+            <div class="tl-cat">DISK</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-h"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-high" style="margin-right:8px">HIGH</span>
+            <span class="tl-desc">Suspicious file [.js]: skills\memory-leak-debugging\references\compare_snapshots.js | MD5: 39df495f66fbf594...</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-09-16 00:59</div>
+            <div class="tl-cat">DISK</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-h"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-high" style="margin-right:8px">HIGH</span>
+            <span class="tl-desc">Suspicious file [.exe]: C:\Users\imran\.gemini\antigravity\bin\webm_encoder.exe | MD5: 9877dc8db1f089c7...</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-25 20:27</div>
+            <div class="tl-cat">OS</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Modified: s\imran\OneDrive\Pictures\Screenshots\Screenshot 2026-10-25 202754.png (186.83 KB)</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: N/A (PID 188) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: Registry (PID 232) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: smss.exe (PID 816) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">OS</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">System booted — Windows 11</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: csrss.exe (PID 1208) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: wininit.exe (PID 1372) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: services.exe (PID 1516) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: LsaIso.exe (PID 1524) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: lsass.exe (PID 1544) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 1676) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: fontdrvhost.exe (PID 1704) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 1816) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 1864) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 2016) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 2044) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 2096) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 2104) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 2112) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 2120) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 2324) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 2332) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 2340) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 2356) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 2492) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 2528) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 2580) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 2640) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 2884) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 2900) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 3096) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 3268) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 3280) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 3504) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 3604) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: OmenCap.exe (PID 3612) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: NVDisplay.Container.exe (PID 3680) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: atiesrxx.exe (PID 3748) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: amdfendrsr.exe (PID 3752) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 3780) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 3948) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 4148) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 4256) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 4372) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 4548) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 4560) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 4576) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 4584) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: AppHelperCap.exe (PID 4688) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 4696) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: DiagsCap.exe (PID 4704) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: TouchpointAnalyticsClientService.exe (PID 4712) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: SysInfoCap.exe (PID 4720) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: NetworkCap.exe (PID 4728) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: MemCompression (PID 4736) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 4748) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 5004) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 5056) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 5724) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 5872) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 6124) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: unsecapp.exe (PID 6188) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 6200) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 6356) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: WmiPrvSE.exe (PID 6368) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 6424) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 6464) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: spoolsv.exe (PID 6624) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 6692) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 6744) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: SECOMN64.exe (PID 6852) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: ETDService.exe (PID 6860) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: nvcontainer.exe (PID 6872) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: warp-updater-armed.exe (PID 6880) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 6900) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 6920) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: warp-svc.exe (PID 6928) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: wslservice.exe (PID 6956) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 6964) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: OfficeClickToRun.exe (PID 6972) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: RtkAudUService64.exe (PID 6984) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 6992) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 7000) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: GameInputRedistService.exe (PID 7008) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 7016) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: zerotier-one_x64.exe (PID 7040) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-h"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-high" style="margin-right:8px">HIGH</span>
+            <span class="tl-desc">[THREAT 50] zerotier-one_x64.exe (PID 7040) — Executing from suspicious path: ...c:\programdata\zerotier\one\zerotier-one_x64.exe</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: AggregatorHost.exe (PID 8356) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 8860) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: gamingservicesnet.exe (PID 9268) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 9432) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: MSPCManagerService.exe (PID 9448) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: gamingservices.exe (PID 9456) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 10204) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 2244) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 4676) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 11224) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 11616) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: NgcIso.exe (PID 11796) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 11556) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 13100) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 13248) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 15408) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 17284) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: GameInputSvc.exe (PID 18148) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: SearchIndexer.exe (PID 18164) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: SecurityHealthService.exe (PID 21064) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:07</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 21272) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:08</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 4264) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:08</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 3648) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:08</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 7076) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:08</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 18728) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:09</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 17792) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:09</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 20388) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:09</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 4464) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:09</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: AUEPDU.exe (PID 3040) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:09</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 10324) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:09</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 1412) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:09</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 7748) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 13:09</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 18312) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 15:55</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 3384) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 15:55</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 13832) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-26 16:01</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 22876) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-27 16:41</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 22496) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-27 19:50</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 6660) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-28 11:04</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: wlanext.exe (PID 16216) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-28 11:18</div>
+            <div class="tl-cat">OS</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Modified: s\imran\OneDrive\Pictures\Screenshots\Screenshot 2026-10-28 111838.png (32.46 KB)</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-28 11:26</div>
+            <div class="tl-cat">OS</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Modified: n\OneDrive\Documents\ghostTrace\output\ghosttrace_20261028_112624.json (389.37 KB)</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-28 11:26</div>
+            <div class="tl-cat">OS</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Modified: n\OneDrive\Documents\ghostTrace\output\ghosttrace_20261028_112624.html (154.7 KB)</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-28 11:26</div>
+            <div class="tl-cat">OS</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Modified: ve\Documents\ghostTrace\output\ghosttrace_20261028_112624_evidence.zip (55.27 KB)</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-28 11:29</div>
+            <div class="tl-cat">OS</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Modified: s\imran\OneDrive\Pictures\Screenshots\Screenshot 2026-10-28 112954.png (52.49 KB)</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-28 12:02</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 22780) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-28 12:12</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: MsMpEng.exe (PID 5224) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-28 12:12</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: MpDefenderCoreService.exe (PID 20348) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-28 12:12</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-h"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-high" style="margin-right:8px">HIGH</span>
+            <span class="tl-desc">[THREAT 50] MpDefenderCoreService.exe (PID 20348) — Executing from suspicious path: ...\platform\4.18.26100.4-0\mpdefendercoreservice.exe</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-28 12:12</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: DefenderAiPlatformHost.exe (PID 14332) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-28 12:12</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-h"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-high" style="margin-right:8px">HIGH</span>
+            <span class="tl-desc">[THREAT 50] DefenderAiPlatformHost.exe (PID 14332) — Executing from suspicious path: ...platform\4.18.26100.4-0\defenderaiplatformhost.exe</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-28 12:12</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: NisSrv.exe (PID 2264) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-28 12:12</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-h"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-high" style="margin-right:8px">HIGH</span>
+            <span class="tl-desc">[THREAT 50] NisSrv.exe (PID 2264) — Executing from suspicious path: ...indows defender\platform\4.18.26100.4-0\nissrv.exe</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-28 12:19</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: WmiPrvSE.exe (PID 2992) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-28 12:20</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 27120) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-28 12:20</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: csrss.exe (PID 6052) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-28 12:20</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: fontdrvhost.exe (PID 16680) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-28 12:20</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: dwm.exe (PID 19344) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-28 12:20</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: winlogon.exe (PID 26712) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-28 12:20</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: nvcontainer.exe (PID 26524) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-28 12:20</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: NVDisplay.Container.exe (PID 29036) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-28 12:20</div>
+            <div class="tl-cat">OS</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Modified: C:\Users\imran\NTUSER.DAT (16384.0 KB)</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-28 12:20</div>
+            <div class="tl-cat">OS</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Modified: ers\imran\NTUSER.DAT{5926e411-985c-11f1-a6d4-2c3b70d69573}.TM.blf.cnpf (4.0 KB)</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-28 12:20</div>
+            <div class="tl-cat">OS</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Modified: f1-a6d4-2c3b70d69573}.TMContainer00000000000000000001.regtrans-ms.cnpf (4.0 KB)</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-28 12:20</div>
+            <div class="tl-cat">OS</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Modified: f1-a6d4-2c3b70d69573}.TMContainer00000000000000000002.regtrans-ms.cnpf (4.0 KB)</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-28 12:20</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: atieclxx.exe (PID 2456) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-28 12:20</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: GameInputSvc.exe (PID 27204) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-28 12:51</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: GameInputRedistService.exe (PID 3848) by IMRAN\imran</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-28 12:51</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 4480) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-28 12:51</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 6892) by IMRAN\imran</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-28 12:51</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 10624) by IMRAN\imran</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-28 12:51</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: nvcontainer.exe (PID 13824) by IMRAN\imran</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-28 12:51</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 14644) by IMRAN\imran</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-28 12:51</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: DefenderSessionHelper.exe (PID 17608) by IMRAN\imran</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-28 12:51</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: taskhostw.exe (PID 17988) by IMRAN\imran</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-28 12:51</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: nvcontainer.exe (PID 18620) by IMRAN\imran</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-28 12:51</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: OverlayHelper.exe (PID 18896) by IMRAN\imran</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-28 12:51</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: OmenInstallMonitor.exe (PID 19480) by IMRAN\imran</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-28 12:51</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: sihost.exe (PID 20260) by IMRAN\imran</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-28 12:51</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 25540) by IMRAN\imran</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-28 12:51</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: ETDCtrl.exe (PID 28212) by IMRAN\imran</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-28 12:51</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: nvcontainer.exe (PID 29084) by IMRAN\imran</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-28 12:51</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-h"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-high" style="margin-right:8px">HIGH</span>
+            <span class="tl-desc">[THREAT 50] DefenderSessionHelper.exe (PID 17608) — Executing from suspicious path: ...\platform\4.18.26100.4-0\defendersessionhelper.exe</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-28 12:51</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: explorer.exe (PID 9444) by IMRAN\imran</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-28 12:51</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: CrossDeviceResume.exe (PID 13344) by IMRAN\imran</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-28 12:51</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: conhost.exe (PID 13952) by IMRAN\imran</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-28 12:51</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: ShellHost.exe (PID 15160) by IMRAN\imran</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-28 12:51</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 16664) by IMRAN\imran</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-28 12:51</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: SECOCL64.exe (PID 26116) by IMRAN\imran</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-28 12:51</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 28308) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-28 12:51</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: svchost.exe (PID 3428) by IMRAN\imran</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-28 12:51</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: SearchHost.exe (PID 6448) by IMRAN\imran</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-28 12:51</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: nvsphelper64.exe (PID 17172) by IMRAN\imran</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-28 12:51</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: NVIDIA Overlay.exe (PID 19924) by IMRAN\imran</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-28 12:51</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: CrossDeviceService.exe (PID 21836) by IMRAN\imran</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-28 12:51</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: WidgetBoard.exe (PID 25472) by IMRAN\imran</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-28 12:51</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: RuntimeBroker.exe (PID 26616) by IMRAN\imran</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-28 12:51</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: StartMenuExperienceHost.exe (PID 27408) by IMRAN\imran</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-28 12:51</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: msedgewebview2.exe (PID 648) by IMRAN\imran</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-28 12:51</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: msedgewebview2.exe (PID 9240) by IMRAN\imran</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-28 12:51</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: RtkAudUService64.exe (PID 28424) by N/A</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-28 12:51</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: TabTip.exe (PID 3636) by IMRAN\imran</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-28 12:51</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: NVIDIA Overlay.exe (PID 3692) by IMRAN\imran</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-28 12:51</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: msedgewebview2.exe (PID 5472) by IMRAN\imran</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-28 12:51</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: ctfmon.exe (PID 13992) by IMRAN\imran</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-28 12:51</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: NVIDIA Overlay.exe (PID 20328) by IMRAN\imran</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-28 12:51</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: msedgewebview2.exe (PID 20332) by IMRAN\imran</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-28 12:51</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: LockApp.exe (PID 22332) by IMRAN\imran</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-28 12:51</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: NVIDIA Overlay.exe (PID 25212) by IMRAN\imran</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-28 12:51</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: msedgewebview2.exe (PID 26672) by IMRAN\imran</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-10-28 12:51</div>
+            <div class="tl-cat">RAM</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-i"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-info" style="margin-right:8px">INFO</span>
+            <span class="tl-desc">Process started: msedgewebview2.exe (PID 28264) by IMRAN\imran</span>
+          </div>
+        </div></div>
+  </div>
+</div>
+
+<!-- ── VIRUSTOTAL TAB ── -->
+<div id="tab-virustotal" class="content">
+  
+        <div class="section">
+          <div class="sec-head"><h3>VirusTotal Hash Check Results</h3>
+            <span class="badge bb">2 files checked</span>
+          </div>
+          <div class="sec-body-p">
+            <div class="vt-card vt-mal">
+              <div style="display:flex;justify-content:space-between;align-items:center">
+                <div class="vt-fname">webm_encoder.exe</div>
+                <span class="badge br">MALICIOUS — 1/70</span>
+              </div>
+              <div class="vt-hash">1c01cfecd141925077577c82442ed89821ab3b2fb8613c507d795a7cc0d25fba</div>
+              <div style="font-size:11px;color:var(--muted);margin-top:4px">C:\Users\imran\.gemini\antigravity\bin\webm_encoder.exe</div>
+              <div class="det-row"><span class="det-tag">McAfeeD: ti!1C01CFECD141</span></div>
+              <div style="margin-top:8px"><a class="vt-link" href="https://www.virustotal.com/gui/file/1c01cfecd141925077577c82442ed89821ab3b2fb8613c507d795a7cc0d25fba" target="_blank">View on VirusTotal ↗</a></div>
+            </div>
+            <div class="vt-card vt-clean">
+              <div style="display:flex;justify-content:space-between;align-items:center">
+                <div class="vt-fname">compare_snapshots.js</div>
+                <span class="badge bg">CLEAN — 0/60</span>
+              </div>
+              <div class="vt-hash">9de364f064b9b8c970b172e09c4be60a6cdc46e80060f9177b223ee3e8f2a781</div>
+              <div style="font-size:11px;color:var(--muted);margin-top:4px">ls-plugin\skills\memory-leak-debugging\references\compare_snapshots.js</div>
+              
+              <div style="margin-top:8px"><a class="vt-link" href="https://www.virustotal.com/gui/file/9de364f064b9b8c970b172e09c4be60a6cdc46e80060f9177b223ee3e8f2a781" target="_blank">View on VirusTotal ↗</a></div>
+            </div></div>
+        </div>
+</div>
+
+<footer>GhostTrace v2 Digital Forensics Tool &mdash; Report generated 2026-10-28 13:06:23</footer>
+
+<script>
+function showTab(name) {
+  document.querySelectorAll('.content').forEach(c => c.classList.remove('active'));
+  document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+  document.getElementById('tab-' + name).classList.add('active');
+  event.target.classList.add('active');
+}
+</script>
+</body>
+</html>

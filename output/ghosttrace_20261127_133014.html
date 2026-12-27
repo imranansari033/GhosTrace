@@ -1,0 +1,976 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>GhostTrace Report — 2026-11-27 13:29:33</title>
+<style>
+:root {
+  --bg:       #0d1117; --bg2: #161b22; --bg3: #1c2128;
+  --border:   #30363d; --border2: #21262d;
+  --green:    #3fb950; --red:    #f85149; --yellow: #d29922;
+  --blue:     #79c0ff; --purple: #bc8cff; --orange: #ffa657;
+  --text:     #e6edf3; --muted:  #8b949e;
+  --critical: #f85149; --high: #ffa657; --medium: #d29922; --info: #79c0ff;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Segoe UI',system-ui,sans-serif;background:var(--bg);color:var(--text);font-size:14px}
+
+/* ── Header */
+.header{background:linear-gradient(135deg,#161b22 0%,#0d1117 100%);
+         border-bottom:2px solid var(--green);padding:20px 40px;
+         display:flex;align-items:center;justify-content:space-between}
+.header-left{display:flex;align-items:center;gap:16px}
+.logo-icon{font-size:36px;filter:drop-shadow(0 0 8px #3fb95066)}
+.header h1{color:var(--green);font-size:22px;letter-spacing:1.5px;font-weight:700}
+.header .subtitle{color:var(--muted);font-size:12px;margin-top:3px}
+.header-right{text-align:right;color:var(--muted);font-size:12px}
+.header-right span{display:block;margin-top:3px;color:var(--blue)}
+
+/* ── Navigation tabs */
+.tabs{background:var(--bg2);border-bottom:1px solid var(--border);
+       display:flex;padding:0 30px;overflow-x:auto}
+.tab{padding:12px 20px;cursor:pointer;font-size:13px;color:var(--muted);
+      border-bottom:2px solid transparent;transition:all .2s;white-space:nowrap;
+      font-weight:500}
+.tab:hover{color:var(--text)}
+.tab.active{color:var(--green);border-bottom-color:var(--green)}
+
+/* ── Content */
+.content{padding:24px 30px;display:none}
+.content.active{display:block}
+
+/* ── Summary cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:14px;margin-bottom:24px}
+.card{background:var(--bg2);border:1px solid var(--border);border-radius:12px;
+       padding:18px 20px;transition:border-color .2s}
+.card:hover{border-color:var(--border2)}
+.card .c-label{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:1px;font-weight:500}
+.card .c-value{font-size:32px;font-weight:700;margin-top:8px;line-height:1}
+.card .c-sub{font-size:11px;color:var(--muted);margin-top:4px}
+.c-green{color:var(--green)} .c-red{color:var(--red)}
+.c-yellow{color:var(--yellow)} .c-blue{color:var(--blue)}
+.c-orange{color:var(--orange)} .c-purple{color:var(--purple)}
+
+/* ── Sections */
+.section{background:var(--bg2);border:1px solid var(--border);
+          border-radius:12px;margin-bottom:18px;overflow:hidden}
+.sec-head{background:var(--bg3);padding:12px 20px;border-bottom:1px solid var(--border);
+           display:flex;justify-content:space-between;align-items:center}
+.sec-head h3{font-size:13px;font-weight:600;color:var(--text)}
+.sec-body{padding:0}
+.sec-body-p{padding:16px 20px}
+
+/* ── Badges */
+.badge{border-radius:20px;font-size:11px;padding:3px 10px;font-weight:500;border:1px solid}
+.bg{background:#1a3a2a;color:var(--green);border-color:#238636}
+.br{background:#3d1a1a;color:var(--red);border-color:#6e1f1f}
+.by{background:#3d3010;color:var(--yellow);border-color:#6e5210}
+.bb{background:#1a2a3d;color:var(--blue);border-color:#1f4a6e}
+.bo{background:#3d2a10;color:var(--orange);border-color:#6e4a1f}
+
+/* ── Table */
+.tbl-wrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:12px}
+th{text-align:left;color:var(--muted);font-weight:500;padding:8px 16px;
+    border-bottom:1px solid var(--border);font-size:11px;
+    text-transform:uppercase;letter-spacing:.5px;background:var(--bg3)}
+td{padding:7px 16px;border-bottom:1px solid var(--border2);color:#c9d1d9;
+    word-break:break-all;max-width:300px}
+tr:last-child td{border-bottom:none}
+tr:hover td{background:#1c2128}
+.mono{font-family:'Consolas','Courier New',monospace;font-size:11px;color:var(--blue)}
+.empty{color:#484f58;font-style:italic;padding:20px;text-align:center;display:block}
+
+/* ── Threat badges */
+.t-critical{background:#3d1a1a;color:#f85149;border:1px solid #6e1f1f;
+             border-radius:4px;font-size:10px;padding:2px 7px;font-weight:600}
+.t-high{background:#3d2a10;color:#ffa657;border:1px solid #6e4a1f;
+         border-radius:4px;font-size:10px;padding:2px 7px;font-weight:600}
+.t-medium{background:#3d3010;color:#d29922;border:1px solid #6e5210;
+           border-radius:4px;font-size:10px;padding:2px 7px;font-weight:600}
+.t-low{background:#1a2a3d;color:#79c0ff;border:1px solid #1f4a6e;
+        border-radius:4px;font-size:10px;padding:2px 7px;font-weight:600}
+.t-info{background:#1a3a2a;color:#3fb950;border:1px solid #238636;
+         border-radius:4px;font-size:10px;padding:2px 7px;font-weight:600}
+
+/* ── Reason tags */
+.reason-tag{display:inline-block;background:#3d1a1a;color:#f85149;
+             border:1px solid #6e1f1f;border-radius:4px;
+             font-size:10px;padding:2px 7px;margin:1px}
+
+/* ── Score bar */
+.score-wrap{display:flex;align-items:center;gap:8px}
+.score-bar{height:6px;border-radius:3px;background:#21262d;flex:1;min-width:60px}
+.score-fill{height:100%;border-radius:3px;transition:width .3s}
+
+/* ── Timeline */
+.tl-item{display:flex;gap:16px;padding:10px 20px;border-bottom:1px solid var(--border2)}
+.tl-item:last-child{border-bottom:none}
+.tl-item:hover{background:var(--bg3)}
+.tl-left{text-align:right;min-width:130px;flex-shrink:0}
+.tl-time{font-size:11px;color:var(--muted);font-family:monospace}
+.tl-cat{font-size:10px;color:var(--blue);text-transform:uppercase;margin-top:2px}
+.tl-line{width:2px;background:var(--border);flex-shrink:0;border-radius:2px;position:relative}
+.tl-dot{width:10px;height:10px;border-radius:50%;position:absolute;
+         left:-4px;top:4px;border:2px solid var(--bg2)}
+.tl-desc{font-size:12px;color:var(--text);padding-top:2px;flex:1}
+.dot-c{background:var(--critical)} .dot-h{background:var(--high)}
+.dot-m{background:var(--medium)}   .dot-i{background:var(--info)}
+
+/* ── VT results */
+.vt-card{border:1px solid var(--border);border-radius:8px;padding:14px 16px;
+          margin-bottom:10px}
+.vt-mal{border-color:#6e1f1f;background:#1a0a0a}
+.vt-sus{border-color:#6e4a1f;background:#1a1000}
+.vt-clean{border-color:#238636;background:#0a1a0a}
+.vt-unk{border-color:var(--border);background:var(--bg3)}
+.vt-fname{font-weight:600;font-size:13px;margin-bottom:6px}
+.vt-hash{font-family:monospace;font-size:11px;color:var(--muted)}
+.vt-link{color:var(--blue);font-size:11px;text-decoration:none}
+.vt-link:hover{text-decoration:underline}
+.det-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.det-tag{background:#3d1a1a;color:#f85149;border:1px solid #6e1f1f;
+          border-radius:4px;font-size:10px;padding:2px 7px}
+
+/* ── Info grid */
+.info-grid{display:grid;grid-template-columns:1fr 1fr;gap:0}
+.info-row{display:flex;gap:12px;padding:7px 16px;border-bottom:1px solid var(--border2)}
+.info-row:last-child{border-bottom:none}
+.info-key{color:var(--muted);min-width:160px;flex-shrink:0;font-size:12px}
+.info-val{color:var(--text);font-size:12px}
+
+/* ── RAM bar */
+.ram-bar-wrap{padding:14px 20px;background:var(--bg3);border-bottom:1px solid var(--border)}
+.ram-bar{height:8px;border-radius:4px;background:#21262d;overflow:hidden}
+.ram-fill{height:100%;border-radius:4px;background:linear-gradient(90deg,#3fb950,#d29922)}
+.ram-labels{display:flex;justify-content:space-between;font-size:11px;
+             color:var(--muted);margin-top:5px}
+
+/* ── Print / PDF */
+@media print {
+  .tabs,.tab{display:none!important}
+  .content{display:block!important;padding:10px}
+  .header{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .section{break-inside:avoid}
+}
+
+footer{text-align:center;padding:30px;color:#484f58;font-size:11px;border-top:1px solid var(--border);margin-top:10px}
+</style>
+</head>
+<body>
+
+<!-- Header -->
+<div class="header">
+  <div class="header-left">
+    <div class="logo-icon">👻</div>
+    <div>
+      <h1>GHOSTTRACE</h1>
+      <div class="subtitle">Digital Forensics Analysis Report</div>
+    </div>
+  </div>
+  <div class="header-right">
+    2026-11-27 13:29:33
+    <span>Modules: disk</span>
+    <span style="margin-top:6px">
+      <button onclick="window.print()" style="background:#238636;color:#fff;border:none;
+        border-radius:6px;padding:5px 14px;cursor:pointer;font-size:11px;font-weight:600">
+        ⬇ Export PDF
+      </button>
+    </span>
+  </div>
+</div>
+
+<!-- Tabs -->
+<div class="tabs">
+  <div class="tab active" onclick="showTab('overview')">📊 Overview</div>
+  <div class="tab" onclick="showTab('ram')">🧠 RAM</div>
+  <div class="tab" onclick="showTab('os')">💻 OS</div>
+  <div class="tab" onclick="showTab('disk')">💾 Disk</div>
+  <div class="tab" onclick="showTab('network')">🌐 Network</div>
+  <div class="tab" onclick="showTab('timeline')">⏱ Timeline</div>
+  <div class="tab" onclick="showTab('virustotal')">🦠 VirusTotal</div>
+</div>
+
+<!-- ── OVERVIEW TAB ── -->
+<div id="tab-overview" class="content active">
+  <div class="cards">
+    <div class="card">
+      <div class="c-label">Total Processes</div>
+      <div class="c-value c-blue">0</div>
+      <div class="c-sub">Running at scan time</div>
+    </div>
+    <div class="card">
+      <div class="c-label">Suspicious Processes</div>
+      <div class="c-value c-red">0</div>
+      <div class="c-sub">Flagged by heuristics</div>
+    </div>
+    <div class="card">
+      <div class="c-label">Active Connections</div>
+      <div class="c-value c-green">0</div>
+      <div class="c-sub">TCP/UDP at scan time</div>
+    </div>
+    <div class="card">
+      <div class="c-label">Suspicious Files</div>
+      <div class="c-value c-orange">2</div>
+      <div class="c-sub">By extension type</div>
+    </div>
+    <div class="card">
+      <div class="c-label">Critical Events</div>
+      <div class="c-value c-red">0</div>
+      <div class="c-sub">In timeline</div>
+    </div>
+    <div class="card">
+      <div class="c-label">High Events</div>
+      <div class="c-value c-orange">2</div>
+      <div class="c-sub">In timeline</div>
+    </div>
+    <div class="card">
+      <div class="c-label">Hidden Files</div>
+      <div class="c-value c-yellow">50</div>
+      <div class="c-sub">Detected on disk</div>
+    </div>
+    <div class="card">
+      <div class="c-label">Open Ports</div>
+      <div class="c-value c-purple">0</div>
+      <div class="c-sub">Listening services</div>
+    </div>
+  </div>
+
+  <!-- Threat overview section -->
+  <div class="section">
+    <div class="sec-head">
+      <h3>🔴 High Priority Alerts</h3>
+      <span class="badge br">2 alerts</span>
+    </div>
+    <div class="sec-body">
+      <div class="tl-item">
+              <div class="tl-left">
+                <div class="tl-time">2026-09-16 00:59</div>
+                <div class="tl-cat">DISK</div>
+              </div>
+              <div style="display:flex;align-items:flex-start;gap:10px;flex:1;padding-top:2px">
+                <span class="t-high">HIGH</span>
+                <span style="font-size:12px">Suspicious file [.js]: skills\memory-leak-debugging\references\compare_snapshots.js | MD5: 39df495f66fbf594...</span>
+              </div>
+            </div><div class="tl-item">
+              <div class="tl-left">
+                <div class="tl-time">2026-09-16 00:59</div>
+                <div class="tl-cat">DISK</div>
+              </div>
+              <div style="display:flex;align-items:flex-start;gap:10px;flex:1;padding-top:2px">
+                <span class="t-high">HIGH</span>
+                <span style="font-size:12px">Suspicious file [.exe]: C:\Users\imran\.gemini\antigravity\bin\webm_encoder.exe | MD5: 9877dc8db1f089c7...</span>
+              </div>
+            </div>
+    </div>
+  </div>
+
+  <!-- System Info quick -->
+  <div class="section">
+    <div class="sec-head"><h3>System Information</h3></div>
+    <div class="sec-body">
+      <div class="info-grid"><div class="info-row"><span class="info-key">Hostname</span><span class="info-val"></span></div><div class="info-row"><span class="info-key">OS</span><span class="info-val"> </span></div><div class="info-row"><span class="info-key">Version</span><span class="info-val"></span></div><div class="info-row"><span class="info-key">Processor</span><span class="info-val"></span></div><div class="info-row"><span class="info-key">Boot Time</span><span class="info-val"></span></div><div class="info-row"><span class="info-key">Scan Time</span><span class="info-val">2026-11-27 13:29:33</span></div><div class="info-row"><span class="info-key">Python</span><span class="info-val"></span></div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ── RAM TAB ── -->
+<div id="tab-ram" class="content">
+  
+    <div class="ram-bar-wrap">
+      <div style="font-size:12px;color:var(--muted);margin-bottom:6px">
+        RAM Usage &nbsp;
+        <b style="color:#3fb950">0%</b>
+        &nbsp; — &nbsp; 0 GB / 0 GB
+        &nbsp;|&nbsp; Swap: 0 / 0 GB
+      </div>
+      <div class="ram-bar"><div class="ram-fill" style="width:0%"></div></div>
+    </div>
+  <div class="section">
+    <div class="sec-head">
+      <h3>⚠ Suspicious Processes</h3>
+      <span class="badge bg">0 flagged</span>
+    </div>
+    <div class="sec-body">
+      <div style="padding:20px;text-align:center;color:#3fb950">✓ No suspicious processes detected</div>
+    </div>
+  </div>
+  <div class="section">
+    <div class="sec-head"><h3>All Running Processes</h3>
+      <span class="badge bb">0 total</span>
+    </div>
+    <div class="sec-body tbl-wrap">
+      <span class="empty">No data.</span>
+    </div>
+  </div>
+  <div class="section">
+    <div class="sec-head"><h3>Active Network Connections</h3></div>
+    <div class="sec-body tbl-wrap"><span class="empty">No data.</span></div>
+  </div>
+</div>
+
+<!-- ── OS TAB ── -->
+<div id="tab-os" class="content">
+  <div class="section">
+    <div class="sec-head"><h3>Operating System Info</h3></div>
+    <div class="sec-body"><div class="info-grid"></div></div>
+  </div>
+  <div class="section">
+    <div class="sec-head"><h3>User Accounts</h3></div>
+    <div class="sec-body tbl-wrap"><span class="empty">No user accounts found.</span></div>
+  </div>
+  <div class="section">
+    <div class="sec-head">
+      <h3>Startup Entries</h3>
+      <span class="badge by">0 entries</span>
+    </div>
+    <div class="sec-body tbl-wrap"><span class="empty">No startup entries.</span></div>
+  </div>
+  <div class="section">
+    <div class="sec-head"><h3>Recently Modified Files (last 3 days)</h3></div>
+    <div class="sec-body tbl-wrap"><span class="empty">No recently modified files.</span></div>
+  </div>
+  <div class="section">
+    <div class="sec-head"><h3>Installed Software</h3></div>
+    <div class="sec-body tbl-wrap"><span class="empty">No software listed.</span></div>
+  </div>
+</div>
+
+<!-- ── DISK TAB ── -->
+<div id="tab-disk" class="content">
+  <div class="section">
+    <div class="sec-head"><h3>Disk Partitions</h3></div>
+    <div class="sec-body tbl-wrap"><table><thead><tr><th>Device</th><th>Mount</th><th>FS</th><th>Total</th><th>Used</th><th>%</th></tr></thead><tbody><tr><td>C:\</td><td>C:\</td><td>NTFS</td><td>930.46 GB</td><td>822.34 GB</td><td>88.4%</td></tr></tbody></table></div>
+  </div>
+  <div class="section">
+    <div class="sec-head">
+      <h3>⚠ Suspicious Extension Files</h3>
+      <span class="badge br">2 files</span>
+    </div>
+    <div class="sec-body tbl-wrap"><table><thead><tr><th>Name</th><th>Ext</th><th>Size KB</th><th>MD5 (partial)</th><th>Path</th></tr></thead><tbody><tr><td>webm_encoder.exe</td><td>.exe</td><td>13296.0</td><td class="mono">9877dc8db1f089c7...</td><td class="mono">C:\Users\imran\.gemini\antigravity\bin\webm_encoder.exe</td></tr><tr><td class="mono">compare_snapshots.js</td><td>.js</td><td>3.03</td><td class="mono">39df495f66fbf594...</td><td class="mono">s\memory-leak-debugging\references\compare_snapshots.js</td></tr></tbody></table></div>
+  </div>
+  <div class="section">
+    <div class="sec-head">
+      <h3>Hidden Files</h3>
+      <span class="badge by">50 files</span>
+    </div>
+    <div class="sec-body tbl-wrap"><table><thead><tr><th>Path</th><th>Size KB</th></tr></thead><tbody><tr><td class="mono">C:\Users\imran\NTUSER.DAT</td><td>16384.0</td></tr><tr><td class="mono">C:\Users\imran\ntuser.dat.LOG1</td><td>4097.0</td></tr><tr><td class="mono">C:\Users\imran\ntuser.dat.LOG2</td><td>4085.0</td></tr><tr><td class="mono">ers\imran\NTUSER.DAT{5926e411-985c-11f1-a6d4-2c3b70d69573}.TM.blf</td><td>72.0</td></tr><tr><td class="mono">mran\NTUSER.DAT{5926e411-985c-11f1-a6d4-2c3b70d69573}.TM.blf.cnpf</td><td>4.0</td></tr><tr><td class="mono">f1-a6d4-2c3b70d69573}.TMContainer00000000000000000001.regtrans-ms</td><td>548.0</td></tr><tr><td class="mono">d4-2c3b70d69573}.TMContainer00000000000000000001.regtrans-ms.cnpf</td><td>4.0</td></tr><tr><td class="mono">f1-a6d4-2c3b70d69573}.TMContainer00000000000000000002.regtrans-ms</td><td>548.0</td></tr><tr><td class="mono">d4-2c3b70d69573}.TMContainer00000000000000000002.regtrans-ms.cnpf</td><td>4.0</td></tr><tr><td class="mono">C:\Users\imran\ntuser.ini</td><td>0.02</td></tr><tr><td class="mono">C:\Users\imran\.copilot\logs\.copilot-log.lock</td><td>0.0</td></tr><tr><td class="mono">C:\Users\imran\.gemini\antigravity\builtin\.checksum</td><td>0.07</td></tr><tr><td class="mono">C:\Users\imran\.gemini\config\.migrated</td><td>0.0</td></tr><tr><td class="mono">ase\skills\xcode_project_setup\scripts\xcode_spm_setup\.gitignore</td><td>0.15</td></tr><tr><td class="mono">6863aab86129d66\transformed\.gradle-instrumented-classpath.marker</td><td>0.0</td></tr><tr><td class="mono">0875df8a70b1892\transformed\.gradle-instrumented-classpath.marker</td><td>0.0</td></tr><tr><td class="mono">74e315ffbe\transformed\.gradle-agent-instrumented-external.marker</td><td>0.0</td></tr><tr><td class="mono">b6f9774e315ffbe\transformed\.gradle-instrumented-classpath.marker</td><td>0.0</td></tr><tr><td class="mono">74a89a2a8272f27\transformed\.gradle-instrumented-classpath.marker</td><td>0.0</td></tr><tr><td class="mono">501b05cdd262560\transformed\.gradle-instrumented-classpath.marker</td><td>0.0</td></tr></tbody></table></div>
+  </div>
+  <div class="section">
+    <div class="sec-head"><h3>Large Files (&gt;50MB)</h3></div>
+    <div class="sec-body tbl-wrap"><table><thead><tr><th>Path</th><th>Size</th></tr></thead><tbody><tr><td class="mono">ed\instrumented\instrumented-kotlin-compiler-embeddable-1.8.0.jar</td><td>137.49 MB</td></tr><tr><td class="mono">aa2a94b2ae2a33a4ddba7c9a947f\kotlin-compiler-embeddable-1.8.0.jar</td><td>51.28 MB</td></tr><tr><td class="mono">7nbqdsro2tv\gradle-9.7.1\lib\kotlin-compiler-embeddable-2.4.0.jar</td><td>57.56 MB</td></tr><tr><td class="mono">dle-9.8.1-bin\a2l6ltp3k1vth6lwipzm5p2jp\gradle-9.8.1-bin.zip.part</td><td>115.88 MB</td></tr><tr><td class="mono">sions\ms-vscode.cpptools-1.35.6-win32-x64\LLVM\bin\clang-tidy.exe</td><td>84.56 MB</td></tr><tr><td class="mono">edhat.java-1.58.0-win32-x64\jre\25.0.4.1-win32-x86_64\lib\modules</td><td>52.86 MB</td></tr><tr><td class="mono">C:\Users\imran\AppData\Local\antigravity-updater\installer.exe</td><td>142.92 MB</td></tr><tr><td class="mono">DDriverByteCodeBlob_V4318_D8093_S-1975644100_R161.ushaderprecache</td><td>616.0 MB</td></tr><tr><td class="mono">l\BraveSoftware\Brave-Browser\Application\158.1.100.59\chrome.dll</td><td>322.93 MB</td></tr><tr><td class="mono">ftware\Brave-Browser\Application\158.1.100.59\Installer\chrome.7z</td><td>543.04 MB</td></tr><tr><td class="mono">\e1809ac4523fcbe1261f1e1c4c92fc2d735a50fbbdd37f39d3272da5ba5268ac</td><td>118.67 MB</td></tr><tr><td>eSoftware\Brave-Browser\User Data\Default\Cache\Cache_Data\data_3</td><td>80.01 MB</td></tr><tr><td class="mono">C:\Users\imran\AppData\Local\CrashDumps\WWE2K26_x64.exe.25904.dmp</td><td>490.22 MB</td></tr><tr><td class="mono">C:\Users\imran\AppData\Local\Discord\app-1.0.9188\Discord.exe</td><td>171.47 MB</td></tr><tr><td class="mono">C:\Users\imran\AppData\Local\Discord\app-1.0.9265\Discord.exe</td><td>209.52 MB</td></tr><tr><td class="mono">\imran\AppData\Local\Discord\packages\Discord-1.0.9188-full.nupkg</td><td>109.58 MB</td></tr><tr><td class="mono">C:\Users\imran\AppData\Local\Filee\engines\jre\lib\modules</td><td>95.27 MB</td></tr><tr><td class="mono">mran\AppData\Local\Filee\engines\libreoffice\program\mergedlo.dll</td><td>141.05 MB</td></tr><tr><td class="mono">\26db5380850247a7254edb40b4b4154806b152f966557f3a69269f87eaeaf54a</td><td>74.13 MB</td></tr><tr><td>\Chrome\User Data\OptGuideOnDeviceModel\2025.8.8.1141\weights.bin</td><td>4072.12 MB</td></tr></tbody></table></div>
+  </div>
+  <div class="section">
+    <div class="sec-head"><h3>Temp Directory Files</h3></div>
+    <div class="sec-body tbl-wrap"><table><thead><tr><th>Path</th><th>Size KB</th><th>Modified</th></tr></thead><tbody><tr><td class="mono">C:\Users\imran\AppData\Local\Temp\.ses</td><td>0.05</td><td>2026-11-27 13:09:18</td></tr><tr><td class="mono">ata\Local\Temp\12587f31-73e6-4aa9-b0b2-5dc9924c684c.tmp</td><td>0.0</td><td>2026-11-27 13:29:07</td></tr><tr><td class="mono">ata\Local\Temp\32fa00cb-bf8e-4a57-be82-c98c9af251b1.tmp</td><td>0.0</td><td>2026-11-27 13:29:51</td></tr><tr><td class="mono">ata\Local\Temp\428ca458-3b62-41a1-af1c-3357fb0dab2c.tmp</td><td>5715.19</td><td>2026-11-27 13:29:13</td></tr><tr><td class="mono">ata\Local\Temp\559dacad-6f8e-474b-bf05-b41f4e7f059e.tmp</td><td>0.0</td><td>2026-11-27 12:37:17</td></tr><tr><td class="mono">C:\Users\imran\AppData\Local\Temp\6726.tmp</td><td>0.0</td><td>2026-11-27 12:36:51</td></tr><tr><td class="mono">C:\Users\imran\AppData\Local\Temp\6C86.tmp</td><td>0.0</td><td>2026-11-27 12:36:52</td></tr><tr><td class="mono">ata\Local\Temp\77347b96-9525-4088-a6c3-1ceca3f13425.tmp</td><td>0.0</td><td>2026-11-27 13:27:25</td></tr><tr><td class="mono">C:\Users\imran\AppData\Local\Temp\790B.tmp</td><td>0.0</td><td>2026-11-27 12:36:56</td></tr><tr><td class="mono">ata\Local\Temp\8b7a03e4-2499-4b23-a749-b82676584c30.tmp</td><td>1902.94</td><td>2026-11-27 12:38:05</td></tr><tr><td class="mono">ata\Local\Temp\b53bf0c8-5cf3-4752-9867-874902e08b61.tmp</td><td>0.0</td><td>2026-11-27 12:37:21</td></tr><tr><td class="mono">C:\Users\imran\AppData\Local\Temp\cv_debug.log</td><td>18.22</td><td>2026-11-26 20:48:51</td></tr><tr><td class="mono">ata\Local\Temp\e5bcc76c-1add-4193-9bd5-5df1f8764d87.tmp</td><td>0.0</td><td>2026-11-27 12:37:32</td></tr><tr><td class="mono">\Users\imran\AppData\Local\Temp\IMRAN-20261125-1856.log</td><td>673.09</td><td>2026-11-25 18:56:15</td></tr><tr><td class="mono">Users\imran\AppData\Local\Temp\IMRAN-20261125-1856a.log</td><td>673.5</td><td>2026-11-25 18:56:23</td></tr><tr><td class="mono">\Users\imran\AppData\Local\Temp\IMRAN-20261125-2250.log</td><td>673.84</td><td>2026-11-25 22:50:31</td></tr><tr><td class="mono">\Users\imran\AppData\Local\Temp\IMRAN-20261125-2257.log</td><td>673.73</td><td>2026-11-25 22:57:16</td></tr><tr><td class="mono">\Users\imran\AppData\Local\Temp\IMRAN-20261126-1737.log</td><td>803.69</td><td>2026-11-26 17:37:44</td></tr><tr><td class="mono">\Users\imran\AppData\Local\Temp\IMRAN-20261126-1813.log</td><td>674.04</td><td>2026-11-26 18:13:34</td></tr><tr><td class="mono">\Users\imran\AppData\Local\Temp\IMRAN-20261126-2054.log</td><td>672.04</td><td>2026-11-26 20:54:03</td></tr><tr><td class="mono">\Users\imran\AppData\Local\Temp\IMRAN-20261126-2204.log</td><td>674.03</td><td>2026-11-26 22:04:55</td></tr><tr><td class="mono">\Users\imran\AppData\Local\Temp\IMRAN-20261126-2214.log</td><td>673.96</td><td>2026-11-26 22:14:41</td></tr><tr><td class="mono">\Users\imran\AppData\Local\Temp\IMRAN-20261126-2329.log</td><td>674.29</td><td>2026-11-26 23:29:10</td></tr><tr><td class="mono">\Users\imran\AppData\Local\Temp\IMRAN-20261127-1251.log</td><td>806.52</td><td>2026-11-27 12:51:58</td></tr><tr><td class="mono">\Users\imran\AppData\Local\Temp\IMRAN-20261127-1323.log</td><td>672.08</td><td>2026-11-27 13:23:20</td></tr><tr><td class="mono">C:\Users\imran\AppData\Local\Temp\mat-debug-10100.log</td><td>0.0</td><td>2026-11-25 18:41:49</td></tr><tr><td class="mono">C:\Users\imran\AppData\Local\Temp\mat-debug-10132.log</td><td>0.0</td><td>2026-11-26 17:23:03</td></tr><tr><td class="mono">C:\Users\imran\AppData\Local\Temp\mat-debug-11276.log</td><td>0.0</td><td>2026-11-26 22:52:31</td></tr><tr><td class="mono">C:\Users\imran\AppData\Local\Temp\mat-debug-13776.log</td><td>0.0</td><td>2026-11-26 17:17:30</td></tr><tr><td class="mono">C:\Users\imran\AppData\Local\Temp\mat-debug-15320.log</td><td>0.0</td><td>2026-11-26 17:45:56</td></tr></tbody></table></div>
+  </div>
+</div>
+
+<!-- ── NETWORK TAB ── -->
+<div id="tab-network" class="content">
+  <div class="section">
+    <div class="sec-head"><h3>Active Connections</h3>
+      <span class="badge bb">0 total</span>
+    </div>
+    <div class="sec-body tbl-wrap"><span class="empty">No data.</span></div>
+  </div>
+  <div class="section">
+    <div class="sec-head"><h3>Listening Ports</h3>
+      <span class="badge by">0 open</span>
+    </div>
+    <div class="sec-body tbl-wrap"><span class="empty">No listening ports.</span></div>
+  </div>
+  <div class="section">
+    <div class="sec-head"><h3>Network Interfaces</h3></div>
+    <div class="sec-body tbl-wrap"><span class="empty">No data.</span></div>
+  </div>
+  <div class="section">
+    <div class="sec-head"><h3>ARP Table</h3></div>
+    <div class="sec-body tbl-wrap"><span class="empty">No ARP entries.</span></div>
+  </div>
+  <div class="section">
+    <div class="sec-head"><h3>DNS Cache / Hosts</h3></div>
+    <div class="sec-body tbl-wrap"><span class="empty">No DNS entries.</span></div>
+  </div>
+</div>
+
+<!-- ── TIMELINE TAB ── -->
+<div id="tab-timeline" class="content">
+  <div class="cards" style="grid-template-columns:repeat(4,1fr)">
+    <div class="card"><div class="c-label">Critical</div><div class="c-value c-red">0</div></div>
+    <div class="card"><div class="c-label">High</div><div class="c-value c-orange">2</div></div>
+    <div class="card"><div class="c-label">Medium</div><div class="c-value c-yellow">50</div></div>
+    <div class="card"><div class="c-label">Info</div><div class="c-value c-blue">0</div></div>
+  </div>
+  <div class="section">
+    <div class="sec-head"><h3>Event Timeline (chronological)</h3>
+      <span class="badge bb">52 events</span>
+    </div>
+    <div class="sec-body"><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-09-16 00:59</div>
+            <div class="tl-cat">DISK</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-h"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-high" style="margin-right:8px">HIGH</span>
+            <span class="tl-desc">Suspicious file [.js]: skills\memory-leak-debugging\references\compare_snapshots.js | MD5: 39df495f66fbf594...</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time">2026-09-16 00:59</div>
+            <div class="tl-cat">DISK</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-h"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-high" style="margin-right:8px">HIGH</span>
+            <span class="tl-desc">Suspicious file [.exe]: C:\Users\imran\.gemini\antigravity\bin\webm_encoder.exe | MD5: 9877dc8db1f089c7...</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time"></div>
+            <div class="tl-cat">DISK</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-m"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-medium" style="margin-right:8px">MEDIUM</span>
+            <span class="tl-desc">Hidden file detected: C:\Users\imran\NTUSER.DAT (16384.0 KB)</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time"></div>
+            <div class="tl-cat">DISK</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-m"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-medium" style="margin-right:8px">MEDIUM</span>
+            <span class="tl-desc">Hidden file detected: C:\Users\imran\ntuser.dat.LOG1 (4097.0 KB)</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time"></div>
+            <div class="tl-cat">DISK</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-m"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-medium" style="margin-right:8px">MEDIUM</span>
+            <span class="tl-desc">Hidden file detected: C:\Users\imran\ntuser.dat.LOG2 (4085.0 KB)</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time"></div>
+            <div class="tl-cat">DISK</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-m"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-medium" style="margin-right:8px">MEDIUM</span>
+            <span class="tl-desc">Hidden file detected: C:\Users\imran\NTUSER.DAT{5926e411-985c-11f1-a6d4-2c3b70d69573}.TM.blf (72.0 KB)</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time"></div>
+            <div class="tl-cat">DISK</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-m"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-medium" style="margin-right:8px">MEDIUM</span>
+            <span class="tl-desc">Hidden file detected: ers\imran\NTUSER.DAT{5926e411-985c-11f1-a6d4-2c3b70d69573}.TM.blf.cnpf (4.0 KB)</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time"></div>
+            <div class="tl-cat">DISK</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-m"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-medium" style="margin-right:8px">MEDIUM</span>
+            <span class="tl-desc">Hidden file detected: 5c-11f1-a6d4-2c3b70d69573}.TMContainer00000000000000000001.regtrans-ms (548.0 KB)</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time"></div>
+            <div class="tl-cat">DISK</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-m"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-medium" style="margin-right:8px">MEDIUM</span>
+            <span class="tl-desc">Hidden file detected: f1-a6d4-2c3b70d69573}.TMContainer00000000000000000001.regtrans-ms.cnpf (4.0 KB)</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time"></div>
+            <div class="tl-cat">DISK</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-m"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-medium" style="margin-right:8px">MEDIUM</span>
+            <span class="tl-desc">Hidden file detected: 5c-11f1-a6d4-2c3b70d69573}.TMContainer00000000000000000002.regtrans-ms (548.0 KB)</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time"></div>
+            <div class="tl-cat">DISK</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-m"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-medium" style="margin-right:8px">MEDIUM</span>
+            <span class="tl-desc">Hidden file detected: f1-a6d4-2c3b70d69573}.TMContainer00000000000000000002.regtrans-ms.cnpf (4.0 KB)</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time"></div>
+            <div class="tl-cat">DISK</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-m"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-medium" style="margin-right:8px">MEDIUM</span>
+            <span class="tl-desc">Hidden file detected: C:\Users\imran\ntuser.ini (0.02 KB)</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time"></div>
+            <div class="tl-cat">DISK</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-m"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-medium" style="margin-right:8px">MEDIUM</span>
+            <span class="tl-desc">Hidden file detected: C:\Users\imran\.copilot\logs\.copilot-log.lock (0.0 KB)</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time"></div>
+            <div class="tl-cat">DISK</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-m"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-medium" style="margin-right:8px">MEDIUM</span>
+            <span class="tl-desc">Hidden file detected: C:\Users\imran\.gemini\antigravity\builtin\.checksum (0.07 KB)</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time"></div>
+            <div class="tl-cat">DISK</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-m"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-medium" style="margin-right:8px">MEDIUM</span>
+            <span class="tl-desc">Hidden file detected: C:\Users\imran\.gemini\config\.migrated (0.0 KB)</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time"></div>
+            <div class="tl-cat">DISK</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-m"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-medium" style="margin-right:8px">MEDIUM</span>
+            <span class="tl-desc">Hidden file detected: firebase\skills\xcode_project_setup\scripts\xcode_spm_setup\.gitignore (0.15 KB)</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time"></div>
+            <div class="tl-cat">DISK</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-m"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-medium" style="margin-right:8px">MEDIUM</span>
+            <span class="tl-desc">Hidden file detected: a21906863aab86129d66\transformed\.gradle-instrumented-classpath.marker (0.0 KB)</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time"></div>
+            <div class="tl-cat">DISK</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-m"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-medium" style="margin-right:8px">MEDIUM</span>
+            <span class="tl-desc">Hidden file detected: 9175a0875df8a70b1892\transformed\.gradle-instrumented-classpath.marker (0.0 KB)</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time"></div>
+            <div class="tl-cat">DISK</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-m"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-medium" style="margin-right:8px">MEDIUM</span>
+            <span class="tl-desc">Hidden file detected: b6f9774e315ffbe\transformed\.gradle-agent-instrumented-external.marker (0.0 KB)</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time"></div>
+            <div class="tl-cat">DISK</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-m"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-medium" style="margin-right:8px">MEDIUM</span>
+            <span class="tl-desc">Hidden file detected: 38a3fb6f9774e315ffbe\transformed\.gradle-instrumented-classpath.marker (0.0 KB)</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time"></div>
+            <div class="tl-cat">DISK</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-m"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-medium" style="margin-right:8px">MEDIUM</span>
+            <span class="tl-desc">Hidden file detected: 6c2a474a89a2a8272f27\transformed\.gradle-instrumented-classpath.marker (0.0 KB)</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time"></div>
+            <div class="tl-cat">DISK</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-m"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-medium" style="margin-right:8px">MEDIUM</span>
+            <span class="tl-desc">Hidden file detected: 58b88501b05cdd262560\transformed\.gradle-instrumented-classpath.marker (0.0 KB)</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time"></div>
+            <div class="tl-cat">DISK</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-m"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-medium" style="margin-right:8px">MEDIUM</span>
+            <span class="tl-desc">Hidden file detected: bcd652d85cad1c8\transformed\.gradle-agent-instrumented-external.marker (0.0 KB)</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time"></div>
+            <div class="tl-cat">DISK</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-m"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-medium" style="margin-right:8px">MEDIUM</span>
+            <span class="tl-desc">Hidden file detected: c1a29bcd652d85cad1c8\transformed\.gradle-instrumented-classpath.marker (0.0 KB)</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time"></div>
+            <div class="tl-cat">DISK</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-m"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-medium" style="margin-right:8px">MEDIUM</span>
+            <span class="tl-desc">Hidden file detected: 83ca42af847b1d6f07b6\transformed\.gradle-instrumented-classpath.marker (0.0 KB)</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time"></div>
+            <div class="tl-cat">DISK</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-m"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-medium" style="margin-right:8px">MEDIUM</span>
+            <span class="tl-desc">Hidden file detected: 1023874898c50d9382df\transformed\.gradle-instrumented-classpath.marker (0.0 KB)</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time"></div>
+            <div class="tl-cat">DISK</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-m"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-medium" style="margin-right:8px">MEDIUM</span>
+            <span class="tl-desc">Hidden file detected: aee12c3d91ae76f1a3d8\transformed\.gradle-instrumented-classpath.marker (0.0 KB)</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time"></div>
+            <div class="tl-cat">DISK</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-m"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-medium" style="margin-right:8px">MEDIUM</span>
+            <span class="tl-desc">Hidden file detected: 4f9928db9d639afb676f\transformed\.gradle-instrumented-classpath.marker (0.0 KB)</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time"></div>
+            <div class="tl-cat">DISK</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-m"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-medium" style="margin-right:8px">MEDIUM</span>
+            <span class="tl-desc">Hidden file detected: 1001e5dcba6059620185\transformed\.gradle-instrumented-classpath.marker (0.0 KB)</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time"></div>
+            <div class="tl-cat">DISK</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-m"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-medium" style="margin-right:8px">MEDIUM</span>
+            <span class="tl-desc">Hidden file detected: 9b3242671ac6823f03cf\transformed\.gradle-instrumented-classpath.marker (0.0 KB)</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time"></div>
+            <div class="tl-cat">DISK</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-m"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-medium" style="margin-right:8px">MEDIUM</span>
+            <span class="tl-desc">Hidden file detected: 1477849af7a9b4be6496\transformed\.gradle-instrumented-classpath.marker (0.0 KB)</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time"></div>
+            <div class="tl-cat">DISK</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-m"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-medium" style="margin-right:8px">MEDIUM</span>
+            <span class="tl-desc">Hidden file detected: 9c178969d7e1ecdeb88d\transformed\.gradle-instrumented-classpath.marker (0.0 KB)</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time"></div>
+            <div class="tl-cat">DISK</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-m"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-medium" style="margin-right:8px">MEDIUM</span>
+            <span class="tl-desc">Hidden file detected: be5a3a0e34c974a\transformed\.gradle-agent-instrumented-external.marker (0.0 KB)</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time"></div>
+            <div class="tl-cat">DISK</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-m"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-medium" style="margin-right:8px">MEDIUM</span>
+            <span class="tl-desc">Hidden file detected: 69709be5a3a0e34c974a\transformed\.gradle-instrumented-classpath.marker (0.0 KB)</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time"></div>
+            <div class="tl-cat">DISK</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-m"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-medium" style="margin-right:8px">MEDIUM</span>
+            <span class="tl-desc">Hidden file detected: a9e28798eb5ccdac22a5\transformed\.gradle-instrumented-classpath.marker (0.0 KB)</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time"></div>
+            <div class="tl-cat">DISK</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-m"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-medium" style="margin-right:8px">MEDIUM</span>
+            <span class="tl-desc">Hidden file detected: 328c5ea327a40bf\transformed\.gradle-agent-instrumented-external.marker (0.0 KB)</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time"></div>
+            <div class="tl-cat">DISK</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-m"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-medium" style="margin-right:8px">MEDIUM</span>
+            <span class="tl-desc">Hidden file detected: fa5fa328c5ea327a40bf\transformed\.gradle-instrumented-classpath.marker (0.0 KB)</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time"></div>
+            <div class="tl-cat">DISK</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-m"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-medium" style="margin-right:8px">MEDIUM</span>
+            <span class="tl-desc">Hidden file detected: 78945bcbc216ae96b777\transformed\.gradle-instrumented-classpath.marker (0.0 KB)</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time"></div>
+            <div class="tl-cat">DISK</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-m"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-medium" style="margin-right:8px">MEDIUM</span>
+            <span class="tl-desc">Hidden file detected: 96bcc2f796114f1d84cc\transformed\.gradle-instrumented-classpath.marker (0.0 KB)</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time"></div>
+            <div class="tl-cat">DISK</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-m"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-medium" style="margin-right:8px">MEDIUM</span>
+            <span class="tl-desc">Hidden file detected: 55288467bde250a\transformed\.gradle-agent-instrumented-external.marker (0.0 KB)</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time"></div>
+            <div class="tl-cat">DISK</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-m"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-medium" style="margin-right:8px">MEDIUM</span>
+            <span class="tl-desc">Hidden file detected: c854f55288467bde250a\transformed\.gradle-instrumented-classpath.marker (0.0 KB)</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time"></div>
+            <div class="tl-cat">DISK</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-m"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-medium" style="margin-right:8px">MEDIUM</span>
+            <span class="tl-desc">Hidden file detected: 98b185774de629fbce0c\transformed\.gradle-instrumented-classpath.marker (0.0 KB)</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time"></div>
+            <div class="tl-cat">DISK</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-m"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-medium" style="margin-right:8px">MEDIUM</span>
+            <span class="tl-desc">Hidden file detected: 33c4b7197430d3a4e62f\transformed\.gradle-instrumented-classpath.marker (0.0 KB)</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time"></div>
+            <div class="tl-cat">DISK</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-m"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-medium" style="margin-right:8px">MEDIUM</span>
+            <span class="tl-desc">Hidden file detected: dbaf51a58a53e47cdcf3\transformed\.gradle-instrumented-classpath.marker (0.0 KB)</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time"></div>
+            <div class="tl-cat">DISK</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-m"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-medium" style="margin-right:8px">MEDIUM</span>
+            <span class="tl-desc">Hidden file detected: 005e7d0cdca0a96\transformed\.gradle-agent-instrumented-external.marker (0.0 KB)</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time"></div>
+            <div class="tl-cat">DISK</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-m"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-medium" style="margin-right:8px">MEDIUM</span>
+            <span class="tl-desc">Hidden file detected: 8e8ba005e7d0cdca0a96\transformed\.gradle-instrumented-classpath.marker (0.0 KB)</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time"></div>
+            <div class="tl-cat">DISK</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-m"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-medium" style="margin-right:8px">MEDIUM</span>
+            <span class="tl-desc">Hidden file detected: 74db997010db518d3c89\transformed\.gradle-instrumented-classpath.marker (0.0 KB)</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time"></div>
+            <div class="tl-cat">DISK</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-m"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-medium" style="margin-right:8px">MEDIUM</span>
+            <span class="tl-desc">Hidden file detected: eda5722ec6273ce\transformed\.gradle-agent-instrumented-external.marker (0.0 KB)</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time"></div>
+            <div class="tl-cat">DISK</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-m"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-medium" style="margin-right:8px">MEDIUM</span>
+            <span class="tl-desc">Hidden file detected: 5df50eda5722ec6273ce\transformed\.gradle-instrumented-classpath.marker (0.0 KB)</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time"></div>
+            <div class="tl-cat">DISK</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-m"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-medium" style="margin-right:8px">MEDIUM</span>
+            <span class="tl-desc">Hidden file detected: 6f15aad1e571fe9d705e\transformed\.gradle-instrumented-classpath.marker (0.0 KB)</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time"></div>
+            <div class="tl-cat">DISK</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-m"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-medium" style="margin-right:8px">MEDIUM</span>
+            <span class="tl-desc">Hidden file detected: f026e8c7c6475b4\transformed\.gradle-agent-instrumented-external.marker (0.0 KB)</span>
+          </div>
+        </div><div class="tl-item">
+          <div class="tl-left">
+            <div class="tl-time"></div>
+            <div class="tl-cat">DISK</div>
+          </div>
+          <div class="tl-line"><div class="tl-dot dot-m"></div></div>
+          <div style="flex:1;padding-top:2px">
+            <span class="t-medium" style="margin-right:8px">MEDIUM</span>
+            <span class="tl-desc">Hidden file detected: e8014f026e8c7c6475b4\transformed\.gradle-instrumented-classpath.marker (0.0 KB)</span>
+          </div>
+        </div></div>
+  </div>
+</div>
+
+<!-- ── VIRUSTOTAL TAB ── -->
+<div id="tab-virustotal" class="content">
+  
+        <div class="section">
+          <div class="sec-head"><h3>VirusTotal Hash Check Results</h3>
+            <span class="badge bb">2 files checked</span>
+          </div>
+          <div class="sec-body-p">
+            <div class="vt-card vt-clean">
+              <div style="display:flex;justify-content:space-between;align-items:center">
+                <div class="vt-fname">webm_encoder.exe</div>
+                <span class="badge bg">CLEAN — 0/71</span>
+              </div>
+              <div class="vt-hash">1c01cfecd141925077577c82442ed89821ab3b2fb8613c507d795a7cc0d25fba</div>
+              <div style="font-size:11px;color:var(--muted);margin-top:4px">C:\Users\imran\.gemini\antigravity\bin\webm_encoder.exe</div>
+              
+              <div style="margin-top:8px"><a class="vt-link" href="https://www.virustotal.com/gui/file/1c01cfecd141925077577c82442ed89821ab3b2fb8613c507d795a7cc0d25fba" target="_blank">View on VirusTotal ↗</a></div>
+            </div>
+            <div class="vt-card vt-clean">
+              <div style="display:flex;justify-content:space-between;align-items:center">
+                <div class="vt-fname">compare_snapshots.js</div>
+                <span class="badge bg">CLEAN — 0/60</span>
+              </div>
+              <div class="vt-hash">9de364f064b9b8c970b172e09c4be60a6cdc46e80060f9177b223ee3e8f2a781</div>
+              <div style="font-size:11px;color:var(--muted);margin-top:4px">ls-plugin\skills\memory-leak-debugging\references\compare_snapshots.js</div>
+              
+              <div style="margin-top:8px"><a class="vt-link" href="https://www.virustotal.com/gui/file/9de364f064b9b8c970b172e09c4be60a6cdc46e80060f9177b223ee3e8f2a781" target="_blank">View on VirusTotal ↗</a></div>
+            </div></div>
+        </div>
+</div>
+
+<footer>GhostTrace v2 Digital Forensics Tool &mdash; Report generated 2026-11-27 13:29:33</footer>
+
+<script>
+function showTab(name) {
+  document.querySelectorAll('.content').forEach(c => c.classList.remove('active'));
+  document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+  document.getElementById('tab-' + name).classList.add('active');
+  event.target.classList.add('active');
+}
+</script>
+</body>
+</html>
